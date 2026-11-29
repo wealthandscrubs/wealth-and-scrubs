@@ -1,0 +1,329 @@
+/* Homepage reading paths; the shared palette, typefaces and navigation stay in site.css. */
+.home-reader-hero.home-luxe-hero {
+  display: block;
+  min-height: 0;
+  max-height: none;
+  padding: 52px 24px 44px;
+  background: var(--home-cream);
+  color: var(--home-black);
+  text-align: center;
+}
+
+.home-reader-hero::after {
+  content: none;
+}
+
+.home-reader-hero__copy {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.home-reader-hero h1 {
+  margin: 0;
+  color: var(--home-black);
+  font-family: var(--font-elegant);
+  font-size: 3rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.12;
+}
+
+.home-reader-hero p {
+  max-width: 720px;
+  margin: 20px auto 24px;
+  font-size: 1.08rem;
+  line-height: 1.6;
+}
+
+.home-reader-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.home-reader-actions .home-luxe-cta {
+  min-height: 46px;
+  margin: 0;
+  padding: 12px 20px;
+  font-size: 0.8rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.home-reader-actions .home-reader-actions__secondary {
+  border: 1px solid var(--home-rose);
+  background: transparent;
+  color: var(--home-burgundy);
+  box-shadow: none;
+}
+
+.home-reader-start .home-row-heading h2,
+.home-reader-latest .home-row-heading h2,
+.home-reader-topics h2,
+.home-reader-more h2 {
+  color: var(--home-black);
+  font-family: var(--font-elegant);
+  font-size: 1.8rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.2;
+  text-transform: none;
+}
+
+.home-reader-start__grid.home-featured-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.home-reader-card.home-featured-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 0 0 24px;
+}
+
+.home-reader-card--text.home-featured-card {
+  justify-content: center;
+  padding-top: 28px;
+}
+
+.home-reader-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.home-reader-card h3 {
+  padding: 0 22px;
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.home-reader-card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.home-reader-card h3 a:hover {
+  text-decoration: underline;
+}
+
+.home-reader-card p.home-reader-card__summary {
+  width: auto;
+  margin: 0;
+  padding: 0 22px;
+  background: none;
+  color: var(--muted);
+  font-family: var(--font-readable);
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.6;
+  text-transform: none;
+  box-shadow: none;
+}
+
+.home-reader-card .home-read-more {
+  align-self: flex-start;
+  margin: auto 22px 0;
+  min-height: 44px;
+  letter-spacing: 0;
+}
+
+.home-reader-topics {
+  padding: 24px 0;
+  border-top: 1px solid var(--home-mauve);
+  border-bottom: 1px solid var(--home-mauve);
+}
+
+.home-reader-topics h2 {
+  margin-bottom: 18px;
+}
+
+.home-reader-topics nav,
+.home-reader-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+}
+
+.home-reader-topics a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--home-burgundy);
+  font-weight: 600;
+}
+
+.home-reader-latest .home-row-heading {
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.home-reader-latest .home-row-heading > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--home-burgundy);
+}
+
+.home-reader-latest__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-reader-latest__list li {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr);
+  gap: 24px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.home-reader-latest time {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.home-reader-latest h3 {
+  margin: 0 0 8px;
+  font-size: 1.35rem;
+  line-height: 1.3;
+}
+
+.home-reader-latest h3 a {
+  color: var(--home-burgundy);
+}
+
+.home-reader-latest p {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+.home-reader-more ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 36px;
+  padding-left: 20px;
+}
+
+.home-reader-more a {
+  display: inline-block;
+  padding: 6px 0;
+  color: var(--home-burgundy);
+}
+
+.home-reader-about.home-community {
+  display: block;
+  margin-top: 48px;
+  padding: 40px 24px;
+}
+
+.home-reader-about__inner {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.home-reader-about h2 {
+  margin-bottom: 18px;
+  color: var(--home-blush);
+  font-family: var(--font-elegant);
+  font-size: 2rem;
+  letter-spacing: 0;
+}
+
+.home-reader-about p {
+  max-width: 780px;
+  color: var(--home-cream);
+}
+
+.home-reader-about a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--home-blush);
+}
+
+.home-reader-social {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--home-mauve);
+}
+
+.home-reader-social a,
+.home-reader-more a,
+.home-reader-card h3,
+.home-reader-actions a {
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 1351px) {
+  body:has(.home-reader-hero) .header-inner {
+    width: min(1440px, calc(100% - 36px));
+  }
+
+  body:has(.home-reader-hero) .brand {
+    flex-shrink: 1;
+  }
+}
+
+@media (max-width: 940px) {
+  .home-reader-start__grid.home-featured-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-reader-card img {
+    height: 200px;
+  }
+}
+
+@media (max-width: 680px) {
+  .home-reader-hero.home-luxe-hero {
+    padding: 34px 18px 32px;
+  }
+
+  .home-reader-hero h1 {
+    font-size: 2rem;
+  }
+
+  .home-reader-hero p {
+    font-size: 1rem;
+    margin: 16px auto 20px;
+  }
+
+  .home-reader-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .home-reader-actions .home-luxe-cta {
+    padding: 12px;
+  }
+
+  .home-reader-latest__list li {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .home-reader-more ul {
+    grid-template-columns: 1fr;
+  }
+
+  .home-reader-topics nav {
+    gap: 4px 20px;
+  }
+
+  .home-reader-about.home-community {
+    padding: 32px 18px;
+  }
+
+  .home-reader-about h2 {
+    font-size: 1.65rem;
+  }
+}
