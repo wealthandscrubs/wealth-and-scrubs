@@ -57,12 +57,18 @@
 }
 
 .night-shift-reading {
-  padding: 44px 24px 64px;
+  padding: 44px 32px 64px;
 }
 
 .night-shift-content {
-  max-width: 760px;
+  width: min(1200px, 100%);
+  max-width: none;
   font: 400 1.0625rem/1.85 var(--font-readable);
+}
+
+.night-shift-intro {
+  max-width: 780px;
+  margin: 0 auto 36px;
 }
 
 .night-shift-content p {
@@ -84,12 +90,82 @@
 }
 
 .night-shift-content h2 {
-  margin: 36px 0 20px;
-  padding-top: 30px;
-  border-top: 1px solid #e6d8df;
+  max-width: 980px;
+  margin: 0 auto 30px;
+  padding: 0;
   color: var(--night-plum);
-  font: 400 1.95rem/1.2 var(--font-elegant);
+  font: 400 2.25rem/1.2 var(--font-elegant);
+  text-align: center;
   text-wrap: balance;
+}
+
+.night-shift-content h2::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 2px;
+  margin: 20px auto 0;
+  background: var(--night-champagne);
+}
+
+.night-shift-feature,
+.night-shift-section {
+  padding: 42px 0;
+}
+
+.night-shift-feature__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 48px;
+}
+
+.night-shift-feature--photo-right .night-shift-photo {
+  order: 2;
+}
+
+.night-shift-section-copy {
+  max-width: 680px;
+  min-width: 0;
+  margin: 0 auto;
+}
+
+.night-shift-section-copy > :last-child {
+  margin-bottom: 0;
+}
+
+.night-shift-content .night-shift-photo {
+  min-width: 0;
+  margin: 0;
+}
+
+.night-shift-photo img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.night-shift-section--blush {
+  padding: 38px 40px;
+  margin: 14px 0;
+  background: var(--night-blush);
+}
+
+.night-shift-section--blush .night-shift-section-copy ul {
+  columns: 2;
+  column-gap: 42px;
+}
+
+.night-shift-section--blush li {
+  break-inside: avoid;
+}
+
+.night-shift-section--plum {
+  padding: 38px 40px;
+  margin: 14px 0;
+  background: #eee7ed;
+  border-block: 1px solid #d9c4d2;
 }
 
 .night-shift-content ul {
@@ -122,51 +198,113 @@
 }
 
 .night-shift-plan {
-  padding: 26px 30px;
-  margin: 32px 0 36px;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: center;
+  gap: 40px;
+  padding: 28px;
+  margin: 32px 0 0;
   background: var(--night-blush);
-  border-left: 3px solid var(--night-plum);
+  border-block: 1px solid var(--night-champagne);
 }
 
 .night-shift-content .night-shift-plan h2 {
-  margin: 0 0 20px;
-  padding: 0;
-  border: 0;
-  font-size: 1.7rem;
+  margin: 0 auto 24px;
+  font-size: 2rem;
 }
 
 .night-shift-plan ul {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px 30px;
   margin: 0;
-  font-size: 0.9375rem;
+  padding: 0;
+  list-style: none;
+  counter-reset: shift-plan;
+  font-size: 1rem;
   line-height: 1.65;
 }
 
 .night-shift-plan li {
-  margin: 0;
-}
-
-.night-shift-reads ul {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 24px;
+  grid-template-columns: 26px minmax(0, 1fr);
+  align-items: baseline;
+  gap: 12px;
+  margin: 0 0 14px;
   padding: 0;
-  list-style: none;
+  counter-increment: shift-plan;
 }
 
-.night-shift-reads li {
-  margin: 0;
-  padding: 0;
-  border-bottom: 1px solid #e6d8df;
+.night-shift-plan li::before {
+  content: counter(shift-plan, decimal-leading-zero);
+  color: #7d496e;
+  font: italic 1.1rem var(--font-elegant);
 }
 
-.night-shift-reads a {
+.night-shift-reads {
+  margin-top: 18px;
+  padding: 42px 0 24px;
+  border-top: 1px solid var(--night-champagne);
+}
+
+.night-shift-reads__grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.night-shift-reads__image,
+.night-shift-reads__image img {
   display: block;
-  padding: 16px 0;
-  font-size: 0.9375rem;
-  line-height: 1.6;
+  width: 100%;
+}
+
+.night-shift-reads__image img {
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+}
+
+.night-shift-content .night-shift-reads h3 {
+  margin: 0;
+  color: var(--night-plum);
+  font: 400 1.55rem/1.3 var(--font-elegant);
+}
+
+.night-shift-content .night-shift-reads__featured h3 {
+  margin-top: 18px;
+}
+
+.night-shift-reads h3 a {
+  font-weight: 400;
+}
+
+.night-shift-reads__links article {
+  padding: 24px 0;
+  border-bottom: 1px solid #d9c4d2;
+}
+
+.night-shift-reads__links article:first-child {
+  padding-top: 0;
+}
+
+.night-shift-reads__thumbnail img {
+  width: 120px;
+  margin-bottom: 12px;
+}
+
+.night-shift-content .night-shift-reads__hub {
+  margin: 30px 0 0;
+  text-align: center;
+}
+
+.night-shift-resource {
+  max-width: 780px;
+  margin: 22px auto 0;
+  padding-top: 26px;
+  border-top: 1px solid #e6d8df;
+}
+
+.night-shift-content .night-shift-resource h2 {
+  font-size: 1.75rem;
 }
 
 .night-shift-disclosure.disclosure {
@@ -202,6 +340,24 @@
 @media (max-width: 940px) {
   .night-shift-masthead h1 { font-size: 3rem; }
   .night-shift-hero img { aspect-ratio: 2.3 / 1; }
+  .night-shift-feature__grid { grid-template-columns: 1fr; gap: 24px; }
+  .night-shift-feature--photo-right .night-shift-photo { order: 0; }
+  .night-shift-feature .night-shift-photo img { aspect-ratio: 2 / 1; }
+  .night-shift-plan { gap: 28px; padding: 24px; }
+  .night-shift-plan .night-shift-photo img { aspect-ratio: 3 / 4; }
+  .night-shift-reads__grid { gap: 28px; }
+}
+
+@media (max-width: 760px) {
+  .night-shift-feature__grid,
+  .night-shift-plan,
+  .night-shift-reads__grid { grid-template-columns: 1fr; }
+  .night-shift-feature--photo-right .night-shift-photo { order: 0; }
+  .night-shift-feature__grid { gap: 24px; }
+  .night-shift-plan .night-shift-photo img { aspect-ratio: 3 / 2; }
+  .night-shift-feature .night-shift-photo img, .night-shift-photo img { aspect-ratio: 3 / 2; }
+  .night-shift-section--blush .night-shift-section-copy ul { columns: auto; }
+  .night-shift-content .night-shift-reads h3 { font-size: 1.4rem; }
 }
 
 @media (max-width: 600px) {
@@ -211,7 +367,10 @@
   .night-shift-hero img { aspect-ratio: 1.35 / 1; object-position: 76% 38%; }
   .night-shift-reading { padding: 30px 20px 44px; }
   .night-shift-content .night-shift-lead { font-size: 1.3rem; }
-  .night-shift-content h2 { font-size: 1.65rem; }
-  .night-shift-plan { padding: 22px 20px; }
-  .night-shift-plan ul, .night-shift-reads ul { grid-template-columns: 1fr; }
+  .night-shift-content h2 { font-size: 1.8rem; margin-bottom: 24px; }
+  .night-shift-content .night-shift-plan h2 { font-size: 1.8rem; }
+  .night-shift-plan { padding: 18px; }
+  .night-shift-feature, .night-shift-section { padding: 32px 0; }
+  .night-shift-section--blush, .night-shift-section--plum { padding: 28px 20px; }
+  .night-shift-reads { padding-top: 32px; }
 }
