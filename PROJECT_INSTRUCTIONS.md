@@ -98,3 +98,11 @@ Current live category names and URLs should remain stable unless the site owner 
 - Identify content gaps and suggest articles related to existing content.
 - Prioritize useful articles with strong search demand and relevant affiliate potential.
 - Do not compromise accuracy, reader trust, or relevance for commission potential.
+
+## Image Usage and Performance Standards
+- Prioritize image quality and relevance over quantity. Use approximately 2-3 editorial images for standard articles and no more than 5 for comprehensive guides unless the owner approves more.
+- Do not create an image for every section. Reuse relevant existing website images when appropriate, and use typography, subtle background colors, dividers, whitespace, and editorial layouts for visual variety.
+- Use authentic, authorized product photography for affiliate recommendations. Do not generate inaccurate images of products.
+- Optimize images as WebP or AVIF where supported. Lazy-load below-the-fold images and prioritize fast loading and mobile performance.
+- Avoid repetitive AI-generated images and unnecessary decorative photographs.
+- The Night Shift Survival Guide has five approved editorial photographs. Retain those photographs and do not generate additional editorial images during remaining development phases without explicit approval.
