@@ -4,6 +4,7 @@ import { calculateSavings } from "../src/assets/js/night-shift-savings.js";
 
 const cases = [
   { name: "defaults", input: [3, 18, 5], expected: [13, 39, 2028, 169, 2808, 780] },
+  { name: "five shifts with twelve dollars saved per shift", input: [5, 20, 8], expected: [12, 60, 3120, 260, 5200, 2080] },
   { name: "zero shifts", input: [0, 18, 5], expected: [13, 0, 0, 0, 0, 0] },
   { name: "all zero", input: [0, 0, 0], expected: [0, 0, 0, 0, 0, 0] },
   { name: "equal costs", input: [3, 5, 5], expected: [0, 0, 0, 0, 780, 780] },
