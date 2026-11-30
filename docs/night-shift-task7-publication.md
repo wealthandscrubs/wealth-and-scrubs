@@ -1,5 +1,13 @@
 # Article 001: final publication report
 
+## Final authorization and Amazon business update
+
+The owner's subsequent final publication authorization confirms the already-published approved release; no replacement deployment or content changes are necessary. Production remains on the approved commit and Worker version recorded below. Fresh production HTTP, asset, affiliate and SEO checks passed again following that instruction.
+
+The owner reports regaining Amazon Associates access with Store ID **wealthandscru-20**. This is recorded for a separate future assignment only. No new Amazon tracking configuration, product recommendation, link, button or disclosure has been added; no outdated Amazon affiliate URL has been restored. Uniform Advantage remains the article's existing retailer affiliate implementation. Publication is not waiting for Amazon products or deals.
+
+Live interactive verification was also rerun at 320, 390, 820 and 1440px: all 40 calculator calculation scenarios, 20 invalid-input scenarios, checklist/reset/persistence checks and 43 internal paths/anchors passed again. No article overflow, missing image or JavaScript exception was found. The documented pre-existing desktop-header clipping remains unchanged.
+
 ## Deployment status
 
 **Published successfully on November 30, 2026, at 17:06 UTC (12:06 Eastern).**
