@@ -636,6 +636,106 @@
   .night-savings__annual { font-size: 2.25rem; }
 }
 
+.night-checklist {
+  max-width: 1040px;
+  margin: 20px auto 28px;
+  padding: 28px 0;
+  border-top: 1px solid var(--night-champagne);
+}
+
+.night-checklist__toolbar,
+.night-checklist__completion {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.night-checklist__toolbar { justify-content: space-between; flex-wrap: wrap; }
+.night-checklist__completion { flex: 1 1 240px; }
+
+.night-checklist__completion span {
+  color: var(--night-plum);
+  font: 600 0.875rem/1.5 var(--font-readable);
+  white-space: nowrap;
+}
+
+.night-checklist progress {
+  width: min(180px, 100%);
+  min-width: 60px;
+  height: 8px;
+  flex: 0 1 180px;
+  accent-color: var(--night-plum);
+}
+
+.night-checklist button {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--night-plum);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--night-plum);
+  font: 600 0.875rem/1.5 var(--font-readable);
+  cursor: pointer;
+}
+
+.night-checklist button:hover { background: var(--night-blush); }
+
+.night-shift-content .night-checklist__storage {
+  margin: 8px 0 18px;
+  color: #62515f;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
+.night-checklist__categories {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.night-checklist details { min-width: 0; padding: 0; border: 0; border-radius: 0; background: transparent; }
+
+.night-checklist summary {
+  min-height: 44px;
+  padding: 8px 0;
+  color: var(--night-plum);
+  font: 400 1.2rem/1.4 var(--font-elegant);
+  cursor: pointer;
+}
+
+.night-checklist summary::marker { color: #733957; }
+.night-shift-content .night-checklist ul { margin: 6px 0 0; padding: 0; list-style: none; }
+.night-shift-content .night-checklist li { margin: 0; padding: 0; }
+
+.night-checklist label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-height: 44px;
+  padding: 8px 0;
+  font: 400 0.9375rem/1.6 var(--font-readable);
+  cursor: pointer;
+}
+
+.night-checklist input[type="checkbox"] {
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  margin: 2px 0 0;
+  accent-color: var(--night-plum);
+}
+
+.night-checklist input:checked + span { color: #62515f; text-decoration: line-through; }
+
+.night-checklist input:focus-visible,
+.night-checklist summary:focus-visible,
+.night-checklist button:focus-visible { outline: 2px solid var(--night-plum); outline-offset: 3px; }
+
+@media (max-width: 760px) {
+  .night-checklist__categories { grid-template-columns: 1fr; gap: 0; }
+  .night-checklist details { padding-block: 6px; border-bottom: 1px solid #e6d8df; }
+}
+
 .night-shift-related {
   max-width: 1120px;
   margin: 44px auto 0;
