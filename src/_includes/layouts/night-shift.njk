@@ -1,0 +1,39 @@
+---
+layout: layouts/base.njk
+---
+<link rel="stylesheet" href="/assets/css/night-shift.css?v=20261130">
+<article class="night-shift-article" data-no-affiliate-links>
+  <header class="night-shift-masthead">
+    <a class="night-shift-eyebrow" href="/nursing-life/">Nursing Life</a>
+    <h1>{{ title }}</h1>
+    <p class="night-shift-tagline">{{ tagline }}</p>
+  </header>
+
+  <figure class="night-shift-hero">
+    <img src="{{ featuredImage }}" alt="{{ featuredImageAlt }}" width="1536" height="1024" loading="eager" fetchpriority="high" sizes="100vw">
+  </figure>
+
+  <div class="night-shift-reading">
+    <div class="content prose night-shift-content">
+      {{ content | safe }}
+    </div>
+
+    <aside class="disclosure night-shift-disclosure">
+      <strong>Affiliate disclosure</strong>
+      <p>Some links may be affiliate links, which means Wealth &amp; Scrubs may earn a commission at no extra cost to you.</p>
+      <p>As an Amazon Associate I earn from qualifying purchases.</p>
+    </aside>
+
+    {% set related = collections.posts | relatedPosts(page) | limit(3) %}
+    {% if related.length and not hideRelatedPosts %}
+      <section class="related-posts night-shift-related" aria-labelledby="related-heading">
+        <h2 id="related-heading">Keep Reading</h2>
+        <div class="card-grid">
+          {% for post in related %}
+            {% include "partials/post-card.njk" %}
+          {% endfor %}
+        </div>
+      </section>
+    {% endif %}
+  </div>
+</article>

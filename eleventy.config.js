@@ -59,6 +59,7 @@ export default function (eleventyConfig) {
         if (skipTags.has(el.tagName)) return;
         if ($(el).closest("a").length) return;
         if ($(el).closest(".resource-row").length) return;
+        if ($(el).closest("[data-no-affiliate-links]").length) return;
 
         $(el)
           .contents()
