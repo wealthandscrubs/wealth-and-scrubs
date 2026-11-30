@@ -461,6 +461,181 @@
   .night-shift-shop__selection { grid-template-columns: 1fr; gap: 20px; }
 }
 
+.night-savings {
+  max-width: 1040px;
+  margin: 20px auto 36px;
+  padding: 32px;
+  border-block: 2px solid var(--night-champagne);
+  background: var(--night-blush);
+}
+
+.night-shift-content .night-savings__intro {
+  max-width: 720px;
+  margin: 0 auto 28px;
+  font-size: 1rem;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.night-savings__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 32px;
+}
+
+.night-savings__field { margin-bottom: 14px; }
+
+.night-savings__label-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 96px;
+  align-items: center;
+  gap: 12px;
+}
+
+.night-savings__label-row label {
+  font: 600 0.9375rem/1.5 var(--font-readable);
+}
+
+.night-savings input[type="number"] {
+  width: 96px;
+  min-height: 44px;
+  padding: 8px;
+  border: 1px solid #96728a;
+  border-radius: 4px;
+  background: #fffcfd;
+  color: var(--night-charcoal);
+  font: 400 1rem/1.5 var(--font-readable);
+}
+
+.night-savings input[type="range"] {
+  display: block;
+  width: 100%;
+  height: 44px;
+  margin: 4px 0 0;
+  accent-color: var(--night-plum);
+}
+
+.night-savings__field small {
+  display: block;
+  color: #62515f;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.night-savings input[aria-invalid="true"] { border: 2px solid #733957; }
+
+.night-savings input:focus-visible,
+.night-savings button:focus-visible {
+  outline: 2px solid var(--night-plum);
+  outline-offset: 3px;
+}
+
+.night-shift-content .night-savings__error {
+  min-height: 1.5em;
+  margin: 0 0 12px;
+  color: #733957;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.night-savings__reset {
+  min-height: 44px;
+  padding: 8px 18px;
+  border: 1px solid var(--night-plum);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--night-plum);
+  font: 600 0.9375rem/1.5 var(--font-readable);
+  cursor: pointer;
+}
+
+.night-savings__reset:hover { background: #e8dae3; }
+
+.night-savings__results {
+  min-width: 0;
+  padding-left: 32px;
+  border-left: 1px solid #c9acbe;
+  font-variant-numeric: tabular-nums;
+}
+
+.night-shift-content .night-savings__annual-label {
+  margin: 0 0 6px;
+  color: var(--night-plum);
+  font-size: 1rem;
+}
+
+.night-savings__annual {
+  display: block;
+  min-height: 1.2em;
+  color: var(--night-plum);
+  font: 400 2.75rem/1.2 var(--font-elegant);
+}
+
+.night-shift-content .night-savings__difference {
+  margin: 10px 0 20px;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.night-savings__totals { margin: 0 0 24px; }
+
+.night-savings__totals > div,
+.night-savings__bar-label {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.night-savings__totals > div { margin-bottom: 8px; }
+.night-savings__totals dd { margin: 0; font-weight: 600; }
+.night-savings__totals output,
+.night-savings__bar-label output { white-space: nowrap; }
+
+.night-shift-content .night-savings__comparison { margin: 0; }
+
+.night-savings__comparison figcaption {
+  margin-bottom: 12px;
+  color: var(--night-plum);
+  font: 600 0.9375rem/1.5 var(--font-readable);
+}
+
+.night-savings__track {
+  height: 10px;
+  margin: 6px 0 14px;
+  background: #e2d3de;
+}
+
+.night-savings__track span { display: block; height: 100%; width: 0; background: var(--night-plum); }
+.night-savings__track--packing span { background: #97647f; }
+
+.night-shift-content .night-savings__assumptions,
+.night-shift-content .night-savings__next {
+  margin: 24px 0 0;
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+.night-savings__assumptions { color: #62515f; }
+
+.night-savings__announcement {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .night-savings { padding: 24px 18px; }
+  .night-savings__layout { grid-template-columns: 1fr; gap: 28px; }
+  .night-savings__results { padding: 24px 0 0; border-left: 0; border-top: 1px solid #c9acbe; }
+  .night-savings__annual { font-size: 2.25rem; }
+}
+
 .night-shift-related {
   max-width: 1120px;
   margin: 44px auto 0;

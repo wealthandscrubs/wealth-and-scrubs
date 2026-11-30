@@ -25,6 +25,7 @@ tags: ["post","night-shift","nursing-life","health","wellness","sleep"]
 <li><a href="#night-sleep-heading">Daytime sleep</a></li>
 <li><a href="#night-bag-heading">Your work bag</a></li>
 <li><a href="#night-meal-heading">Food &amp; grocery costs</a></li>
+<li><a href="#night-savings-heading">Shift savings calculator</a></li>
 <li><a href="#night-caffeine-heading">Caffeine &amp; hydration</a></li>
 <li><a href="#night-work-heading">On-shift fatigue</a></li>
 <li><a href="#night-drive-heading">A safe trip home</a></li>
@@ -100,10 +101,58 @@ tags: ["post","night-shift","nursing-life","health","wellness","sleep"]
 <li><strong>Keep a backup:</strong> a shelf-stable snack can help when your break arrives after the cafeteria closes. Buying food sometimes is not a failure.</li>
 </ul>
 <p>For perishables, <a href="#night-source-food">FoodSafety.gov recommends two cold sources</a> and refrigeration on arrival when available. A lunch bag alone is not a plan for keeping food cold through a long shift.</p>
-<p>Try our <a href="/2026/06/03/5-budget-friendly-meal-prep-ideas-for-nurses/">budget-friendly meal prep ideas</a> and <a href="/2026/06/17/ways-to-save-money-on-groceries/">ways to save money on groceries</a>. Compare your own packed-meal costs with what you normally spend; savings depend on those choices, not a promised amount.</p>
+<p>Compare your own packed-meal costs with what you normally spend; savings depend on those choices, not a promised amount.</p>
 </div>
 </div>
-<!-- Future food-savings calculator can follow this editorial block; no calculator or visible placeholder is implemented. -->
+</section>
+
+<section class="night-savings" aria-labelledby="night-savings-heading" data-night-savings>
+<h2 id="night-savings-heading">Is Night Shift Eating Your Paycheck?</h2>
+<p class="night-savings__intro">Small spending habits can make a big difference over an entire year. Calculate how much you could save by bringing your own meals, snacks and drinks to work.</p>
+<div data-calculator-ui hidden>
+<div class="night-savings__layout">
+<form class="night-savings__form" aria-label="Night shift food savings inputs" novalidate>
+<div class="night-savings__field">
+<div class="night-savings__label-row"><label id="night-shifts-label" for="night-shifts">Shifts per week</label><input id="night-shifts" name="shifts" type="number" min="0" max="7" step="0.01" value="3" inputmode="decimal" aria-describedby="night-shifts-hint night-savings-error"></div>
+<input type="range" min="0" max="7" step="0.01" value="3" data-range="shifts" aria-labelledby="night-shifts-label" aria-describedby="night-shifts-hint">
+<small id="night-shifts-hint">0&ndash;7 shifts; fractional averages are welcome.</small>
+</div>
+<div class="night-savings__field">
+<div class="night-savings__label-row"><label id="night-purchasing-label" for="night-purchasing">Buying food &amp; drinks per shift ($)</label><input id="night-purchasing" name="purchasing" type="number" min="0" max="200" step="0.01" value="18" inputmode="decimal" aria-describedby="night-purchasing-hint night-savings-error"></div>
+<input type="range" min="0" max="200" step="0.01" value="18" data-range="purchasing" aria-labelledby="night-purchasing-label" aria-describedby="night-purchasing-hint">
+<small id="night-purchasing-hint">$0&ndash;$200 per shift.</small>
+</div>
+<div class="night-savings__field">
+<div class="night-savings__label-row"><label id="night-packing-label" for="night-packing">Packing food &amp; drinks per shift ($)</label><input id="night-packing" name="packing" type="number" min="0" max="200" step="0.01" value="5" inputmode="decimal" aria-describedby="night-packing-hint night-savings-error"></div>
+<input type="range" min="0" max="200" step="0.01" value="5" data-range="packing" aria-labelledby="night-packing-label" aria-describedby="night-packing-hint">
+<small id="night-packing-hint">$0&ndash;$200 per shift.</small>
+</div>
+<p id="night-savings-error" class="night-savings__error" role="status" aria-live="polite"></p>
+<button type="reset" class="night-savings__reset">Reset</button>
+</form>
+<div class="night-savings__results" aria-label="Estimated food savings">
+<p class="night-savings__annual-label">Estimated annual savings</p>
+<output class="night-savings__annual" data-result="annual" aria-live="off">$2,028.00</output>
+<p class="night-savings__difference" data-difference>Packing costs less with these amounts.</p>
+<dl class="night-savings__totals">
+<div><dt>Per shift</dt><dd><output data-result="perShift" aria-live="off">$13.00</output></dd></div>
+<div><dt>Per week</dt><dd><output data-result="weekly" aria-live="off">$39.00</output></dd></div>
+<div><dt>Average per month</dt><dd><output data-result="monthly" aria-live="off">$169.00</output></dd></div>
+</dl>
+<figure class="night-savings__comparison">
+<figcaption>Annual food &amp; drink spending</figcaption>
+<div class="night-savings__bar-label"><span>Buying</span><output data-result="annualPurchasing" aria-live="off">$2,808.00</output></div>
+<div class="night-savings__track" aria-hidden="true"><span data-bar="purchasing"></span></div>
+<div class="night-savings__bar-label"><span>Packing</span><output data-result="annualPacking" aria-live="off">$780.00</output></div>
+<div class="night-savings__track night-savings__track--packing" aria-hidden="true"><span data-bar="packing"></span></div>
+</figure>
+</div>
+</div>
+<p class="night-savings__announcement" role="status" aria-live="polite" aria-atomic="true" data-announcement></p>
+</div>
+<noscript><p>Enable JavaScript to use the savings calculator. You can also estimate annual savings by multiplying the difference in cost per shift by your weekly shifts and then by 52.</p></noscript>
+<p class="night-savings__assumptions">Estimates are in US dollars and assume 52 working weeks per year. Monthly savings are an annual average. Actual savings will vary with time off, changing costs, and your choices.</p>
+<p class="night-savings__next">Keep planning: <a href="/2026/06/17/ways-to-save-money-on-groceries/">grocery savings</a>, <a href="/money-side-hustles/#money-basics">budgeting basics</a>, <a href="/2026/06/03/5-budget-friendly-meal-prep-ideas-for-nurses/">budget-friendly meal prep</a>, and <a href="/2026/06/02/best-cashback-apps-for-nurses-in-2026/">cashback apps and sites</a>.</p>
 </section>
 
 <section class="night-shift-section" aria-labelledby="night-caffeine-heading">
