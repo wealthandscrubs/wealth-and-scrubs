@@ -26,14 +26,14 @@ tags: ["post"]
     <li><a href="#local"><strong>Local options</strong><span>Delivery &amp; reselling / 2 options</span></a></li>
     <li><a href="#business"><strong>Build over time</strong><span>Products, publishing &amp; content / 4 options</span></a></li>
   </ul>
-  <ul class="sh-shortcuts"><li><a href="#compare">Compare all 15</a></li><li><a href="#weekend-plan">Weekend action plan</a></li><li><a href="#safeguards">Protect your time &amp; money</a></li><li><a href="#questions">FAQs</a></li></ul>
+  <ul class="sh-shortcuts"><li><a href="#compare">Compare all 15</a></li><li><a href="#income-calculator">Income calculator</a></li><li><a href="#weekend-plan">Weekend action plan</a></li><li><a href="#safeguards">Protect your time &amp; money</a></li><li><a href="#questions">FAQs</a></li></ul>
 
   <details><summary>Jump to an individual side hustle</summary><ol>
     <li><a href="#per-diem">Per-diem nursing and CNA shifts</a></li><li><a href="#private-duty">Private-duty nursing</a></li><li><a href="#clinics">Vaccination and screening clinics</a></li><li><a href="#cpr">CPR and BLS instruction</a></li><li><a href="#tutoring">Nursing student tutoring</a></li><li><a href="#virtual-assistance">Healthcare virtual assistance</a></li><li><a href="#remote-support">Remote healthcare support</a></li><li><a href="#writing">Freelance healthcare writing</a></li><li><a href="#research">Paid healthcare research surveys</a></li><li><a href="#delivery">Delivery services</a></li><li><a href="#reselling">Online reselling</a></li><li><a href="#digital-products">Digital product creation</a></li><li><a href="#kdp">Amazon KDP publishing</a></li><li><a href="#affiliate-marketing">Affiliate marketing</a></li><li><a href="#content-creation">Blogging and content creation</a></li>
   </ol></details>
 </nav>
 
-<section class="sh-section" id="compare" aria-labelledby="compare-heading" tabindex="-1" data-future-calculator-slot="">
+<section class="sh-section" id="compare" aria-labelledby="compare-heading" tabindex="-1">
   <h2 id="compare-heading">The side hustle comparison</h2>
   <p class="sh-section-lead">Compare qualifications and income models first. Check startup spending and payment conditions before committing; a quoted wage is not the same as business profit.</p>
   <p id="sh-table-help" class="sh-table-hint">Costs are budgeting considerations, not quoted prices. Payment depends on hiring, approval or customers.</p>
@@ -77,6 +77,45 @@ tags: ["post"]
   </details>
 
   <p class="sh-small">Why no hourly earnings promises? A national employee salary does not establish a local per-diem rate, freelance fee or seller's profit. Use written offers and current fee schedules, then count unpaid preparation, travel, expenses and taxes before comparing options.</p>
+</section>
+
+<section class="sh-section sh-income" id="income-calculator" tabindex="-1" aria-labelledby="income-calculator-heading" data-side-hustle-income>
+  <h2 id="income-calculator-heading">Side Hustle Income Calculator</h2>
+  <p class="sh-section-lead">See what could remain after work costs and a tax reserve. These illustrative, editable values are not typical rates or guaranteed earnings.</p>
+  <div data-income-ui hidden>
+    <div class="sh-income-layout">
+      <form class="sh-income-form" aria-label="Side hustle income estimates" novalidate>
+        <div class="sh-income-field"><label for="income-hourly">Estimated hourly earnings ($)</label><input id="income-hourly" name="hourly" type="number" min="0" max="10000" step="0.01" value="35" required inputmode="decimal" aria-describedby="income-hourly-hint income-error"><small id="income-hourly-hint">Before expenses; $0–$10,000.</small></div>
+        <div class="sh-income-field"><label for="income-hours">Hours worked per week</label><input id="income-hours" name="hours" type="number" min="0" max="168" step="0.01" value="8" required inputmode="decimal" aria-describedby="income-hours-hint income-error"><small id="income-hours-hint">0–168 hours; include paid hours only.</small></div>
+        <div class="sh-income-field"><label for="income-weeks">Working weeks per year</label><input id="income-weeks" name="weeks" type="number" min="0" max="52" step="0.01" value="48" required inputmode="decimal" aria-describedby="income-weeks-hint income-error"><small id="income-weeks-hint">0–52 weeks; allow for time away.</small></div>
+        <div class="sh-income-field"><label for="income-expenses">Estimated weekly expenses ($)</label><input id="income-expenses" name="expenses" type="number" min="0" max="100000" step="0.01" value="15" required inputmode="decimal" aria-describedby="income-expenses-hint income-error"><small id="income-expenses-hint">Per working week; $0–$100,000.</small></div>
+        <div class="sh-income-field sh-income-tax"><label for="income-tax">Estimated tax reserve (%)</label><input id="income-tax" name="tax" type="number" min="0" max="100" step="0.01" value="25" required inputmode="decimal" aria-describedby="income-tax-hint income-error"><small id="income-tax-hint">0–100% of positive profit; not a tax calculation.</small></div>
+        <p id="income-error" class="sh-income-error" role="status"></p>
+        <button type="reset">Reset values</button>
+      </form>
+      <div class="sh-income-results" role="group" aria-label="Estimated income results">
+        <p class="sh-income-total"><span>Estimated annual income after expenses &amp; tax reserve</span><strong data-income-result="net">—</strong></p>
+        <dl class="sh-income-summary">
+          <div><dt>Average weekly net income</dt><dd data-income-result="weekly">—</dd></div>
+          <div><dt>Average monthly net income</dt><dd data-income-result="monthly">—</dd></div>
+          <div><dt>Annual gross income</dt><dd data-income-result="gross">—</dd></div>
+          <div><dt>Annual expenses</dt><dd data-income-result="expenses">—</dd></div>
+          <div><dt>Estimated tax reserve</dt><dd data-income-result="reserve">—</dd></div>
+        </dl>
+        <figure class="sh-income-breakdown" aria-labelledby="income-breakdown-heading">
+          <figcaption id="income-breakdown-heading">Annual income breakdown</figcaption>
+          <div class="sh-income-chart-row"><p><span>Gross income</span><strong data-income-chart="gross">—</strong></p><div class="sh-income-track" aria-hidden="true"><span data-income-bar="gross"></span></div></div>
+          <div class="sh-income-chart-row"><p><span>Expenses</span><strong data-income-chart="expenses">—</strong></p><div class="sh-income-track" aria-hidden="true"><span data-income-bar="expenses"></span></div></div>
+          <div class="sh-income-chart-row"><p><span>Tax reserve</span><strong data-income-chart="reserve">—</strong></p><div class="sh-income-track" aria-hidden="true"><span data-income-bar="reserve"></span></div></div>
+          <div class="sh-income-chart-row"><p><span data-income-net-label>After reserve</span><strong data-income-chart="net">—</strong></p><div class="sh-income-track" aria-hidden="true"><span data-income-bar="net"></span></div></div>
+        </figure>
+        <p class="sh-income-interpretation" data-income-interpretation></p>
+      </div>
+    </div>
+    <p class="sh-sr-only" role="status" aria-atomic="true" data-income-announcement></p>
+  </div>
+  <noscript><p>Enable JavaScript to use this calculator. To estimate manually, multiply hourly earnings by weekly paid hours and working weeks. Subtract expenses for those working weeks, then reserve your chosen percentage of positive profit for taxes.</p></noscript>
+  <p class="sh-income-disclaimer">Estimates only, not financial or tax advice. Weekly expenses apply only to working weeks. Monthly and weekly net averages spread the annual result over 12 months and 52 weeks, including weeks off. The reserve applies only to positive estimated profit and does not calculate your tax liability, withholding, deductions or benefits. Your actual income, costs and tax needs may differ; ask a qualified tax professional about your circumstances.</p>
 </section>
 
 <section class="sh-category" id="clinical" aria-labelledby="clinical-heading">
