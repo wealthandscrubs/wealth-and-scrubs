@@ -17,7 +17,7 @@ tags: ["post"]
   <aside class="sh-note" aria-label="Important guidance and affiliate disclosure"><p>Check employer policies, local rules and personal limits. This is general education, not individualized financial, tax, legal or clinical advice. <a href="/affiliate-disclosure/">Read our affiliate disclosure</a>; linked resources do not guarantee acceptance or paid work.</p><p><strong>Affiliate disclosure:</strong> Wealth &amp; Scrubs may earn a commission if you shop through the Uniform Advantage link, at no extra cost to you. It is labeled as an affiliate link. The other external resources in this guide are non-affiliate links; we do not earn a referral reward from those links.</p></aside>
 </div>
 
-<nav class="sh-index" aria-labelledby="sh-index-heading" id="guide-navigation" tabindex="-1" data-future-finder-slot="">
+<nav class="sh-index" aria-labelledby="sh-index-heading" id="guide-navigation" tabindex="-1">
   <h2 id="sh-index-heading">Choose your starting point</h2>
 
   <ul class="sh-topic-links">
@@ -26,12 +26,40 @@ tags: ["post"]
     <li><a href="#local"><strong>Local options</strong><span>Delivery &amp; reselling / 2 options</span></a></li>
     <li><a href="#business"><strong>Build over time</strong><span>Products, publishing &amp; content / 4 options</span></a></li>
   </ul>
-  <ul class="sh-shortcuts"><li><a href="#compare">Compare all 15</a></li><li><a href="#income-calculator">Income calculator</a></li><li><a href="#weekend-plan">Weekend action plan</a></li><li><a href="#safeguards">Protect your time &amp; money</a></li><li><a href="#questions">FAQs</a></li></ul>
+  <ul class="sh-shortcuts"><li><a href="#side-hustle-finder">Side hustle finder</a></li><li><a href="#compare">Compare all 15</a></li><li><a href="#income-calculator">Income calculator</a></li><li><a href="#weekend-plan">Weekend action plan</a></li><li><a href="#safeguards">Protect your time &amp; money</a></li><li><a href="#questions">FAQs</a></li></ul>
 
   <details><summary>Jump to an individual side hustle</summary><ol>
     <li><a href="#per-diem">Per-diem nursing and CNA shifts</a></li><li><a href="#private-duty">Private-duty nursing</a></li><li><a href="#clinics">Vaccination and screening clinics</a></li><li><a href="#cpr">CPR and BLS instruction</a></li><li><a href="#tutoring">Nursing student tutoring</a></li><li><a href="#virtual-assistance">Healthcare virtual assistance</a></li><li><a href="#remote-support">Remote healthcare support</a></li><li><a href="#writing">Freelance healthcare writing</a></li><li><a href="#research">Paid healthcare research surveys</a></li><li><a href="#delivery">Delivery services</a></li><li><a href="#reselling">Online reselling</a></li><li><a href="#digital-products">Digital product creation</a></li><li><a href="#kdp">Amazon KDP publishing</a></li><li><a href="#affiliate-marketing">Affiliate marketing</a></li><li><a href="#content-creation">Blogging and content creation</a></li>
   </ol></details>
 </nav>
+
+<section class="sh-section sh-finder" id="side-hustle-finder" tabindex="-1" aria-labelledby="finder-heading" data-side-hustle-finder>
+  <h2 id="finder-heading">Find Your Side Hustle Starting Point</h2>
+  <p class="sh-section-lead">A practical shortlist for your background, budget and available time, not a promise of work or income.</p>
+  <div data-finder-ui hidden>
+    <div class="sh-finder-layout">
+      <form class="sh-finder-form" aria-label="Side hustle preferences" novalidate>
+        <div><label for="finder-background">Professional background</label><select id="finder-background" name="background" required><option value="">Choose your background</option><option value="cna">CNA</option><option value="lpn">LPN/LVN</option><option value="rn">RN</option><option value="student">Nursing student</option><option value="other">Other or non-clinical background</option></select></div>
+        <div><label for="finder-environment">Preferred work environment</label><select id="finder-environment" name="environment" required><option value="">Choose an environment</option><option value="home">Work from home</option><option value="person">In person</option><option value="either">Either</option></select></div>
+        <div><label for="finder-budget">Startup budget</label><select id="finder-budget" name="budget" required aria-describedby="finder-budget-hint"><option value="">Choose a budget</option><option value="none">No startup budget</option><option value="low">Under $100</option><option value="medium">$100–$500</option><option value="high">Over $500</option></select></div>
+        <div><label for="finder-time">Available weekly time</label><select id="finder-time" name="time" required><option value="">Choose your available time</option><option value="short">Under 5 hours</option><option value="part">5–10 hours</option><option value="steady">10–20 hours</option><option value="more">Over 20 hours</option></select></div>
+        <div><label for="finder-goal">Primary financial goal</label><select id="finder-goal" name="goal" required><option value="">Choose your goal</option><option value="quick">Earn additional income quickly</option><option value="flexible">Flexible supplemental income</option><option value="business">Build a long-term business</option><option value="scalable">Develop scalable income</option></select></div>
+        <label class="sh-finder-confirm" for="finder-instructor"><input type="checkbox" id="finder-instructor" name="instructor"><span>I already hold current CPR/BLS instructor authorization and the required provider credentials.</span></label>
+        <p id="finder-budget-hint" class="sh-finder-hint">Budget filters assume you already have essential equipment, internet, transport and any current credentials needed. They are not cost quotes; confirm fees and employer-paid supplies first.</p>
+        <button type="reset">Reset choices</button>
+      </form>
+      <div class="sh-finder-results" role="region" aria-labelledby="finder-results-heading">
+        <h3 id="finder-results-heading">Your shortlist</h3>
+        <p class="sh-finder-status" data-finder-status>Complete all five selections for a shortlist.</p>
+        <ol class="sh-finder-list" data-finder-results></ol>
+        <p class="sh-finder-alternative" data-finder-alternative hidden>No close match meets all these choices. We have not relaxed your qualifications, budget or work preferences. Consider a different time or environment only if it is realistic, or use the <a href="#weekend-plan">weekend action plan</a> to choose a smaller first step. The <a href="#compare">full comparison</a> includes training and longer-term routes.</p>
+      </div>
+    </div>
+    <p class="sh-sr-only" role="status" aria-atomic="true" data-finder-announcement></p>
+  </div>
+  <noscript><p>Enable JavaScript for personalized filtering, or use the <a href="#compare">side hustle comparison</a> to review qualifications, costs and income models.</p></noscript>
+  <p class="sh-finder-disclaimer">Educational suggestions, not financial, employment or professional advice. Your selections do not verify a license, competency or permission to practice. Budget and time filters are planning preferences, not formal job requirements. Confirm role-specific qualifications, local scope, supervision, insurance and employer rules. Hiring, study invitations, clients and sales are never guaranteed. Your choices stay in this page's memory and are not saved or sent by the finder.</p>
+</section>
 
 <section class="sh-section" id="compare" aria-labelledby="compare-heading" tabindex="-1">
   <h2 id="compare-heading">The side hustle comparison</h2>

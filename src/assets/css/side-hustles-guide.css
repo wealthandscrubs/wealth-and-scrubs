@@ -97,6 +97,43 @@ html:has(.side-hustles-guide) { scroll-behavior: auto; }
 .side-hustles-guide .sh-related h3 { font-size: 23px; }
 .side-hustles-guide .sh-related p { font-size: 14px; }
 .side-hustles-guide .sh-small { font-size: 13px; max-width: 780px; margin-inline: auto; }
+.side-hustles-guide .sh-finder { border-block: 1px solid #d7b6c0; padding-block: 28px; }
+.side-hustles-guide .sh-finder h2 { font-size: 32px; }
+.side-hustles-guide .sh-finder .sh-section-lead { font-size: 15px; line-height: 1.6; max-width: 650px; }
+.side-hustles-guide .sh-finder [hidden] { display: none; }
+.side-hustles-guide .sh-finder-layout { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.4fr); gap: 48px; align-items: start; }
+.side-hustles-guide .sh-finder-form { display: grid; gap: 14px; min-width: 0; }
+.side-hustles-guide .sh-finder-form > div { min-width: 0; }
+.side-hustles-guide .sh-finder-form label:not(.sh-finder-confirm) { display: block; font: 600 14px/1.5 var(--font-readable); color: var(--sh-wine); margin-bottom: 5px; }
+.side-hustles-guide .sh-finder select { display: block; width: 100%; min-width: 0; min-height: 44px; padding: 8px; border: 1px solid #805164; border-radius: 4px; color: #30252a; background: var(--sh-paper); font: 400 16px/1.5 var(--font-readable); }
+.side-hustles-guide .sh-finder-confirm { display: flex; align-items: start; gap: 10px; padding-block: 8px; font-size: 12px; line-height: 1.6; cursor: pointer; }
+.side-hustles-guide .sh-finder-confirm input { flex: 0 0 20px; width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--sh-wine); }
+.side-hustles-guide .sh-finder-hint { font-size: 12px; line-height: 1.6; color: #58434b; margin: 0; }
+.side-hustles-guide .sh-finder button { justify-self: start; min-height: 44px; padding: 9px 16px; font: 600 14px/1.5 var(--font-readable); border: 1px solid var(--sh-wine); border-radius: 4px; color: var(--sh-paper); background: var(--sh-wine); cursor: pointer; }
+.side-hustles-guide .sh-finder button:hover { background: var(--sh-dark); }
+.side-hustles-guide .sh-finder :is(select, input, button):focus-visible { outline: 3px solid var(--sh-wine); outline-offset: 3px; }
+.side-hustles-guide .sh-finder-results { min-width: 0; border-top: 3px solid var(--sh-gold); padding-top: 16px; }
+.side-hustles-guide .sh-finder-results > h3 { font-size: 26px; margin-bottom: 10px; }
+.side-hustles-guide .sh-finder-status, .side-hustles-guide .sh-finder-alternative { font-size: 14px; line-height: 1.65; }
+.side-hustles-guide .sh-finder-list { list-style: none; padding: 0; margin: 0; }
+.side-hustles-guide .sh-finder-list > li { border-bottom: 1px solid #ddc0c7; padding-block: 18px; }
+.side-hustles-guide .sh-finder-list > li:first-child { padding-top: 6px; }
+.side-hustles-guide .sh-finder-list h4 { font-size: 23px; margin-bottom: 10px; }
+.side-hustles-guide .sh-finder-list p { font-size: 14px; line-height: 1.65; margin-bottom: 8px; }
+.side-hustles-guide .sh-finder-list summary { font-size: 13px; text-decoration: underline; text-underline-offset: 4px; }
+.side-hustles-guide .sh-finder-list dl { margin: 10px 0 14px; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px 24px; }
+.side-hustles-guide .sh-finder-list dt { font-size: 12px; font-weight: 700; color: var(--sh-wine); }
+.side-hustles-guide .sh-finder-list dd { font-size: 13px; line-height: 1.6; margin: 0; }
+.side-hustles-guide .sh-finder-list a { display: inline-block; font-size: 13px; line-height: 1.6; padding-block: 8px; }
+.side-hustles-guide .sh-finder-disclaimer { font-size: 12px; line-height: 1.65; margin: 22px 0 0; max-width: 900px; }
+@media (max-width: 900px) {
+  .side-hustles-guide .sh-finder-layout { grid-template-columns: minmax(0,1fr) minmax(0,1.2fr); gap: 28px; }
+  .side-hustles-guide .sh-finder-list dl { grid-template-columns: minmax(0,1fr); }
+}
+@media (max-width: 600px) {
+  .side-hustles-guide .sh-finder h2 { font-size: 27px; }
+  .side-hustles-guide .sh-finder-layout { grid-template-columns: minmax(0,1fr); gap: 24px; }
+}
 .side-hustles-guide .sh-income { background: var(--sh-blush); border-top: 3px solid var(--sh-gold); padding: 30px; }
 .side-hustles-guide .sh-income h2 { font-size: 32px; }
 .side-hustles-guide .sh-income .sh-section-lead { font-size: 15px; line-height: 1.6; max-width: 650px; }
