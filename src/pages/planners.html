@@ -1,0 +1,159 @@
+---
+layout: layouts/base.njk
+title: "Nurse Planner Binder System — LPN, RN & CNA"
+slug: "planners"
+permalink: "/planners/index.html"
+description: "One binder to keep all year, with monthly themed planner inserts made for LPNs, RNs, and CNAs. Explore binder styles, print inserts, and printable PDFs."
+tags: ["page"]
+# EDIT HERE: ALL PRICES ARE PLACEHOLDERS, not confirmed launch prices.
+# Change these four values to update every displayed price and button label.
+prices:
+  printMonthly: "$9.99"
+  pdfMonthly: "$4.99"
+  printYearly: "$99"
+  digitalYearly: "$49"
+# EDIT HERE: Replace these placeholder links with the real product/payment URLs.
+links:
+  amazon: "#amazon-planner"
+  pdfMonthly: "#stripe-pdf-monthly"
+  printYearly: "#stripe-print-yearly"
+  digitalYearly: "#stripe-digital-yearly"
+waitlistEmail: "brooke.maeLPN@gmail.com"
+# EDIT HERE: Binder style names/finishes and monthly themes are placeholders.
+binderStyles:
+  - name: "Style 1 — name and colour to be confirmed"
+    detail: "Photos coming soon."
+  - name: "Style 2 — name and colour to be confirmed"
+    detail: "Photos coming soon."
+themes:
+  - month: "January"
+    name: "Fresh Start"
+  - month: "February"
+    name: "Heart Health"
+  - month: "March"
+    name: "Spring Reset"
+  - month: "April"
+    name: "Growth"
+  - month: "May"
+    name: "Nurses Week"
+  - month: "June"
+    name: "Summer Ready"
+  - month: "July"
+    name: "Freedom & Flexibility"
+  - month: "August"
+    name: "Back to Routine"
+  - month: "September"
+    name: "New Season"
+  - month: "October"
+    name: "Fall Balance"
+  - month: "November"
+    name: "Gratitude"
+  - month: "December"
+    name: "Rest & Reflect"
+---
+<article class="page-shell planner-system">
+  <header class="page-hero planner-system__hero">
+    <p class="eyebrow">{{ title }}</p>
+    <h1 id="planner-title">One binder. A new planner every month. Made for your profession.</h1>
+    <p>A hardcover binder you keep all year, with a pen holder. Each month, swap in a new themed planner insert. Made by an LPN, for nurses and CNAs.</p>
+  </header>
+
+  <section class="planner-system__section" aria-labelledby="planner-professions">
+    <h2 id="planner-professions">Choose your profession</h2>
+    <div class="planner-system__grid">
+      {% for role in ["LPN", "RN", "CNA"] %}
+      <article class="planner-system__card">
+        <p class="eyebrow">{{ role }}</p>
+        <h3>{{ role }} Life Monthly Planner</h3>
+        <p>Inserts made for {{ "CNAs" if role == "CNA" else role + "s" }}, with a shift tracker, pay / overtime tracker, and role-specific pages.</p>
+        <p class="planner-system__note">Your binder carries the title <strong>{{ role }} Life Monthly Planner</strong>.</p>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="planner-system__section" aria-labelledby="planner-styles">
+    <h2 id="planner-styles">Choose your binder style</h2>
+    <p>Pick your profession first, then pick your style. Each hardcover binder style will be available with your profession’s title and a pen holder.</p>
+    <div class="planner-system__styles">
+      {% for style in binderStyles %}
+      <article class="planner-system__style">
+        <h3>{{ style.name }}</h3>
+        <p class="planner-system__note">{{ style.detail }}</p>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="planner-system__note">The binder is made by a manufacturer. It is not an Amazon KDP product.</p>
+    <a class="text-button" href="mailto:{{ waitlistEmail }}?subject=Planner%20binder%20waitlist">Coming soon — join the waitlist</a>
+  </section>
+
+  <section class="planner-system__section" aria-labelledby="planner-how">
+    <h2 id="planner-how">How it works</h2>
+    <ol class="planner-system__steps">
+      <li><h3>Get the starter kit</h3><p>A hardcover binder with pen holder, a custom pen with the Wealth &amp; Scrubs logo, and your first month’s insert.</p></li>
+      <li><h3>Keep the binder all year</h3><p>Your binder stays with you as the months change.</p></li>
+      <li><h3>Swap in the new themed insert</h3><p>Every month, the old month comes out and the new month goes in.</p></li>
+    </ol>
+    <aside class="planner-system__notice planner-system__starter" aria-labelledby="planner-starter">
+      <h3 id="planner-starter">Starter kit — coming soon</h3>
+      <p>Starter kit price to be confirmed. It includes the hardcover binder with pen holder, the custom pen, and your first month's insert. Join the waitlist below to be told when it opens.</p>
+      <a class="text-button" href="mailto:{{ waitlistEmail }}?subject=Planner%20binder%20waitlist">Join the waitlist</a>
+    </aside>
+  </section>
+
+  <section class="planner-system__section" aria-labelledby="planner-inserts">
+    <h2 id="planner-inserts">Choose how you get your monthly inserts</h2>
+    <p class="planner-system__notice">Preview pricing: all prices below are placeholders and may change. Purchase and subscription links are placeholders; checkout is not available yet.</p>
+    <div class="planner-system__grid planner-system__options">
+      <article class="planner-system__card" id="amazon-planner">
+        <h3>Print, one month at a time</h3>
+        <p>A standalone printed planner book from Amazon (KDP paperback) — <strong>{{ prices.printMonthly }}</strong>. This is a complete bound book for one month, <strong>NOT an insert for the binder.</strong></p>
+        <a class="primary-button" href="{{ links.amazon }}" aria-describedby="planner-link-note">Buy this month on Amazon</a>
+      </article>
+      <article class="planner-system__card" id="stripe-pdf-monthly">
+        <h3>Printable PDF inserts, one month at a time</h3>
+        <p class="planner-system__price">{{ prices.pdfMonthly }} <span>per month</span></p>
+        <p>Download, print it yourself, and put it in your binder.</p>
+        <a class="primary-button" href="{{ links.pdfMonthly }}" aria-describedby="planner-link-note">Get the printable PDF</a>
+      </article>
+      <article class="planner-system__card planner-system__card--featured">
+        <p class="eyebrow">Best value</p>
+        <h3>Yearly insert subscription</h3>
+        <p>One price for the year. A new themed insert every month for 12 months.</p>
+        <p id="stripe-print-yearly"><strong>Print inserts mailed monthly: {{ prices.printYearly }}/year</strong></p>
+        <a class="primary-button" href="{{ links.printYearly }}" aria-describedby="planner-link-note">Subscribe — Print inserts {{ prices.printYearly }}/year</a>
+        <p id="stripe-digital-yearly"><strong>Digital inserts emailed monthly: {{ prices.digitalYearly }}/year</strong></p>
+        <a class="text-button" href="{{ links.digitalYearly }}" aria-describedby="planner-link-note">Subscribe — Digital inserts {{ prices.digitalYearly }}/year</a>
+      </article>
+    </div>
+    <p class="planner-system__note" id="planner-link-note">Placeholder links only — Amazon and Stripe payment links will be added before launch.</p>
+  </section>
+
+  <section class="planner-system__section" aria-labelledby="planner-themes">
+    <h2 id="planner-themes">A new theme every month</h2>
+    <p class="planner-system__note">Planned themes — placeholders that may change.</p>
+    <ul class="planner-system__themes">
+      {% for theme in themes %}
+      <li><strong>{{ theme.month }}</strong><span>{{ theme.name }}</span></li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="planner-system__section" aria-labelledby="planner-coming">
+    <h2 id="planner-coming">Coming soon</h2>
+    <div class="planner-system__accessories">
+      <div><h3>Custom badge reel</h3><p>One simple design with the Wealth &amp; Scrubs logo.</p></div>
+      <div><h3>Custom pen</h3><p>A pen with the Wealth &amp; Scrubs logo, also included in the starter kit.</p></div>
+    </div>
+    <a class="text-button" href="mailto:{{ waitlistEmail }}?subject=Badge%20reel%20and%20custom%20pen%20waitlist">Join the waitlist</a>
+  </section>
+
+  <section class="planner-system__section planner-system__faq" aria-labelledby="planner-faq">
+    <h2 id="planner-faq">FAQ</h2>
+    <details><summary>Is this a full-year planner?</summary><p>No — it’s month to month, with 24 pages per insert, inside a binder you keep.</p></details>
+    <details><summary>What is the binder?</summary><p>A hardcover binder with a pen holder and your profession’s title on it. You keep it all year and swap the inserts.</p></details>
+    <details><summary>How do I get the printable PDF inserts?</summary><p>Printable PDF inserts are coming soon. Join the waitlist and you will be emailed the download link when checkout opens.</p></details>
+    <details><summary>How does the yearly subscription work?</summary><p>You pay once and get a new themed insert every month for 12 months. Choose print inserts mailed monthly or digital inserts emailed monthly.</p></details>
+    <details><summary>Can I cancel?</summary><p>Email <a href="mailto:{{ waitlistEmail }}?subject=Planner%20insert%20cancellation">{{ waitlistEmail }}</a> before the next month ships and I will stop the next one.</p></details>
+  </section>
+</article>
