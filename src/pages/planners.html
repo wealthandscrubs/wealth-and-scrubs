@@ -14,7 +14,8 @@ prices:
   digitalYearly: "$49"
 # EDIT HERE: Replace these placeholder links with the real product/payment URLs.
 links:
-  amazon: "#amazon-planner"
+  amazonLpn: "https://link.amazon/B06FOq6wS"
+  amazonRn: "https://link.amazon/B03qyVY2X"
   pdfMonthly: "#stripe-pdf-monthly"
   printYearly: "#stripe-print-yearly"
   digitalYearly: "#stripe-digital-yearly"
@@ -67,6 +68,11 @@ themes:
         <h3>{{ role }} Life Monthly Planner</h3>
         <p>Inserts made for {{ "CNAs" if role == "CNA" else role + "s" }}, with a shift tracker, pay / overtime tracker, and role-specific pages.</p>
         <p class="planner-system__note">Your binder carries the title <strong>{{ role }} Life Monthly Planner</strong>.</p>
+        {% if role == "LPN" or role == "RN" %}
+        <a class="primary-button" href="{{ links.amazonLpn if role == 'LPN' else links.amazonRn }}" aria-label="Buy {{ role }} Life Monthly Planner on Amazon">Buy on Amazon</a>
+        {% else %}
+        <span class="planner-system__note">Coming Soon</span>
+        {% endif %}
       </article>
       {% endfor %}
     </div>
@@ -108,7 +114,6 @@ themes:
       <article class="planner-system__card" id="amazon-planner">
         <h3>Print, one month at a time</h3>
         <p>A standalone printed planner book from Amazon (KDP paperback) — <strong>{{ prices.printMonthly }}</strong>. This is a complete bound book for one month, <strong>NOT an insert for the binder.</strong></p>
-        <a class="primary-button" href="{{ links.amazon }}" aria-describedby="planner-link-note">Buy this month on Amazon</a>
       </article>
       <article class="planner-system__card" id="stripe-pdf-monthly">
         <h3>Printable PDF inserts, one month at a time</h3>
