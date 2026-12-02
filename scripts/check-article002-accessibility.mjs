@@ -4,6 +4,7 @@ import {calculateIncome, incomeLimits} from '../src/assets/js/side-hustle-income
 
 const {chromium} = await import(process.env.PLAYWRIGHT_MODULE || 'playwright');
 const origin = process.env.PREVIEW_ORIGIN || 'http://127.0.0.1:8082';
+const live = new URL(origin).hostname === 'wealthandscrubs.com';
 const route = '/2026/06/02/15-side-hustles-nurses-can-start-this-weekend/';
 const browser = await chromium.launch({channel:'chrome', headless:true});
 const results = [];
@@ -12,6 +13,7 @@ const cases = [defaults, {...defaults,hourly:0}, {...defaults,expenses:0}, {...d
 try {
   for (const width of [1440,820,390,320]) {
     const page = await browser.newPage({viewport:{width,height:1000}});
+    if(live) await page.addInitScript(()=>{window['ga-disable-G-BBMW70ZFHE']=true;Object.defineProperty(navigator,'doNotTrack',{get:()=> '1'});});
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     page.on('console', message => { if(message.type() === 'error') errors.push(message.text()); });
@@ -84,5 +86,5 @@ try {
     await page.close();
   }
 } finally { await browser.close(); }
-await fs.writeFile('output/playwright/side-hustles-phase6-accessibility.json',JSON.stringify(results,null,2));
+await fs.writeFile(`output/playwright/side-hustles-${live?'phase7-live':'phase6'}-accessibility.json`,JSON.stringify(results,null,2));
 console.log(JSON.stringify(results.map(({width,contrast,calculatorCases,invalidBrowserCases,errors})=>({width,contrast,calculatorCases,invalidBrowserCases,errors})),null,2));

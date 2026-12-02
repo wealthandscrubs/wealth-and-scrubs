@@ -10,6 +10,8 @@ const require=createRequire(path.join(process.cwd(),'package.json'));
 const {load}=require('cheerio');
 const output='output/playwright', checkpoint=process.env.PHASE6_CHECKPOINT;
 const route='/2026/06/02/15-side-hustles-nurses-can-start-this-weekend/',origin=process.env.PREVIEW_ORIGIN || 'http://127.0.0.1:8082';
+const live=new URL(origin).hostname==='wealthandscrubs.com';
+const phase=live?'phase7-live':'phase6';
 const filename='2026-06-02-15-side-hustles-nurses-can-start-this-weekend.html';
 const afterSource=await fs.readFile('src/posts/'+filename,'utf8');
 const prefix=text=>text.match(/^---\n[\s\S]*?\n---\n/)[0];
@@ -107,18 +109,20 @@ async function capture(page,selector,width,height,name) {
   await page.setViewportSize({width,height:Math.max(height,size+200)});
   await page.locator(selector).evaluate(e=>window.scrollTo({top:e.getBoundingClientRect().top+scrollY-120,behavior:'instant'}));
   await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
-  await page.screenshot({path:`${output}/side-hustles-phase6-${name}-${width}.png`});
+  await page.screenshot({path:`${output}/side-hustles-${phase}-${name}-${width}.png`});
   await page.setViewportSize({width,height});
 }
 try {
   for(const [width,height] of [[1440,1000],[820,1180],[390,844],[320,800]]) {
     const page=await browser.newPage({viewport:{width,height},deviceScaleFactor:1});
+    if(live) await page.addInitScript(()=>{window['ga-disable-G-BBMW70ZFHE']=true;Object.defineProperty(navigator,'doNotTrack',{get:()=> '1'});});
     const errors=[];page.on('pageerror',error=>errors.push(error.message));
     assert.equal((await page.goto(origin+route,{waitUntil:'networkidle'})).status(),200);await page.evaluate(()=>document.fonts.ready);
     await page.locator('[data-finder-ui]').waitFor({state:'visible'});
+    if(live) await capture(page,'.sh-opening',width,height,'opening');
     assert.equal(await page.locator('[data-finder-results] > li').count(),0);
     const requests=[];page.on('request',request=>requests.push({url:request.url(),method:request.method(),body:request.postData()}));
-    if(width===1440) {
+    if(width===1440 && !live) {
       const failures=await page.evaluate(matrix=>{
         const form=document.querySelector('.sh-finder-form'),failures=[];
         for(const {choices,expected} of matrix) {
@@ -146,16 +150,16 @@ try {
     await choose(page,base);
     await capture(page,'#side-hustle-finder',width,height,'finder');
     await page.locator('[data-finder-results] summary').first().click();
-    await capture(page,'.sh-finder-results',width,height,'recommendations');
+    if(!live) await capture(page,'.sh-finder-results',width,height,'recommendations');
     await page.locator('[data-finder-results] summary').first().click();
     await choose(page,{...base,background:'cna',environment:'home',budget:'none',time:'short',goal:'flexible',equipment:true});
     await page.locator('[data-hustle="research"] summary').click();
-    await capture(page,'.sh-finder-results',width,height,'existing-resources');
+    if(!live) await capture(page,'.sh-finder-results',width,height,'existing-resources');
     await choose(page,base);
     await page.locator('[data-finder-results] a').first().focus();await page.keyboard.press('Enter');await page.waitForURL('**/#per-diem');
     assert.ok(await page.locator('#per-diem h3').evaluate(e=>{const b=e.getBoundingClientRect();return b.top>=0&&b.top<innerHeight;}));
     await choose(page,{...base,background:'student',budget:'none',time:'short'});
-    assert.ok(await page.locator('[data-finder-alternative]').isVisible());await capture(page,'#side-hustle-finder',width,height,'no-match');
+    assert.ok(await page.locator('[data-finder-alternative]').isVisible());if(!live) await capture(page,'#side-hustle-finder',width,height,'no-match');
     await page.locator('.sh-finder-form button').focus();await page.keyboard.press('Enter');
     await page.waitForFunction(()=>document.querySelector('#finder-background').value==='');
     assert.equal(await page.locator('[data-finder-results] > li').count(),0);assert.equal(await page.locator('#finder-instructor').isChecked(),false);assert.equal(await page.locator('#finder-equipment').isChecked(),false);
@@ -184,6 +188,7 @@ try {
     await page.locator('.sh-shortcuts a[href="#side-hustle-finder"]').focus();await page.keyboard.press('Enter');await page.waitForURL('**/#side-hustle-finder');
     assert.ok(await page.locator('#finder-heading').evaluate(e=>{const b=e.getBoundingClientRect();return b.top>=0&&b.top<innerHeight;}));
     assert.equal(await page.locator('[data-income-result="net"]').textContent(),'$9,540.00');
+    if(live) await capture(page,'#income-calculator',width,height,'calculator');
     await page.locator('#income-hourly').fill('0');assert.equal(await page.locator('[data-income-result="net"]').textContent(),'-$720.00');
     await page.locator('.sh-income button').click();await page.waitForFunction(()=>document.querySelector('[data-income-result="net"]').textContent==='$9,540.00');
     await choose(page,{...base,goal:'flexible'});assert.equal(await page.locator('[data-income-result="net"]').textContent(),'$9,540.00');
@@ -198,6 +203,6 @@ try {
   await page.locator('#per-diem summary').click();assert.ok(await page.locator('#per-diem .sh-support').evaluate(e=>e.open));await context.close();
 } finally {await browser.close();}
 assert.equal(calculateIncome({hourly:35,hours:8,weeks:48,expenses:15,tax:25}).net,9540);
-const result={combinations:matrix.length,noMatchCombinations:noMatches,reachableOpportunities:Object.keys(coverage),coverage,internalLinks:links,changedHtml,incomeModuleUnchanged:true,incomeMarkupUnchanged:true,articleSectionsUnchanged:14,researchResourceUpdated:true,responsive};
-await fs.writeFile(`${output}/side-hustles-phase6-validation.json`,JSON.stringify(result,null,2));
+const result={origin,live,exhaustiveDomMatrix:!live,combinations:matrix.length,noMatchCombinations:noMatches,reachableOpportunities:Object.keys(coverage),coverage,internalLinks:links,changedHtml,incomeModuleUnchanged:checkpoint?true:null,incomeMarkupUnchanged:checkpoint?true:null,articleSectionsUnchanged:checkpoint?14:null,researchResourceUpdated:true,responsive};
+await fs.writeFile(`${output}/side-hustles-${phase}-validation.json`,JSON.stringify(result,null,2));
 console.log(JSON.stringify(result,null,2));

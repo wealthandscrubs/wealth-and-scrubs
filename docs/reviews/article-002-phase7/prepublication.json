@@ -1,0 +1,37 @@
+{
+  "recordedAt": "2026-12-02T00:44:12.266Z",
+  "productionCommit": "a04dae03f3a9f94130fba86599734a78a8fc5327",
+  "worker": "wealth-and-scrubs",
+  "deployment": {
+    "id": "e294cf13-1e3f-446e-9fb0-26de1f6308b2",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "84ea3070-1a7c-402d-9d12-7f10aa148e91",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-30T17:06:30.668211Z"
+  },
+  "configuration": {
+    "git_repository": {
+      "repo_id": "1275763162",
+      "repo_name": "wealth-and-scrubs",
+      "provider_type": "github",
+      "provider_account_id": "295507983",
+      "provider_account_name": "wealthandscrubs",
+      "grant_id": null,
+      "branch": "main"
+    },
+    "build_command": "pnpm run build",
+    "deploy_command": "npx wrangler deploy"
+  },
+  "amwa": {
+    "url": "https://www.amwa.org/page/career",
+    "normalBrowser": "Career - American Medical Writers Association; visible career guides and freelance directory; exact URL retained"
+  }
+}
