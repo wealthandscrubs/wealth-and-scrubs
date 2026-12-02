@@ -180,15 +180,18 @@ Avoid:
 
 ## Imagery
 
+Follow the permanent photography standards and article-specific briefs in `PROJECT_INSTRUCTIONS.md`. Do not use AI-generated people, faces, hands, or human figures. Favor original object, environment, texture, product, and still-life compositions with realistic lighting and the article's established palette. Use approximately 2-3 meaningful photographs unless otherwise approved; do not substitute recolored copies of the same composition. Avoid unnecessary embedded text and preserve authentic branded-product appearances.
+
 Use imagery that makes the topic more concrete:
 
-- Nurses, scrubs, shift work, meal prep, wellness, planners, budgeting, travel, home organization, products, and app screenshots.
+- Scrubs, nursing accessories, shift-work environments, meal prep, wellness, planners, budgeting, travel, home organization, products, and app screenshots.
 - Existing Wealth & Scrubs logo/banner assets in `src/assets/uploads/`.
 - Clear, bright, trustworthy images that support the page topic.
 
 Avoid:
 
 - Dark, blurry, cropped, or purely atmospheric stock images.
+- Generic stock photography or repetitive AI-generated compositions.
 - Random decorative imagery unrelated to the article.
 - Images that make affiliate content look spammy.
 

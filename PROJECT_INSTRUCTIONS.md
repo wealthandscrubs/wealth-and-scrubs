@@ -100,9 +100,24 @@ Current live category names and URLs should remain stable unless the site owner 
 - Do not compromise accuracy, reader trust, or relevance for commission potential.
 
 ## Image Usage and Performance Standards
-- Prioritize image quality and relevance over quantity. Use approximately 2-3 editorial images for standard articles and no more than 5 for comprehensive guides unless the owner approves more.
+- Prioritize image quality and relevance over quantity. Use approximately 2-3 meaningful photographs per article unless the owner explicitly approves a different number.
 - Do not create an image for every section. Reuse relevant existing website images when appropriate, and use typography, subtle background colors, dividers, whitespace, and editorial layouts for visual variety.
 - Use authentic, authorized product photography for affiliate recommendations. Do not generate inaccurate images of products.
 - Optimize images as WebP or AVIF where supported. Lazy-load below-the-fold images and prioritize fast loading and mobile performance.
 - Avoid repetitive AI-generated images and unnecessary decorative photographs.
 - The Night Shift Survival Guide has five approved editorial photographs. Retain those photographs and do not generate additional editorial images during remaining development phases without explicit approval.
+
+## Permanent Photography and Visual Standards
+- Apply these standards to all future Wealth & Scrubs website development unless the owner explicitly requests otherwise. Preserve previously approved published imagery unless its replacement is specifically requested.
+- Do not use AI-generated people, faces, hands, or human figures.
+- Focus on objects, environments, products, textures, and creative still-life compositions.
+- Maintain a sophisticated, feminine, luxurious editorial aesthetic with realistic lighting, shadows, and textures. Match the established palette of the individual article.
+- Avoid generic stock photography and repetitive AI-generated compositions. Do not reuse the same photograph with only background-color changes.
+- Avoid unnecessary text embedded in website photographs.
+- Preserve authentic branded-product appearances and use authorized product photography; do not generate inaccurate product representations.
+- Follow the image-count, optimization, lazy-loading, and mobile-performance requirements above.
+
+### Article 002 Photography Brief
+- Article: "15 Side Hustles Nurses Can Start This Weekend."
+- Potential subjects: an elegant financial-planning workspace; nursing accessories beside business essentials; a sophisticated home office; budgeting notebooks and calculators; digital business tools; small-business packaging and supplies.
+- Prioritize original, luxurious, professional compositions without people. This photography brief alone does not authorize starting the article redesign or generating images.

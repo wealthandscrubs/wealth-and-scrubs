@@ -1,0 +1,333 @@
+[
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "overflow": [],
+    "unlabeled": [],
+    "contrast": {
+      "checked": 747,
+      "minimum": 6.13285810650949,
+      "failures": []
+    },
+    "focus": {
+      "color": "rgb(214, 180, 106)",
+      "style": "solid"
+    },
+    "touchTargets": "44px tool controls; 24px return links; inline text links excepted",
+    "calculatorCases": 11,
+    "invalidBrowserCases": 20,
+    "images": [
+      {
+        "src": "http://127.0.0.1:8082/img/MRz2mH_JC8-48.webp",
+        "visible": false,
+        "loaded": false,
+        "alt": "",
+        "loading": "lazy",
+        "width": 48,
+        "height": 48
+      },
+      {
+        "src": "http://127.0.0.1:8082/img/mm9KxHv-eO-960.webp",
+        "visible": true,
+        "loaded": true,
+        "alt": "Rose-gold stethoscope and jeweled crown on burgundy satin",
+        "loading": "lazy",
+        "width": 771,
+        "height": 156
+      }
+    ],
+    "resources": {
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8082/assets/css/site.css?v=20260906-home-final",
+          "bytes": 123641,
+          "duration": 25
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/css/side-hustles-guide.css?v=phase6",
+          "bytes": 21972,
+          "duration": 27
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/js/side-hustle-income.js?v=phase4",
+          "bytes": 4746,
+          "duration": 28
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/js/side-hustle-finder.js?v=phase6",
+          "bytes": 17059,
+          "duration": 29
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/js/site.js",
+          "bytes": 1145,
+          "duration": 33
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/uploads/wealth-and-scrubs-icon-192.png",
+          "bytes": 41836,
+          "duration": 4
+        },
+        {
+          "name": "http://127.0.0.1:8082/img/mm9KxHv-eO-960.webp",
+          "bytes": 92384,
+          "duration": 104
+        }
+      ],
+      "domContentLoaded": 987
+    },
+    "errors": []
+  },
+  {
+    "width": 820,
+    "scrollWidth": 820,
+    "overflow": [],
+    "unlabeled": [],
+    "contrast": {
+      "checked": 747,
+      "minimum": 6.13285810650949,
+      "failures": []
+    },
+    "focus": {
+      "color": "rgb(214, 180, 106)",
+      "style": "solid"
+    },
+    "touchTargets": "44px tool controls; 24px return links; inline text links excepted",
+    "calculatorCases": 11,
+    "invalidBrowserCases": 20,
+    "images": [
+      {
+        "src": "http://127.0.0.1:8082/img/MRz2mH_JC8-48.webp",
+        "visible": true,
+        "loaded": true,
+        "alt": "",
+        "loading": "lazy",
+        "width": 46,
+        "height": 46
+      },
+      {
+        "src": "http://127.0.0.1:8082/img/mm9KxHv-eO-960.webp",
+        "visible": true,
+        "loaded": true,
+        "alt": "Rose-gold stethoscope and jeweled crown on burgundy satin",
+        "loading": "lazy",
+        "width": 784,
+        "height": 132
+      }
+    ],
+    "resources": {
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8082/assets/css/site.css?v=20260906-home-final",
+          "bytes": 123641,
+          "duration": 49
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/css/side-hustles-guide.css?v=phase6",
+          "bytes": 21972,
+          "duration": 46
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/js/side-hustle-income.js?v=phase4",
+          "bytes": 4746,
+          "duration": 49
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/js/side-hustle-finder.js?v=phase6",
+          "bytes": 17059,
+          "duration": 50
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/js/site.js",
+          "bytes": 1145,
+          "duration": 60
+        },
+        {
+          "name": "http://127.0.0.1:8082/img/MRz2mH_JC8-48.webp",
+          "bytes": 1004,
+          "duration": 3
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/uploads/wealth-and-scrubs-icon-192.png",
+          "bytes": 41836,
+          "duration": 3
+        },
+        {
+          "name": "http://127.0.0.1:8082/img/mm9KxHv-eO-960.webp",
+          "bytes": 92384,
+          "duration": 18
+        }
+      ],
+      "domContentLoaded": 1050
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "overflow": [],
+    "unlabeled": [],
+    "contrast": {
+      "checked": 794,
+      "minimum": 6.13285810650949,
+      "failures": []
+    },
+    "focus": {
+      "color": "rgb(214, 180, 106)",
+      "style": "solid"
+    },
+    "touchTargets": "44px tool controls; 24px return links; inline text links excepted",
+    "calculatorCases": 11,
+    "invalidBrowserCases": 20,
+    "images": [
+      {
+        "src": "http://127.0.0.1:8082/img/MRz2mH_JC8-48.webp",
+        "visible": true,
+        "loaded": true,
+        "alt": "",
+        "loading": "lazy",
+        "width": 36,
+        "height": 36
+      },
+      {
+        "src": "http://127.0.0.1:8082/img/mm9KxHv-eO-480.webp",
+        "visible": true,
+        "loaded": true,
+        "alt": "Rose-gold stethoscope and jeweled crown on burgundy satin",
+        "loading": "lazy",
+        "width": 354,
+        "height": 132
+      }
+    ],
+    "resources": {
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8082/assets/css/site.css?v=20260906-home-final",
+          "bytes": 123641,
+          "duration": 23
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/css/side-hustles-guide.css?v=phase6",
+          "bytes": 21972,
+          "duration": 24
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/js/side-hustle-income.js?v=phase4",
+          "bytes": 4746,
+          "duration": 27
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/js/side-hustle-finder.js?v=phase6",
+          "bytes": 17059,
+          "duration": 27
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/js/site.js",
+          "bytes": 1145,
+          "duration": 30
+        },
+        {
+          "name": "http://127.0.0.1:8082/img/MRz2mH_JC8-48.webp",
+          "bytes": 1004,
+          "duration": 11
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/uploads/wealth-and-scrubs-icon-192.png",
+          "bytes": 41836,
+          "duration": 4
+        },
+        {
+          "name": "http://127.0.0.1:8082/img/mm9KxHv-eO-480.webp",
+          "bytes": 29880,
+          "duration": 17
+        }
+      ],
+      "domContentLoaded": 714
+    },
+    "errors": []
+  },
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "overflow": [],
+    "unlabeled": [],
+    "contrast": {
+      "checked": 794,
+      "minimum": 6.13285810650949,
+      "failures": []
+    },
+    "focus": {
+      "color": "rgb(214, 180, 106)",
+      "style": "solid"
+    },
+    "touchTargets": "44px tool controls; 24px return links; inline text links excepted",
+    "calculatorCases": 11,
+    "invalidBrowserCases": 20,
+    "images": [
+      {
+        "src": "http://127.0.0.1:8082/img/MRz2mH_JC8-48.webp",
+        "visible": true,
+        "loaded": true,
+        "alt": "",
+        "loading": "lazy",
+        "width": 36,
+        "height": 36
+      },
+      {
+        "src": "http://127.0.0.1:8082/img/mm9KxHv-eO-480.webp",
+        "visible": true,
+        "loaded": true,
+        "alt": "Rose-gold stethoscope and jeweled crown on burgundy satin",
+        "loading": "lazy",
+        "width": 284,
+        "height": 132
+      }
+    ],
+    "resources": {
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8082/assets/css/site.css?v=20260906-home-final",
+          "bytes": 123641,
+          "duration": 24
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/css/side-hustles-guide.css?v=phase6",
+          "bytes": 21972,
+          "duration": 23
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/js/side-hustle-income.js?v=phase4",
+          "bytes": 4746,
+          "duration": 28
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/js/side-hustle-finder.js?v=phase6",
+          "bytes": 17059,
+          "duration": 26
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/js/site.js",
+          "bytes": 1145,
+          "duration": 32
+        },
+        {
+          "name": "http://127.0.0.1:8082/img/MRz2mH_JC8-48.webp",
+          "bytes": 1004,
+          "duration": 16
+        },
+        {
+          "name": "http://127.0.0.1:8082/assets/uploads/wealth-and-scrubs-icon-192.png",
+          "bytes": 41836,
+          "duration": 5
+        },
+        {
+          "name": "http://127.0.0.1:8082/img/mm9KxHv-eO-480.webp",
+          "bytes": 29880,
+          "duration": 16
+        }
+      ],
+      "domContentLoaded": 564
+    },
+    "errors": []
+  }
+]
