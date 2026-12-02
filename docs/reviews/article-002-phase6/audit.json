@@ -1,0 +1,407 @@
+{
+  "checkedAt": "2026-12-02T00:04:31.784Z",
+  "seo": {
+    "title": "15 Side Hustles Nurses Can Start This Weekend | Wealth & Scrubs",
+    "description": "Compare 15 nurse side hustles by qualifications, costs, income model and time to paid work, with practical first steps for CNAs, LPNs, RNs and students.",
+    "canonical": "https://wealthandscrubs.com/2026/06/02/15-side-hustles-nurses-can-start-this-weekend/",
+    "schema": {
+      "@type": "BlogPosting",
+      "@id": "https://wealthandscrubs.com/2026/06/02/15-side-hustles-nurses-can-start-this-weekend/#article",
+      "headline": "15 Side Hustles Nurses Can Start This Weekend",
+      "description": "Compare 15 nurse side hustles by qualifications, costs, income model and time to paid work, with practical first steps for CNAs, LPNs, RNs and students.",
+      "datePublished": "2026-06-02T00:00:00.000Z",
+      "dateModified": "2026-12-01T00:00:00.000Z",
+      "author": {
+        "@type": "Person",
+        "name": "Brooke | Wealth & Scrubs"
+      },
+      "publisher": {
+        "@id": "https://wealthandscrubs.com/#organization"
+      },
+      "mainEntityOfPage": "https://wealthandscrubs.com/2026/06/02/15-side-hustles-nurses-can-start-this-weekend/",
+      "image": "https://wealthandscrubs.com/assets/uploads/article-002-social.webp"
+    },
+    "headingHierarchy": "passed",
+    "sitemap": "passed",
+    "indexability": "passed"
+  },
+  "affiliate": {
+    "link": "https://uniformadvantage.sjv.io/rEyxQd",
+    "disclosureBeforeRecommendation": true,
+    "trackingUnchanged": true
+  },
+  "calculations": [
+    {
+      "name": "defaults",
+      "inputs": {
+        "hourly": 35,
+        "hours": 8,
+        "weeks": 48,
+        "expenses": 15,
+        "tax": 25
+      },
+      "result": {
+        "gross": 13440,
+        "expenses": 720,
+        "profit": 12720,
+        "reserve": 3180,
+        "net": 9540,
+        "monthly": 795,
+        "weekly": 183.46153846153845
+      }
+    },
+    {
+      "name": "zero earnings",
+      "inputs": {
+        "hourly": 0,
+        "hours": 8,
+        "weeks": 48,
+        "expenses": 15,
+        "tax": 25
+      },
+      "result": {
+        "gross": 0,
+        "expenses": 720,
+        "profit": -720,
+        "reserve": 0,
+        "net": -720,
+        "monthly": -60,
+        "weekly": -13.846153846153847
+      }
+    },
+    {
+      "name": "zero expenses",
+      "inputs": {
+        "hourly": 35,
+        "hours": 8,
+        "weeks": 48,
+        "expenses": 0,
+        "tax": 25
+      },
+      "result": {
+        "gross": 13440,
+        "expenses": 0,
+        "profit": 13440,
+        "reserve": 3360,
+        "net": 10080,
+        "monthly": 840,
+        "weekly": 193.84615384615384
+      }
+    },
+    {
+      "name": "loss",
+      "inputs": {
+        "hourly": 1,
+        "hours": 1,
+        "weeks": 48,
+        "expenses": 20,
+        "tax": 25
+      },
+      "result": {
+        "gross": 48,
+        "expenses": 960,
+        "profit": -912,
+        "reserve": 0,
+        "net": -912,
+        "monthly": -76,
+        "weekly": -17.53846153846154
+      }
+    },
+    {
+      "name": "decimals",
+      "inputs": {
+        "hourly": 28.75,
+        "hours": 7.5,
+        "weeks": 46.5,
+        "expenses": 12.34,
+        "tax": 22.5
+      },
+      "result": {
+        "gross": 10026.5625,
+        "expenses": 573.81,
+        "profit": 9452.7525,
+        "reserve": 2126.8693125,
+        "net": 7325.8831875000005,
+        "monthly": 610.490265625,
+        "weekly": 140.88236899038463
+      }
+    },
+    {
+      "name": "all zero",
+      "inputs": {
+        "hourly": 0,
+        "hours": 0,
+        "weeks": 0,
+        "expenses": 0,
+        "tax": 0
+      },
+      "result": {
+        "gross": 0,
+        "expenses": 0,
+        "profit": 0,
+        "reserve": 0,
+        "net": 0,
+        "monthly": 0,
+        "weekly": 0
+      }
+    },
+    {
+      "name": "zero weeks",
+      "inputs": {
+        "hourly": 35,
+        "hours": 8,
+        "weeks": 0,
+        "expenses": 15,
+        "tax": 25
+      },
+      "result": {
+        "gross": 0,
+        "expenses": 0,
+        "profit": 0,
+        "reserve": 0,
+        "net": 0,
+        "monthly": 0,
+        "weekly": 0
+      }
+    },
+    {
+      "name": "zero hours",
+      "inputs": {
+        "hourly": 35,
+        "hours": 0,
+        "weeks": 48,
+        "expenses": 15,
+        "tax": 25
+      },
+      "result": {
+        "gross": 0,
+        "expenses": 720,
+        "profit": -720,
+        "reserve": 0,
+        "net": -720,
+        "monthly": -60,
+        "weekly": -13.846153846153847
+      }
+    },
+    {
+      "name": "no reserve",
+      "inputs": {
+        "hourly": 35,
+        "hours": 8,
+        "weeks": 48,
+        "expenses": 15,
+        "tax": 0
+      },
+      "result": {
+        "gross": 13440,
+        "expenses": 720,
+        "profit": 12720,
+        "reserve": 0,
+        "net": 12720,
+        "monthly": 1060,
+        "weekly": 244.6153846153846
+      }
+    },
+    {
+      "name": "full reserve",
+      "inputs": {
+        "hourly": 35,
+        "hours": 8,
+        "weeks": 48,
+        "expenses": 15,
+        "tax": 100
+      },
+      "result": {
+        "gross": 13440,
+        "expenses": 720,
+        "profit": 12720,
+        "reserve": 12720,
+        "net": 0,
+        "monthly": 0,
+        "weekly": 0
+      }
+    },
+    {
+      "name": "bounds",
+      "inputs": {
+        "hourly": 10000,
+        "hours": 168,
+        "weeks": 52,
+        "expenses": 100000,
+        "tax": 100
+      },
+      "result": {
+        "gross": 87360000,
+        "expenses": 5200000,
+        "profit": 82160000,
+        "reserve": 82160000,
+        "net": 0,
+        "monthly": 0,
+        "weekly": 0
+      }
+    }
+  ],
+  "invalidValues": 45,
+  "external": [
+    {
+      "url": "https://www.ncsbn.org/membership/us-members/contact-bon.page",
+      "status": 200,
+      "destination": "https://www.ncsbn.org/membership/us-members/contact-bon.page"
+    },
+    {
+      "url": "https://www.ncbon.com/rnlpn-laws-rules",
+      "status": 403,
+      "destination": "https://www.ncbon.com/rnlpn-laws-rules"
+    },
+    {
+      "url": "https://uniformadvantage.sjv.io/rEyxQd",
+      "status": 200,
+      "destination": "https://www.uniformadvantage.com/?irclickid=XCESVMXarxyZRyVVvJ2EoxlYUkrRlNyZQ2DY2w0&sharedid=&irpid=6872210&irgwc=1&afsrc=1"
+    },
+    {
+      "url": "https://jobs.mayoclinic.org/nursing",
+      "status": 200,
+      "destination": "https://jobs.mayoclinic.org/nursing"
+    },
+    {
+      "url": "https://jobs.bayada.com/en/careers/nursing/",
+      "status": 403,
+      "destination": "https://jobs.bayada.com/en/careers/nursing/"
+    },
+    {
+      "url": "https://jobs.cvshealth.com/us/en/home",
+      "status": 200,
+      "destination": "https://jobs.cvshealth.com/us/en/home"
+    },
+    {
+      "url": "https://cpr.heart.org/en/resources/aha-instructors/become-an-instructor",
+      "status": 403,
+      "destination": "https://cpr.heart.org/en/resources/aha-instructors/become-an-instructor"
+    },
+    {
+      "url": "https://support.wyzant.com/tutors/tutor-account/tutor-registration-faqs/",
+      "status": 200,
+      "destination": "https://support.wyzant.com/tutors/tutor-account/tutor-registration-faqs/"
+    },
+    {
+      "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/index.html",
+      "status": 403,
+      "destination": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/index.html"
+    },
+    {
+      "url": "https://support.upwork.com/hc/en-us/articles/24492534968211-How-to-sign-up-as-a-freelancer-on-Upwork",
+      "status": 403,
+      "destination": "https://support.upwork.com/hc/en-us/articles/24492534968211-How-to-sign-up-as-a-freelancer-on-Upwork"
+    },
+    {
+      "url": "https://careers.unitedhealthgroup.com/search-jobs?k=customer+service+remote",
+      "status": 200,
+      "destination": "https://careers.unitedhealthgroup.com/search-jobs?k=customer+service+remote"
+    },
+    {
+      "url": "https://www.amwa.org/page/career",
+      "status": 403,
+      "destination": "https://www.amwa.org/page/career"
+    },
+    {
+      "url": "https://www.sermo.com/membership/surveys/nurses/",
+      "status": 200,
+      "destination": "https://www.sermo.com/membership/surveys/nurses/"
+    },
+    {
+      "url": "https://support.sermo.com/hc/en-us/articles/15490656553755-How-to-earn-on-Sermo",
+      "status": 403,
+      "destination": "https://support.sermo.com/hc/en-us/articles/15490656553755-How-to-earn-on-Sermo"
+    },
+    {
+      "url": "https://support.m3globalresearch.com/hc/en-us/articles/35642387067533-Who-can-become-a-M3-Global-Research-member",
+      "status": 403,
+      "destination": "https://support.m3globalresearch.com/hc/en-us/articles/35642387067533-Who-can-become-a-M3-Global-Research-member"
+    },
+    {
+      "url": "https://dasher.doordash.com/en-us/requirements",
+      "status": 200,
+      "destination": "https://dasher.doordash.com/en-us/requirements"
+    },
+    {
+      "url": "https://www.ebay.com/sellercenter/selling/start-selling-on-ebay/seller-fees",
+      "status": 200,
+      "destination": "https://www.ebay.com/sellercenter/selling/start-selling-on-ebay/seller-fees"
+    },
+    {
+      "url": "https://www.etsy.com/legal/fees/",
+      "status": 403,
+      "destination": "https://www.etsy.com/legal/fees/"
+    },
+    {
+      "url": "https://www.canva.com/policies/content-license-agreement/",
+      "status": 403,
+      "destination": "https://www.canva.com/policies/content-license-agreement/"
+    },
+    {
+      "url": "https://kdp.amazon.com/en_US/help/topic/G201834340",
+      "status": 200,
+      "destination": "https://kdp.amazon.com/en_US/help/topic/G201834340"
+    },
+    {
+      "url": "https://kdp.amazon.com/en_US/help/topic/GHKDSCW2KQ3K4UU4",
+      "status": 200,
+      "destination": "https://kdp.amazon.com/en_US/help/topic/GHKDSCW2KQ3K4UU4"
+    },
+    {
+      "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+      "status": 403,
+      "destination": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers"
+    },
+    {
+      "url": "https://impact.com/partners/",
+      "status": 200,
+      "destination": "https://impact.com/partners/"
+    },
+    {
+      "url": "https://www.cj.com/publisher",
+      "status": 200,
+      "destination": "https://www.cj.com/publisher"
+    },
+    {
+      "url": "https://www.awin.com/us/publishers/content-creator-influencer",
+      "status": 200,
+      "destination": "https://www.awin.com/us/publishers/content-creator-influencer"
+    },
+    {
+      "url": "https://rakutenadvertising.com/publishers/",
+      "status": 200,
+      "destination": "https://rakutenadvertising.com/publishers/"
+    },
+    {
+      "url": "https://support.google.com/youtube/answer/72851",
+      "status": 200,
+      "destination": "https://support.google.com/youtube/answer/72851"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/gig-economy-tax-center",
+      "status": 200,
+      "destination": "https://www.irs.gov/businesses/gig-economy-tax-center"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center",
+      "status": 200,
+      "destination": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/job-scams",
+      "status": 403,
+      "destination": "https://consumer.ftc.gov/articles/job-scams"
+    },
+    {
+      "url": "https://www.sba.gov/counseling/plan-your-business/",
+      "status": 200,
+      "destination": "https://www.sba.gov/counseling/plan-your-business/"
+    },
+    {
+      "url": "https://www.bls.gov/ooh/healthcare/medical-transcriptionists.htm",
+      "status": 403,
+      "destination": "https://www.bls.gov/ooh/healthcare/medical-transcriptionists.htm"
+    }
+  ]
+}

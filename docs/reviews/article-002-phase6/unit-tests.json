@@ -1,0 +1,8 @@
+{
+  "test": "/Users/brookemae/Documents/wealthandscrubs-night-shift-review/scripts/check-side-hustle-finder.mjs",
+  "combinations": 3840,
+  "reachable": 15,
+  "noMatches": 750,
+  "calculatorRegression": "passed",
+  "result": "passed"
+}

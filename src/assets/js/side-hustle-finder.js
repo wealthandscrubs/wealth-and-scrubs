@@ -18,7 +18,7 @@ export const hustleProfiles = [
   {id:'virtual-assistance', name:'Healthcare virtual assistance', backgrounds:allBackgrounds, environments:['home'], budget:1, time:2, goals:{flexible:10, business:9}, fit:'Fits an ongoing home-based administrative service rather than extra bedside shifts.', startup:'A secure workspace, client-approved systems, reliable equipment and a written service agreement.', qualifications:'The requested administrative skills and privacy training; clinical duties require separate appropriate authorization.', income:'Active hourly, project or retainer fees.', considerations:'Clients may need regular daytime availability. Use approved access controls and any required privacy agreement before handling records.'},
   {id:'remote-support', name:'Remote healthcare support', backgrounds:allBackgrounds, environments:['home'], budget:1, time:2, goals:{flexible:9}, fit:'Prioritizes home-based support with a defined employer schedule.', startup:'Private workspace, internet and employer-specified equipment; verify who supplies it.', qualifications:'For this shortlist, nonclinical support only, subject to the employer\'s skills and location requirements. Clinical vacancies require their specified licenses.', income:'Active employee wages or contract pay.', considerations:'Remote does not mean choose-your-own hours. Hiring, scheduled training and available part-time shifts determine suitability.'},
   {id:'writing', name:'Freelance healthcare writing', backgrounds:allBackgrounds, environments:['home'], budget:0, time:1, goals:{flexible:10, business:8}, fit:'Turns writing and research skills into deadline-based home projects.', startup:'Use an existing device and internet for original samples; check any optional tools and client costs.', qualifications:'Demonstrable writing, sourcing and editing ability; represent your actual background and expertise honestly.', income:'Active commissioned project fees.', considerations:'A nursing title does not prove writing skill. Client acquisition, revisions and invoicing take time; keep patient details out.'},
-  {id:'research', name:'Paid healthcare research surveys', backgrounds:['rn'], environments:['home'], budget:0, time:0, goals:{flexible:5}, fit:'May fit short at-home gaps for an eligible registered nurse.', startup:'Use an existing device; do not pay for promised study access.', qualifications:'Verified RN credentials plus the panel\'s country, specialty and study criteria. Invitations are not automatic.', income:'Occasional study honoraria, not regular wages.', considerations:'Not dependable quick income. Screening can exclude you and invitations may never arrive. The finder conservatively limits this route to RN backgrounds.'},
+  {id:'research', name:'Paid healthcare research surveys', backgrounds:['cna', ...nurses], environments:['home'], budget:0, time:0, goals:{flexible:5}, fit:'May fit short at-home gaps for a healthcare professional exploring research-panel applications.', startup:'Use an existing device; do not pay for promised study access.', qualifications:'Current healthcare work and panel verification, country and study criteria. M3 welcomes healthcare-professional applications beyond RNs; Sermo\'s linked nurse guidance is RN-specific.', income:'Occasional study honoraria, not regular wages.', considerations:'Membership is not acceptance into a paid study. LPN/CNA suggestions use M3\'s broad healthcare-professional membership policy, not confirmation of a particular study. Invitations may never arrive; this is not dependable quick income.'},
   {id:'delivery', name:'Delivery services', backgrounds:allBackgrounds, environments:['person'], budget:1, time:0, goals:{quick:7, flexible:8}, fit:'Offers local, active work in smaller available time blocks.', startup:'Suitable transport, phone/data, operating money, permitted supplies and appropriate delivery insurance.', qualifications:'Platform-specific age, documentation, transport and screening requirements; no nursing license needed.', income:'Active gig pay and tips minus operating costs.', considerations:'Count unpaid waiting, travel, insurance and vehicle wear. Platform approval, local demand and payout rules affect first earnings.'},
   {id:'reselling', name:'Online reselling', backgrounds:allBackgrounds, environments:['home','person'], budget:1, time:0, goals:{quick:6, flexible:7, business:7}, fit:'Can start with owned items and fit listing work around smaller time blocks.', startup:'Permitted owned items, packing and a plan for shipping, fees, returns and payouts.', qualifications:'An eligible seller/payment account and compliance with marketplace and local rules.', income:'Variable net sale proceeds; not automatically repeatable profit.', considerations:'For home-only work, confirm carrier pickup or another workable dispatch arrangement. Do not buy inventory or count unsold listings as income.'},
   {id:'digital-products', name:'Digital product creation', backgrounds:allBackgrounds, environments:['home'], budget:0, time:1, goals:{business:11, scalable:12}, fit:'Builds an original file that could be sold repeatedly rather than paid only by the hour.', startup:'Draft with existing tools and your own rights-cleared assets; check selling/payment fees before choosing a channel.', qualifications:'Original content, usable design and the right to sell every included asset; no general nursing license requirement.', income:'Potential repeat product sales, less costs.', considerations:'A no-budget starting point means creating and testing, not a free storefront guarantee. Demand, sales and profit can be zero.'},
@@ -28,6 +28,8 @@ export const hustleProfiles = [
 ];
 
 const budgetRanks = {none:0, low:1, medium:2, high:3};
+// Only these routes can start with existing/provided resources and no new equipment purchase.
+const existingResourceRoutes = new Set(['cpr','tutoring','virtual-assistance','remote-support','kdp']);
 const timeRanks = {short:0, part:1, steady:2, more:3};
 const goalReasons = {
   quick:'Your goal favors applications, bookings or existing-item sales over building an audience; first earnings are still uncertain.',
@@ -41,7 +43,7 @@ export function findSideHustles(choices) {
   return hustleProfiles.filter(profile =>
     profile.backgrounds.includes(choices.background) &&
     (choices.environment === 'either' || profile.environments.includes(choices.environment)) &&
-    profile.budget <= budgetRanks[choices.budget] &&
+    (choices.equipment === true && existingResourceRoutes.has(profile.id) ? 0 : profile.budget) <= budgetRanks[choices.budget] &&
     profile.time <= timeRanks[choices.time] &&
     Object.hasOwn(profile.goals, choices.goal) &&
     (!profile.instructor || choices.instructor === true)
@@ -54,7 +56,9 @@ export function findSideHustles(choices) {
     let qualifications = profile.qualifications;
     if (profile.id === 'per-diem' && choices.background === 'cna') qualifications = 'Current CNA registry/certification status and employer competency checks for CNA assignments only, not licensed nursing duties.';
     if (profile.id === 'tutoring' && ['cna','student'].includes(choices.background)) qualifications = 'Peer or prerequisite tutoring in subjects you can demonstrate, with any required school/platform approval. Do not offer licensed nursing instruction.';
-    return {...profile, qualifications, why:`${profile.fit} ${environment}`};
+    const existingResources = choices.equipment === true && existingResourceRoutes.has(profile.id);
+    const startup = existingResources ? `${profile.startup} This match assumes the resources you confirmed are already available; verify remaining fees and costs before proceeding.` : profile.startup;
+    return {...profile, startup, qualifications, minimumBudget:existingResources ? 0 : profile.budget, why:`${profile.fit} ${environment}`};
   });
 }
 
@@ -76,6 +80,7 @@ function initializeFinder(root) {
     announcement.textContent = '';
     const choices = Object.fromEntries(Object.keys(finderOptions).map(key=>[key,form.elements.namedItem(key).value]));
     choices.instructor = form.elements.namedItem('instructor').checked;
+    choices.equipment = form.elements.namedItem('equipment').checked;
     const complete = Object.values(choices).filter(value=>value==='').length === 0;
     const matches = findSideHustles(choices);
     results.replaceChildren();
