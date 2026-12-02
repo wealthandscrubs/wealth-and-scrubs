@@ -1,0 +1,28 @@
+{
+  "build": {
+    "id": "765d4ba9-cd31-4b62-83de-a145d2d5480b",
+    "status": "stopped",
+    "outcome": "success",
+    "created": "2026-12-02T00:48:14.073Z",
+    "stopped": "2026-12-02T00:49:49.999Z",
+    "commit": "228484c558aa81acdc5ce32a9080c212a4a1d975",
+    "branch": "main",
+    "buildCommand": "pnpm run build",
+    "deployCommand": "npx wrangler deploy"
+  },
+  "deployment": {
+    "id": "5fb7da37-dfb3-4158-a20e-11a046fca00a",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "3ae42ff3-710a-4cea-b260-3acca83e30be",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-12-02T00:49:44.053858Z"
+  }
+}

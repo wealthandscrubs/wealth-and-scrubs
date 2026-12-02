@@ -1,0 +1,314 @@
+{
+  "origin": "https://wealthandscrubs.com",
+  "live": true,
+  "exhaustiveDomMatrix": false,
+  "combinations": 3840,
+  "noMatchCombinations": 750,
+  "reachableOpportunities": [
+    "tutoring",
+    "research",
+    "writing",
+    "digital-products",
+    "content-creation",
+    "affiliate-marketing",
+    "virtual-assistance",
+    "kdp",
+    "reselling",
+    "cpr",
+    "delivery",
+    "per-diem",
+    "clinics",
+    "private-duty",
+    "remote-support"
+  ],
+  "coverage": {
+    "tutoring": {
+      "background": "cna",
+      "environment": "home",
+      "budget": "none",
+      "time": "short",
+      "goal": "quick",
+      "instructor": false,
+      "equipment": true
+    },
+    "research": {
+      "background": "cna",
+      "environment": "home",
+      "budget": "none",
+      "time": "short",
+      "goal": "flexible",
+      "instructor": false,
+      "equipment": false
+    },
+    "writing": {
+      "background": "cna",
+      "environment": "home",
+      "budget": "none",
+      "time": "part",
+      "goal": "flexible",
+      "instructor": false,
+      "equipment": false
+    },
+    "digital-products": {
+      "background": "cna",
+      "environment": "home",
+      "budget": "none",
+      "time": "part",
+      "goal": "business",
+      "instructor": false,
+      "equipment": false
+    },
+    "content-creation": {
+      "background": "cna",
+      "environment": "home",
+      "budget": "none",
+      "time": "part",
+      "goal": "business",
+      "instructor": false,
+      "equipment": false
+    },
+    "affiliate-marketing": {
+      "background": "cna",
+      "environment": "home",
+      "budget": "none",
+      "time": "part",
+      "goal": "scalable",
+      "instructor": false,
+      "equipment": false
+    },
+    "virtual-assistance": {
+      "background": "cna",
+      "environment": "home",
+      "budget": "none",
+      "time": "steady",
+      "goal": "flexible",
+      "instructor": false,
+      "equipment": true
+    },
+    "kdp": {
+      "background": "cna",
+      "environment": "home",
+      "budget": "none",
+      "time": "steady",
+      "goal": "scalable",
+      "instructor": false,
+      "equipment": true
+    },
+    "reselling": {
+      "background": "cna",
+      "environment": "home",
+      "budget": "low",
+      "time": "short",
+      "goal": "quick",
+      "instructor": false,
+      "equipment": false
+    },
+    "cpr": {
+      "background": "cna",
+      "environment": "person",
+      "budget": "none",
+      "time": "part",
+      "goal": "flexible",
+      "instructor": true,
+      "equipment": true
+    },
+    "delivery": {
+      "background": "cna",
+      "environment": "person",
+      "budget": "low",
+      "time": "short",
+      "goal": "quick",
+      "instructor": false,
+      "equipment": false
+    },
+    "per-diem": {
+      "background": "cna",
+      "environment": "person",
+      "budget": "low",
+      "time": "part",
+      "goal": "quick",
+      "instructor": false,
+      "equipment": false
+    },
+    "clinics": {
+      "background": "lpn",
+      "environment": "person",
+      "budget": "low",
+      "time": "part",
+      "goal": "quick",
+      "instructor": false,
+      "equipment": false
+    },
+    "private-duty": {
+      "background": "lpn",
+      "environment": "person",
+      "budget": "low",
+      "time": "steady",
+      "goal": "quick",
+      "instructor": false,
+      "equipment": false
+    },
+    "remote-support": {
+      "background": "other",
+      "environment": "home",
+      "budget": "none",
+      "time": "steady",
+      "goal": "flexible",
+      "instructor": false,
+      "equipment": true
+    }
+  },
+  "internalLinks": [
+    {
+      "href": "/",
+      "status": 200
+    },
+    {
+      "href": "/money-side-hustles/",
+      "status": 200
+    },
+    {
+      "href": "/category/deals-discounts/",
+      "status": 200
+    },
+    {
+      "href": "/nursing-life/",
+      "status": 200
+    },
+    {
+      "href": "/resources/",
+      "status": 200
+    },
+    {
+      "href": "/#featured-resources",
+      "status": 200
+    },
+    {
+      "href": "/#shop-wealth-scrubs",
+      "status": 200
+    },
+    {
+      "href": "/blog/",
+      "status": 200
+    },
+    {
+      "href": "/#join-community",
+      "status": 200
+    },
+    {
+      "href": "/affiliate-disclosure/",
+      "status": 200
+    },
+    {
+      "href": "/2026/06/23/how-nurses-can-prevent-burnout/",
+      "status": 200
+    },
+    {
+      "href": "/2026/06/02/best-cashback-apps-for-nurses-in-2026/",
+      "status": 200
+    },
+    {
+      "href": "/2026/06/23/staying-healthy-on-night-shift/",
+      "status": 200
+    },
+    {
+      "href": "/2026/06/17/ways-to-save-money-on-groceries/",
+      "status": 200
+    },
+    {
+      "href": "/2026/06/02/nursediscounts/",
+      "status": 200
+    },
+    {
+      "href": "/2026/06/02/how-nurses-can-start-investing-with-just-50/",
+      "status": 200
+    },
+    {
+      "href": "/disclaimer/",
+      "status": 200
+    },
+    {
+      "href": "/about/",
+      "status": 200
+    },
+    {
+      "href": "/contact/",
+      "status": 200
+    },
+    {
+      "href": "/privacy-policy/",
+      "status": 200
+    },
+    {
+      "href": "/terms-and-conditions/",
+      "status": 200
+    }
+  ],
+  "changedHtml": [],
+  "incomeModuleUnchanged": null,
+  "incomeMarkupUnchanged": null,
+  "articleSectionsUnchanged": null,
+  "researchResourceUpdated": true,
+  "responsive": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "scrollWidth": 1440,
+      "overflow": [],
+      "keyboard": true,
+      "reset": true,
+      "labels": true,
+      "announcement": true,
+      "anchors": true,
+      "calculatorRegression": true,
+      "noFinderDataRequests": true,
+      "staticFaviconRequests": 3,
+      "errors": []
+    },
+    {
+      "width": 820,
+      "height": 1180,
+      "scrollWidth": 820,
+      "overflow": [],
+      "keyboard": true,
+      "reset": true,
+      "labels": true,
+      "announcement": true,
+      "anchors": true,
+      "calculatorRegression": true,
+      "noFinderDataRequests": true,
+      "staticFaviconRequests": 2,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": [],
+      "keyboard": true,
+      "reset": true,
+      "labels": true,
+      "announcement": true,
+      "anchors": true,
+      "calculatorRegression": true,
+      "noFinderDataRequests": true,
+      "staticFaviconRequests": 2,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 800,
+      "scrollWidth": 320,
+      "overflow": [],
+      "keyboard": true,
+      "reset": true,
+      "labels": true,
+      "announcement": true,
+      "anchors": true,
+      "calculatorRegression": true,
+      "noFinderDataRequests": true,
+      "staticFaviconRequests": 2,
+      "errors": []
+    }
+  ]
+}

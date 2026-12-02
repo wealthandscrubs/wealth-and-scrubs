@@ -1,0 +1,676 @@
+{
+  "phase": "after",
+  "checkedAt": "2026-12-02T00:50:08.944Z",
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/",
+      "hash": "73d82518ffca17504c473cb853d8e7223331aa284e71b024b612fc90f13d0380",
+      "normalizedHash": "441c1358b3a4d576fb40e139b35fb13e7938df0b3b7188d2533e1d6e9c8ba25e",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/terms-and-conditions/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/terms-and-conditions/",
+      "hash": "20227ed6ded39d08b90d05695b1dd25ebb3c8dd4a174af684898eee430f01e4d",
+      "normalizedHash": "60004a30dd4ee943797cec0152a74a0ea9e2c1915a0d469c21b8eddce6fa3b78",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/resources/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/resources/",
+      "hash": "e4d6536e7759aa821186fb7aebecda3dcae5785dabaf322396213cb34cb296fe",
+      "normalizedHash": "7e6d2bdd859bfe421001b632e8cc277c19ae82e931ccea1921afdb92c21caa81",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/privacy-policy/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/privacy-policy/",
+      "hash": "0e5b8cc2499839721e8d54f2bd4cf7dfb3fa536e20d46445940c3d8c99f90556",
+      "normalizedHash": "d846ad694043cf3c46ac1a7e3e7ec9b50a4ddb54620e9b786bb2e0c8338a4243",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/nursing-life/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/nursing-life/",
+      "hash": "f3af8dd7b0d7648d97846cf11ee829a7b770467cd72d44311c9e6db5ea93ca0d",
+      "normalizedHash": "da006bb681e4d84a4959971bf635fa71d121d00206ea5ab5ad87d5cab7b6ac23",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/money-side-hustles/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/money-side-hustles/",
+      "hash": "fb81d2c9060ba8c849ebe8301d8a1563a77345fc8a758158856f469315ccd985",
+      "normalizedHash": "7b7df1e79904eb26590166857f24dfca5ae2ad49cd8fffbda9b8b104350fb6b9",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/lifestyle-self-care/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/lifestyle-self-care/",
+      "hash": "36e58323d0fc305f93ceac76b93d4435ed86f7ab479c9730cd18ef0e13797a0f",
+      "normalizedHash": "b515af316cdc4b9e6bff5475cc0d393ab5c9c1da3ee8195d604305bc1e9f0408",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/disclaimer/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/disclaimer/",
+      "hash": "60083b64ca8db777acf6b7d82979191f12036d2f0f914667ba40c0c747a446cb",
+      "normalizedHash": "0eae7841a6a610c8537cba0fb6b68c41064be309580855c08d255ba0acde55f0",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/contact/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/contact/",
+      "hash": "73fefe5e932a1a75d668e8878e070c48297a03d133b564ca3286938ef8187384",
+      "normalizedHash": "29f79128afe99186d260ec5ce95f9c8f891da1f766f6b6db544665c09fa9a083",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/category/travel-savings/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/resources/",
+      "hash": "e4d6536e7759aa821186fb7aebecda3dcae5785dabaf322396213cb34cb296fe",
+      "normalizedHash": "7e6d2bdd859bfe421001b632e8cc277c19ae82e931ccea1921afdb92c21caa81",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/category/nursing-life/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/category/nursing-life/",
+      "hash": "71a2cde7a0459206f176cdf6d08752f11eff04a6892ec4e307a60bb2d32f23c7",
+      "normalizedHash": "04c3db155ed76a55949e9aef67b6a41e35f8b00eff6cc522bc0d312660055740",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/category/money-side-hustles/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/category/money-side-hustles/",
+      "hash": "28203c763feaf94e31d1d8e2e6197e5f8a12ea46b5a9cd5932bf9099ba4a94fa",
+      "normalizedHash": "d315158eecf51cce77b0eb2da20a7e5679c1d06ce6dc6ed3bce6ebc86038ec4e",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/category/lifestyle-self-care/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/category/lifestyle-self-care/",
+      "hash": "9f94608b8dfd4c654a83bf1cc2e1e179352257e29f1fd95e5821f499a4f019e8",
+      "normalizedHash": "6d9eadb1bd9dd6acdd6edbb8558c3ce9572d96802f937209ccbd55fa2162e7f1",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/category/home-organization/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/category/home-organization/",
+      "hash": "61c2694dd79ab3deed36aa1900f0adb138976c0cc45b9ff5109758a5c26290b4",
+      "normalizedHash": "d5c41e54cf9c2db19bfb8bae04462b51005884c362e1270ccf92f4f92476c98d",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/category/deals-discounts/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/category/deals-discounts/",
+      "hash": "7a69429a92741a0dd5d263c8cde4565a1ae384b7916248413837c71f6c2c2585",
+      "normalizedHash": "f9fb4fce1d7f114f4bdc06aeb6374a0ba5c187e9c04912139e6d75162821b131",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/blog/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/blog/",
+      "hash": "9a378193f5d479cbf965725e78506dda9b7c89ef89c0f4e082f5d39054f3b436",
+      "normalizedHash": "9997e28a1304722e66b53e2a92bf669b42e20462ef0e8f74cbf38f5e04851236",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/affiliate-disclosure/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/affiliate-disclosure/",
+      "hash": "a98830d7e9efaf7196201dbd17797e30162cbac89a7bf7a471b0c774c7c6ecff",
+      "normalizedHash": "f3939f2e22569546fc887919d2d06e4546604372fb43bf83f08a1652436b007e",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/about/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/about/",
+      "hash": "646419bb366457539b13f561fc2728247a1098001690b58766a3e3f723d06291",
+      "normalizedHash": "42760349eae6027a61afa624ebad0062021a670fd3f48e931ccc574a595ece0e",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/23/stress-management-for-nurses/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/23/stress-management-for-nurses/",
+      "hash": "57519953257e47d174c828561d99602831640cb0b8a1d29de2956b9e8aec0863",
+      "normalizedHash": "11dbb4ca626f8f4b1942df4992cd8d42916f320b18ae95e3c2281e81a488e0a1",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/23/staying-healthy-on-night-shift/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/23/staying-healthy-on-night-shift/",
+      "hash": "bd0a007460e1275672622d624cd3851d691d0a2b3e57678680d61295b7e3a8b8",
+      "normalizedHash": "60c000e6ca0772e3f5441636973276193daa2c1336acbf74b744d056d7ed4f52",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/23/small-space-organization-ideas/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/23/small-space-organization-ideas/",
+      "hash": "6726e4a93d504cc03a39bb18505dc3eea5eb9274b40069c8a1e20f522fa0f556",
+      "normalizedHash": "2c5eeae6ac70bb5a7ec0a16626d4d0520a1db3cf1d48bc52488d5a2da4577c5f",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/23/self-care-ideas-after-a-12-hour-shift/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/23/self-care-ideas-after-a-12-hour-shift/",
+      "hash": "3ea9799194ffc919fa30f84ce7492302d4a761f85de0ccbf5a9a041e9a3de1e4",
+      "normalizedHash": "f444a1cace90c2d27e5635ec4713afc17487b56d2a04c71152c9c66e27898fee",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/23/relaxation-tips-for-busy-nurses/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/23/relaxation-tips-for-busy-nurses/",
+      "hash": "3e250998309a70674c3dd4702a4dd46f884613a44f6623e336a3e2c115ebe75f",
+      "normalizedHash": "0e76cc06002d39d5a8a9fae2c2b1a503be1e54218e3ad97677219d0500c4c34b",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/23/mental-health-for-nurses/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/23/mental-health-for-nurses/",
+      "hash": "c6bfcef448a23fb76f8c8f07bd3071e7e42f54a5d5605bfdfda2a0e96e077843",
+      "normalizedHash": "a1a1d208856ab5f99c63a3b377f3f37f4eb568709415f858ee67605879bd2936",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/23/how-nurses-can-prevent-burnout/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/23/how-nurses-can-prevent-burnout/",
+      "hash": "ccd0f3d130c1625c8c6c00ee2c8aad1535ff1bcaaaf79138a52354a545130aa8",
+      "normalizedHash": "a2f3008815c216ac8fbadcfebbbe202007b5fc0b65a7e22d86ee1408003adfb9",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/23/healthy-lunch-ideas-for-12-hour-shifts/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/23/healthy-lunch-ideas-for-12-hour-shifts/",
+      "hash": "c8d2217190515c9762e2ad7cc306c1197c1c522566b2266a377f0c21d9ac9cf9",
+      "normalizedHash": "ccac76d76ad3f8d533e1b9936822ef4824647dd3530907b47f9c51efcdc05e0d",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/23/everyday-essentials-that-save-time/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/23/everyday-essentials-that-save-time/",
+      "hash": "98bc3bdd1c5f6ab99eba90965370aabba70811c54b24892fcc83d4d00519fcb1",
+      "normalizedHash": "3c2e1cdb257d168381d961b7f6af370e0485b795cd63d6785cc6c7f8d13fe7a4",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/23/easy-grab-and-go-snacks-for-night-shift-nurses/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/23/easy-grab-and-go-snacks-for-night-shift-nurses/",
+      "hash": "5af30ad41471090a5798fea9710f35c17f692f3ad427ee3bc461cc82cd89ce8f",
+      "normalizedHash": "9622ba7159a4e62258c5727448792a1057e881d8c63b3e2226443752ff87afec",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/23/decluttering-tips-for-busy-nurses/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/23/decluttering-tips-for-busy-nurses/",
+      "hash": "ab09818224d46e78bf247353e33c66f9aa8f1afc1fc950fecec28562ad3d85d9",
+      "normalizedHash": "826954eb308309fa036f40ec1a4897b0042b893c27d3bcbe863fd4bc1b5f2b9b",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/23/budget-friendly-home-refresh-ideas/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/23/budget-friendly-home-refresh-ideas/",
+      "hash": "e1e2193d4d339eca6e4e08cfbbfabfa2418a0c50f000a67aebb5f705e0fdf445",
+      "normalizedHash": "25d3ce1e80164e0b882df2113304d80cc1d5bbd6cbfc25b92366698cff6cd468",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/23/affordable-nurse-must-haves/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/23/affordable-nurse-must-haves/",
+      "hash": "9d2ccce17783b902ea6fa8080572d3f8c2d39556ef586304661b90090185e5ae",
+      "normalizedHash": "6a162a269751321eb1f17bbdbfd8093262ea671203fd63e6ff83629c760226ae",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/17/ways-to-save-money-on-groceries/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/17/ways-to-save-money-on-groceries/",
+      "hash": "bc6c579a23524c53ba342de63948a1533036fe20aa3113abedff3f94c4b066f0",
+      "normalizedHash": "91fce85ed8bc42bec41417f89fae7ef4c8d5e65684a284a5fb9caaaf8b66224f",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/10/ways-nurses-can-get-free-hotel-perks/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/10/ways-nurses-can-get-free-hotel-perks/",
+      "hash": "d96fe11e734de685fa0849339f7adc702e387288cb90447f8e3c24982722bc62",
+      "normalizedHash": "9385f88da9e7f9bde7d462665f56e9fa64ca3605ff17cbf6eee6a3fd644b0578",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/10/9-freebies-nurses-can-get-and-how-to-find-them/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/10/9-freebies-nurses-can-get-and-how-to-find-them/",
+      "hash": "1036e389398c092d59b174241f516ebc39469a936408194489d556184b82d812",
+      "normalizedHash": "a6893eb7b421c4436542a8a521770394f6cb62cf544505b87d9135356b6f9a53",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/10/10-places-nurses-can-earn-free-ce-credits-online/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/10/10-places-nurses-can-earn-free-ce-credits-online/",
+      "hash": "d9386f13f99011a4ee3a19dd5b85ef582c0f6ab1576cf9b4791c6b3e05b4c193",
+      "normalizedHash": "71b386da329a63e3c445864aed49f70a004f653963c106ada2b0e352b8e5a7c8",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/10/10-free-membership-trials-every-nurse-should-claim/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/10/10-free-membership-trials-every-nurse-should-claim/",
+      "hash": "bfa9467d0f3973af2e884b22636b2b8e0b7b587ce851c36c3a36219baf6ab9bc",
+      "normalizedHash": "42e86284e48c1e16d2412128c2f1da4cc8ee211ae5eb8b3d378ea652c25c196e",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/09/travel-savings-for-nurses/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/09/travel-savings-for-nurses/",
+      "hash": "4c676b31623bc9554d21d347fc00a38e970bc9a5b79668c56d20705aad9f2027",
+      "normalizedHash": "0b58d4b8e619163f3410203bbeeb41630ed96270387fb5d942ccbcfa7ade2daf",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/09/7-meal-prep-tips/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/09/7-meal-prep-tips/",
+      "hash": "87e196136c81df3bb2a98e4100df77a2c95beee01de34d742868a2900a51b828",
+      "normalizedHash": "3d438762366ba6967664625e7d9a5627ae3be6aeb5868ea94fe597512888d59f",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/09/10-self-care-tips-every-busy-nurse-needs/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/09/10-self-care-tips-every-busy-nurse-needs/",
+      "hash": "9d919e00ff8baccdbeeda57f2b7b37ab038a99043013b943ee5cdcfe9de1862e",
+      "normalizedHash": "896c2557b2a43f908e40f4a568874094b5ff38c2f70d1269d0d912b1dae34a63",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/09/10-home-organization-tips/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/09/10-home-organization-tips/",
+      "hash": "9fd9356e6013c2917e342284872e554817188ac13e8728467fed9b56eee88386",
+      "normalizedHash": "ce88b102fc026268e7191d16315007ce2b833a4946600985173f696422886f67",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/08/best-survey-apps-that-actually-pay-real-money/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/08/best-survey-apps-that-actually-pay-real-money/",
+      "hash": "9d7d2bc441c210aaad3964233e9ce7d04796f18db6652f4814f2904d27524a47",
+      "normalizedHash": "1265543967d4c8c0a5b70cb81ee2508d052fed11b853c0401b730339927b7e7b",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/07/10-money-saving-apps/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/07/10-money-saving-apps/",
+      "hash": "dadaf8866ae4b0ca92fd9aaf0145a02ad00cf1ff40601a4598cde97cbc912257",
+      "normalizedHash": "8255789dd10910b979452b8077a1d5ca6733a1d50d1e8a7b3f971a31ca38f789",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/03/5-budget-friendly-meal-prep-ideas-for-nurses/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/03/5-budget-friendly-meal-prep-ideas-for-nurses/",
+      "hash": "bf6b75667762fe56bd0f34d67e06d28529708afce6affb06ab34d0bf9e551e40",
+      "normalizedHash": "0ba0159d0e72b454b1642c167618f124d64ab7c277313227d2ae26e901e7a9ea",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/02/nursediscounts/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/02/nursediscounts/",
+      "hash": "6189a6482b41279abe621c39b9793562a889f7421a5c9e7983585298d56468df",
+      "normalizedHash": "3eb0afdc5b975fc76df2b58564a13776a0d72366a9b81a8e2b01f7b62aaa39eb",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/02/how-nurses-can-start-investing-with-just-50/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/02/how-nurses-can-start-investing-with-just-50/",
+      "hash": "913d912040dba54277bbbee15d3255bc5916399d744c978de2e846e80b8119c0",
+      "normalizedHash": "32af7b7b2be6c8ae9fbfeab58fc3ae6f2daad1c9257b0a11fefca1c8eb7f4c58",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/02/best-cashback-apps-for-nurses-in-2026/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/02/best-cashback-apps-for-nurses-in-2026/",
+      "hash": "3bb168ef9fee24da74ad4d09a0e8bfe06cb8d1786956c0bd99e18e3894b13f3b",
+      "normalizedHash": "8261792203530e23318c71fe5133f2644daca7e858f2c2268c51f534b711da44",
+      "matchesExpected": true,
+      "changedFromBefore": false
+    },
+    {
+      "route": "/2026/06/02/15-side-hustles-nurses-can-start-this-weekend/",
+      "status": 200,
+      "finalUrl": "https://wealthandscrubs.com/2026/06/02/15-side-hustles-nurses-can-start-this-weekend/",
+      "hash": "7b95fbaf213a50a456fbf0da1e73acc334382243fa9a510520eb5b1069389306",
+      "normalizedHash": "169d02849013446914a6b28b2494abed57aa849e3c55117e06175ebd750833f7",
+      "matchesExpected": true,
+      "changedFromBefore": true
+    }
+  ],
+  "protectedAssets": [
+    {
+      "route": "/assets/css/site.css?v=20260906-home-final",
+      "status": 200,
+      "hash": "8bd87b5c5399fe0b6419c19743b31edd054704e4b139cd806b562cd39954e5f1"
+    },
+    {
+      "route": "/assets/js/site.js",
+      "status": 200,
+      "hash": "7eeb27179fdda3fec112418ae73ab05618e198215ad89f90e4580916c5f2b343"
+    },
+    {
+      "route": "/planners/",
+      "status": 200,
+      "hash": "bafc3fccecd6886b18e37d4e38be38006189da45fb35bbfb3f5c9d2b4c29f51c"
+    }
+  ],
+  "metadata": {
+    "title": "15 Side Hustles Nurses Can Start This Weekend | Wealth & Scrubs",
+    "description": "Compare 15 nurse side hustles by qualifications, costs, income model and time to paid work, with practical first steps for CNAs, LPNs, RNs and students.",
+    "canonical": "https://wealthandscrubs.com/2026/06/02/15-side-hustles-nurses-can-start-this-weekend/",
+    "robots": "index, follow",
+    "googlebot": "index, follow",
+    "xRobotsTag": null,
+    "og": {
+      "og:site_name": "Wealth & Scrubs",
+      "og:title": "15 Side Hustles Nurses Can Start This Weekend | Wealth & Scrubs",
+      "og:description": "Compare 15 nurse side hustles by qualifications, costs, income model and time to paid work, with practical first steps for CNAs, LPNs, RNs and students.",
+      "og:type": "article",
+      "og:url": "https://wealthandscrubs.com/2026/06/02/15-side-hustles-nurses-can-start-this-weekend/",
+      "og:image": "https://wealthandscrubs.com/assets/uploads/article-002-social.webp",
+      "og:image:width": "1200",
+      "og:image:height": "800",
+      "og:image:type": "image/webp",
+      "og:image:alt": "Rose-gold crown, stethoscope and pen on a dark notebook over burgundy satin."
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "15 Side Hustles Nurses Can Start This Weekend | Wealth & Scrubs",
+      "twitter:description": "Compare 15 nurse side hustles by qualifications, costs, income model and time to paid work, with practical first steps for CNAs, LPNs, RNs and students.",
+      "twitter:image": "https://wealthandscrubs.com/assets/uploads/article-002-social.webp",
+      "twitter:image:alt": "Rose-gold crown, stethoscope and pen on a dark notebook over burgundy satin."
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://wealthandscrubs.com/#organization",
+          "name": "Wealth & Scrubs",
+          "url": "https://wealthandscrubs.com/",
+          "logo": "https://wealthandscrubs.com/assets/uploads/wealth-and-scrubs-icon-512.png",
+          "sameAs": [
+            "https://x.com/wealthandscrubs?s=11",
+            "https://t.me/WealthandScrubs"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://wealthandscrubs.com/#website",
+          "name": "Wealth & Scrubs",
+          "url": "https://wealthandscrubs.com/",
+          "description": "Practical savings, side hustles, nurse discounts, travel tips, and everyday money guidance.",
+          "publisher": {
+            "@id": "https://wealthandscrubs.com/#organization"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://wealthandscrubs.com/2026/06/02/15-side-hustles-nurses-can-start-this-weekend/#article",
+          "headline": "15 Side Hustles Nurses Can Start This Weekend",
+          "description": "Compare 15 nurse side hustles by qualifications, costs, income model and time to paid work, with practical first steps for CNAs, LPNs, RNs and students.",
+          "datePublished": "2026-06-02T00:00:00.000Z",
+          "dateModified": "2026-12-01T00:00:00.000Z",
+          "author": {
+            "@type": "Person",
+            "name": "Brooke | Wealth & Scrubs"
+          },
+          "publisher": {
+            "@id": "https://wealthandscrubs.com/#organization"
+          },
+          "mainEntityOfPage": "https://wealthandscrubs.com/2026/06/02/15-side-hustles-nurses-can-start-this-weekend/",
+          "image": "https://wealthandscrubs.com/assets/uploads/article-002-social.webp"
+        }
+      ]
+    }
+  },
+  "changedPages": [
+    "/2026/06/02/15-side-hustles-nurses-can-start-this-weekend/"
+  ],
+  "protectedUnchanged": true,
+  "assets": [
+    {
+      "url": "/assets/css/site.css?v=20260906-home-final",
+      "status": 200,
+      "type": "text/css",
+      "bytes": 123341
+    },
+    {
+      "url": "/img/MRz2mH_JC8-48.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 704
+    },
+    {
+      "url": "/assets/css/side-hustles-guide.css?v=phase6",
+      "status": 200,
+      "type": "text/css",
+      "bytes": 21672
+    },
+    {
+      "url": "/assets/js/side-hustle-income.js?v=phase4",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 4446
+    },
+    {
+      "url": "/assets/js/side-hustle-finder.js?v=phase6",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 16759
+    },
+    {
+      "url": "/img/mm9KxHv-eO-480.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 29580
+    },
+    {
+      "url": "/assets/js/site.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 845
+    },
+    {
+      "url": "/img/mm9KxHv-eO-960.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 92084
+    },
+    {
+      "url": "/img/mm9KxHv-eO-1536.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 192900
+    },
+    {
+      "url": "https://wealthandscrubs.com/assets/uploads/article-002-social.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 129258
+    }
+  ],
+  "sitemap": {
+    "status": 200,
+    "lastmod": "2026-12-01T00:00:00.000Z"
+  },
+  "robotsTxt": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a Content-Signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a Content-Signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a Content-Signal for a\n#      corresponding use, the website operator neither grants nor restricts\n#      permission via Content-Signal with respect to the corresponding use.\n\n# The content signals and their meanings are:\n\n# search:   building a search index and providing search results (e.g., returning\n#           hyperlinks and short excerpts from your website's contents). Search does not\n#           include providing AI-generated search summaries.\n# ai-input: inputting content into one or more AI models (e.g., retrieval\n#           augmented generation, grounding, or other real-time taking of content for\n#           generative AI search answers).\n# ai-train: training or fine-tuning AI models.\n# use:      how AI systems may consume the content (immediate, reference, or full).\n\n# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF\n# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT\n# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.\n\n# BEGIN Cloudflare Managed content\n\n\nUser-agent: *\nContent-Signal: search=yes,ai-train=no,use=reference\nAllow: /\n\n# Training crawlers\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: MistralAI-Training\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: GoogleOther\nDisallow: /\n\nUser-agent: Baiduspider\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: AwarioSmartBot\nUser-agent: AwarioRssBot\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\nUser-agent: QualifiedBot\nDisallow: /\n\nUser-agent: Cotoyogi\nDisallow: /\n\nUser-agent: ICC-Crawler\nDisallow: /\n\nUser-agent: atlassian-bot\nDisallow: /\n\nUser-agent: FishBot\nDisallow: /\n\nUser-agent: BorderxBot\nDisallow: /\n\nUser-agent: NavuBot\nDisallow: /\n\nUser-agent: SemrushBot-SWA\nDisallow: /\n\nUser-agent: WARDBot\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: KimiBot\nDisallow: /\n\nUser-agent: CitibotSiteCrawler\nDisallow: /\n\n# END Cloudflare Managed Content\n\nUser-agent: *\nAllow: /\nSitemap: https://wealthandscrubs.com/sitemap.xml\n",
+  "affiliate": {
+    "source": "https://uniformadvantage.sjv.io/rEyxQd",
+    "status": 200,
+    "destination": "https://www.uniformadvantage.com/?irclickid=1rBRVAXaOxyZRyVVvJ2EoxlYUkrRl8wNQ2DY2w0&sharedid=&irpid=6872210&irgwc=1&afsrc=1",
+    "attributes": "sponsored nofollow noopener",
+    "disclosure": "Check employer policies, local rules and personal limits. This is general education, not individualized financial, tax, legal or clinical advice. Read our affiliate disclosure; linked resources do not guarantee acceptance or paid work.Affiliate disclosure: Wealth & Scrubs may earn a commission if you shop through the Uniform Advantage link, at no extra cost to you. It is labeled as an affiliate link. The other external resources in this guide are non-affiliate links; we do not earn a referral reward from those links."
+  },
+  "sections": [
+    {
+      "id": "per-diem",
+      "title": "1. Per-diem nursing and CNA shifts"
+    },
+    {
+      "id": "private-duty",
+      "title": "2. Private-duty nursing"
+    },
+    {
+      "id": "clinics",
+      "title": "3. Seasonal vaccination and screening clinics"
+    },
+    {
+      "id": "cpr",
+      "title": "4. CPR and BLS instruction"
+    },
+    {
+      "id": "tutoring",
+      "title": "5. Nursing student tutoring"
+    },
+    {
+      "id": "virtual-assistance",
+      "title": "6. Healthcare virtual assistance"
+    },
+    {
+      "id": "remote-support",
+      "title": "7. Remote healthcare support"
+    },
+    {
+      "id": "writing",
+      "title": "8. Freelance healthcare writing"
+    },
+    {
+      "id": "research",
+      "title": "9. Paid healthcare research surveys"
+    },
+    {
+      "id": "delivery",
+      "title": "10. Delivery services"
+    },
+    {
+      "id": "reselling",
+      "title": "11. Online reselling"
+    },
+    {
+      "id": "digital-products",
+      "title": "12. Digital product creation"
+    },
+    {
+      "id": "kdp",
+      "title": "13. Amazon KDP publishing"
+    },
+    {
+      "id": "affiliate-marketing",
+      "title": "14. Affiliate marketing"
+    },
+    {
+      "id": "content-creation",
+      "title": "15. Blogging and content creation"
+    }
+  ],
+  "crawlers": [
+    {
+      "agent": "facebookexternalhit/1.1",
+      "status": 200,
+      "title": "15 Side Hustles Nurses Can Start This Weekend | Wealth & Scrubs",
+      "canonical": "https://wealthandscrubs.com/2026/06/02/15-side-hustles-nurses-can-start-this-weekend/"
+    },
+    {
+      "agent": "Pinterestbot/1.0",
+      "status": 200,
+      "title": "15 Side Hustles Nurses Can Start This Weekend | Wealth & Scrubs",
+      "canonical": "https://wealthandscrubs.com/2026/06/02/15-side-hustles-nurses-can-start-this-weekend/"
+    },
+    {
+      "agent": "Googlebot/2.1",
+      "status": 200,
+      "title": "15 Side Hustles Nurses Can Start This Weekend | Wealth & Scrubs",
+      "canonical": "https://wealthandscrubs.com/2026/06/02/15-side-hustles-nurses-can-start-this-weekend/"
+    }
+  ]
+}
