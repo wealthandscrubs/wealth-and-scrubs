@@ -1,0 +1,88 @@
+{
+  "summary": "Feature the published December 2026 RN and LPN Wealth & Scrubs paperback planners on the homepage, /planners/ review page, and Nursing Life.",
+  "branch": "codex/homepage-luxury-refinements",
+  "parentCommit": "58638ba8f4866974e44fff7d35153f05b13f559e",
+  "products": [
+    {
+      "name": "December 2026 RN Nursing Planner",
+      "price": "$12.99",
+      "url": "https://link.amazon/B01Ly42tZ",
+      "asin": "B0HT8LFSMF"
+    },
+    {
+      "name": "December 2026 LPN Nursing Planner",
+      "price": "$12.99",
+      "url": "https://link.amazon/B0hGmtCx1",
+      "asin": "B0HT86RYR7"
+    }
+  ],
+  "centralConfiguration": "src/_data/plannerCatalog.json",
+  "configurationInstructions": [
+    "Edit name, edition, price, currency, amazonUrl, and cover paths in plannerCatalog.json.",
+    "Set published and visible to true only for published products ready to display. Either flag false hides the product everywhere.",
+    "Use placements to select home, shop, and/or nursingLife.",
+    "For each monthly release, export the real finalized front cover to assets/uploads/planners, then add one product entry. Do not add fictional cover art.",
+    "Retain previous months or hide them with visible:false. Price/link edits in this file feed all three placements.",
+    "Rebuild and review before requesting publication approval."
+  ],
+  "coverProcessing": {
+    "source": "Final Christmas KDP upload ZIP; see cover-provenance.json.",
+    "rnRecovery": "RN full-wrap PDF was absent from the unpacked FINAL/RN folder; recovered byte-for-byte from the matching finalized ZIP.",
+    "lpnVerification": "The finalized ZIP LPN cover exactly matches the unpacked FINAL/LPN PDF.",
+    "crop": "Front trim only: 8.5 x 11 inches, right panel, excluding 0.125-inch outer bleed and the back/spine. Decorative artwork border is part of the original design and is preserved.",
+    "exports": [
+      "612 x 792 WebP",
+      "1224 x 1584 WebP"
+    ],
+    "artworkChanged": false,
+    "originalKdpFilesModified": false
+  },
+  "visibility": "RN and LPN only. No CNA product entry or listing.",
+  "disclosure": "Amazon Associate statement and affiliate commission notice are adjacent to every collection. Original Wealth & Scrubs ownership is identified in the placement headings.",
+  "preserved": [
+    "Original shared footer markup, photography, colors, layout, and decorative script",
+    "Cormorant Garamond headings and Handlee 400 regular text",
+    "Existing category palettes, navigation, SEO and tracking scripts"
+  ],
+  "build": "Metadata synchronization plus production Eleventy build with image optimization, no bypass. 50 files; 132 images optimized.",
+  "validationArtifacts": [
+    "browser-checks.json",
+    "configuration-checks.json",
+    "amazon-link-checks.json",
+    "cover-provenance.json"
+  ],
+  "publicationNotes": [
+    "Review only. Do not merge or deploy without owner approval.",
+    "The existing live /planners/* route is served by the separate wealth-and-scrubs-planners Worker. The new /planners/ source in this branch is a review version of that existing URL. Publishing must coordinate the main website and planner Worker route/assets from the same catalog build; pushing this branch does not update that route.",
+    "No payment, subscription, membership, unpublished planner, or CNA offer was introduced.",
+    "This review branch remains explicitly excluded from Cloudflare automatic builds; main production trigger is unchanged."
+  ],
+  "screenshots": [
+    "home-1440.png",
+    "home-820.png",
+    "home-390.png",
+    "planners-1440.png",
+    "planners-820.png",
+    "planners-390.png",
+    "nursing-life-1440.png",
+    "nursing-life-820.png",
+    "nursing-life-390.png"
+  ],
+  "validationResults": {
+    "responsiveCombinations": 15,
+    "widths": [
+      1440,
+      1024,
+      820,
+      390,
+      320
+    ],
+    "javascriptErrors": 0,
+    "failedLocalAssets": 0,
+    "overflow": false,
+    "largerScreens": "RN and LPN side by side",
+    "mobile": "Stacked compact image/details rows",
+    "sourceIntegrity": "Original KDP ZIP entries and matching LPN FINAL PDF hashes unchanged.",
+    "footerAndTracking": "Shared footer markup and all script blocks byte-identical to parent review commit."
+  }
+}

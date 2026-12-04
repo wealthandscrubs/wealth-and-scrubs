@@ -1,0 +1,56 @@
+{
+  "brand": "Wealth & Scrubs",
+  "collectionTitle": "Featured Nursing Planner Collection",
+  "description": "Published paperback planners, designed for your life in and out of scrubs.",
+  "disclosure": "As an Amazon Associate I earn from qualifying purchases. Amazon links may earn us a commission at no additional cost to you.",
+  "products": [
+    {
+      "id": "december-2026-rn",
+      "name": "December 2026 RN Nursing Planner",
+      "profession": "RN",
+      "edition": "December 2026",
+      "format": "Paperback",
+      "price": 12.99,
+      "currency": "USD",
+      "amazonUrl": "https://link.amazon/B01Ly42tZ",
+      "published": true,
+      "visible": true,
+      "placements": [
+        "home",
+        "shop",
+        "nursingLife"
+      ],
+      "cover": {
+        "src": "/assets/uploads/planners/december-2026-rn-front-612.webp",
+        "srcset": "/assets/uploads/planners/december-2026-rn-front-612.webp 612w, /assets/uploads/planners/december-2026-rn-front-1224.webp 1224w",
+        "width": 612,
+        "height": 792,
+        "alt": "Front cover of the Wealth & Scrubs December 2026 RN Life Monthly Planner, Rest & Reflect"
+      }
+    },
+    {
+      "id": "december-2026-lpn",
+      "name": "December 2026 LPN Nursing Planner",
+      "profession": "LPN",
+      "edition": "December 2026",
+      "format": "Paperback",
+      "price": 12.99,
+      "currency": "USD",
+      "amazonUrl": "https://link.amazon/B0hGmtCx1",
+      "published": true,
+      "visible": true,
+      "placements": [
+        "home",
+        "shop",
+        "nursingLife"
+      ],
+      "cover": {
+        "src": "/assets/uploads/planners/december-2026-lpn-front-612.webp",
+        "srcset": "/assets/uploads/planners/december-2026-lpn-front-612.webp 612w, /assets/uploads/planners/december-2026-lpn-front-1224.webp 1224w",
+        "width": 612,
+        "height": 792,
+        "alt": "Front cover of the Wealth & Scrubs December 2026 LPN Life Monthly Planner, Rest & Reflect"
+      }
+    }
+  ]
+}

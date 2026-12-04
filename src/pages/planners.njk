@@ -1,0 +1,23 @@
+---
+layout: layouts/base.njk
+title: "Nursing Planners"
+seoTitle: "Nursing Planners | Original Wealth & Scrubs Paperbacks"
+slug: "planners"
+permalink: "/planners/index.html"
+description: "Shop original Wealth & Scrubs paperback nursing planners. View published covers, prices, and individual Amazon purchase links."
+tags: ["page"]
+---
+{% from "partials/planner-products.njk" import productList with context %}
+<article class="planner-shop">
+  <header class="planner-shop__header">
+    <p class="planner-collection__label">Original Wealth &amp; Scrubs products</p>
+    <h1>Nursing Planners</h1>
+    <p>{{ plannerCatalog.description }}</p>
+  </header>
+  {% if plannerProducts.shop.length %}
+  <section aria-labelledby="planner-shop-heading">
+    <h2 id="planner-shop-heading">{{ plannerCatalog.collectionTitle }}</h2>
+    {{ productList(plannerProducts.shop, "shop") }}
+  </section>
+  {% endif %}
+</article>

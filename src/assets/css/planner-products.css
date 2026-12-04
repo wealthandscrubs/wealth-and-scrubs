@@ -1,0 +1,53 @@
+/* Product placements only; shared footer and category page palettes stay intact. */
+.planner-products { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin-top: 22px; }
+.planner-product { display: grid; grid-template-columns: 150px minmax(0, 1fr); align-items: center; gap: 22px; min-width: 0; padding: 20px 0; border-block: 1px solid #e7d4cf; }
+.planner-product__cover { display: block; width: 100%; height: auto; aspect-ratio: 17 / 22; object-fit: contain; border: 1px solid #e7d4cf; }
+.planner-product__details { min-width: 0; }
+.planner-product h3 { margin: 0 0 10px; color: #090809; background: none; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(1.4rem, 2.2vw, 1.8rem); font-weight: 500; line-height: 1.1; text-align: left; }
+.planner-product p { margin: 0 0 8px; color: #333; text-align: left; }
+.planner-product__format { color: #6f6265; }
+.planner-product__meta { display: flex; flex-wrap: wrap; gap: 0 12px; }
+.planner-product__button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border: 1px solid #c9877d; background: linear-gradient(115deg, #c98a7e, #f3d6cb 45%, #d7a598 70%, #bd8174); color: #090809; text-decoration: none; text-align: center; line-height: 1.5; }
+.planner-product__button:hover { background: #f2c5bc; color: #090809; text-decoration: underline; text-underline-offset: 4px; }
+.planner-products a:focus-visible, .planner-collection__all:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.planner-products__disclosure { margin: 16px 0 0; color: #6f6265; text-align: left; line-height: 1.6; }
+.planner-collection__heading { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.planner-collection__all { display: inline-flex; align-items: center; min-height: 44px; color: #9f5952; white-space: nowrap; text-underline-offset: 5px; }
+.planner-collection__label { color: #9f5952; letter-spacing: .06em; }
+.ws-home .ws-collection--products { display: block; }
+.ws-home .ws-collection--products h2 { font-size: 36px; }
+.ws-home .ws-collection--products .planner-products__disclosure { margin-top: 16px; }
+.planner-shop { width: min(1120px, calc(100% - 40px)); margin: 0 auto; padding: 36px 0 48px; }
+body:has(.planner-shop) { background: #fff; }
+.planner-shop__header { margin-bottom: 30px; padding: 28px; border: 1px solid #c9877d; background: #141113; color: #fffaf7; }
+.planner-shop__header h1, .planner-shop h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; }
+.planner-shop__header h1 { margin: 0 0 12px; color: #fffaf7; font-size: clamp(2.5rem, 5vw, 4rem); }
+.planner-shop__header p { margin: 0; }
+.planner-shop__header .planner-collection__label { margin-bottom: 12px; color: #f2c5bc; }
+.planner-shop h2 { font-size: 2rem; }
+.planner-products--shop .planner-product { grid-template-columns: 200px minmax(0, 1fr); }
+.planner-promotion { margin: 32px 0; padding: 24px; border-block: 1px solid var(--nurse-rose, #e7d4cf); background: var(--nurse-cream, #fff); }
+.nursing-life-hub .planner-promotion h2 { margin: 0; color: var(--nurse-plum, #090809); background: none; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.8rem; text-align: left; }
+.nursing-life-hub .planner-promotion .planner-collection__label { margin: 0 0 8px; text-align: left; }
+.planner-products--nursingLife .planner-product { grid-template-columns: 110px minmax(0, 1fr); gap: 16px; }
+@media (max-width: 940px) and (min-width: 701px) {
+  .planner-product { grid-template-columns: 110px minmax(0, 1fr); gap: 16px; }
+  .planner-products--shop .planner-product { grid-template-columns: 130px minmax(0, 1fr); }
+  .planner-products--nursingLife .planner-product { grid-template-columns: 90px minmax(0, 1fr); }
+}
+@media (max-width: 700px) {
+  .planner-products { grid-template-columns: 1fr; gap: 16px; margin-top: 16px; }
+  .planner-product { grid-template-columns: 112px minmax(0, 1fr); gap: 16px; padding: 16px 0; }
+  .planner-product h3 { font-size: 1.4rem; }
+  .planner-collection__heading { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .ws-home .ws-collection--products h2 { font-size: 30px; }
+  .planner-shop { padding-top: 24px; }
+  .planner-shop__header { padding: 22px; }
+  .planner-products--shop .planner-product { grid-template-columns: 120px minmax(0, 1fr); }
+  .planner-promotion { padding: 18px 0; }
+  .planner-products--nursingLife .planner-product { grid-template-columns: 96px minmax(0, 1fr); }
+}
+@media (max-width: 359px) {
+  .planner-product, .planner-products--shop .planner-product { grid-template-columns: 96px minmax(0, 1fr); gap: 12px; }
+  .planner-product__button { padding-inline: 10px; }
+}

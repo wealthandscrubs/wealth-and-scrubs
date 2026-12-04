@@ -49,10 +49,16 @@ featuredImageAlt: "Crown, planner, pen, and rose-gold stethoscope on burgundy sa
   </div>
 </section>
 
-<section class="ws-collection ws-wrap" id="shop-wealth-scrubs" aria-labelledby="collection-heading">
-  <div><p class="ws-label">The Signature Collection</p><h2 id="collection-heading">Nursing Planners</h2><p>Designed for your life in and out of scrubs.</p></div>
-  <a class="ws-button ws-button-outline" href="/planners/">Shop the Collection</a>
+{% if plannerProducts.home.length %}
+{% from "partials/planner-products.njk" import productList with context %}
+<section class="ws-collection ws-collection--products ws-wrap" id="shop-wealth-scrubs" aria-labelledby="collection-heading">
+  <div class="planner-collection__heading">
+    <div><p class="ws-label">Original Wealth &amp; Scrubs products</p><h2 id="collection-heading">{{ plannerCatalog.collectionTitle }}</h2><p>Published paperback planners. Designed for your life in and out of scrubs.</p></div>
+    <a class="planner-collection__all" href="/planners/">Shop the Collection</a>
+  </div>
+  {{ productList(plannerProducts.home, "home") }}
 </section>
+{% endif %}
 
 <section class="ws-newsletter" id="join-community" aria-labelledby="newsletter-heading">
   <div class="ws-wrap ws-newsletter-inner">
