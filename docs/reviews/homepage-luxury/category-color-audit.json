@@ -1,0 +1,191 @@
+{
+  "scope": "Homepage final refinements, based on origin/main 218e66c. Category source pages and palettes remain unchanged.",
+  "footer": {
+    "source": "origin/main:src/_includes/layouts/base.njk",
+    "method": "No changes to shared footer markup or shared footer styles. Retains approved Handlee regular typography and decorative scripts.",
+    "note": "Current main already removed the obsolete Amazon Associate sentence; this review preserves that current disclosure instead of reintroducing retired affiliate text."
+  },
+  "homepage": {
+    "historyColors": {
+      "black": "#080607",
+      "charcoal": "#161112",
+      "lightBlush": "#FFF0F3",
+      "roseGold": "#C9877D",
+      "deepRose": "#9F5952",
+      "borderGrey": "#E9E9E9"
+    },
+    "designGuideColorsUsed": {
+      "black": "#090809",
+      "charcoal": "#141113",
+      "blush": "#F2C5BC",
+      "muted": "#D7C9C4",
+      "warmWhite": "#FFFAF7"
+    },
+    "otherColorsUsed": {
+      "white": "#FFFFFF"
+    },
+    "removedHomepageTheme": [
+      "#790F30",
+      "#BFA181"
+    ],
+    "sources": [
+      "src/assets/css/site.css at d846205",
+      "WEALTH_AND_SCRUBS_DESIGN_GUIDE.md",
+      "src/assets/css/site.css current"
+    ]
+  },
+  "categories": [
+    {
+      "category": "Money & Side Hustles",
+      "url": "/money-side-hustles/",
+      "implemented": {
+        "hero": [
+          "#080607",
+          "#160D10",
+          "#241116"
+        ],
+        "pink": "#F0AEBA",
+        "text": "#FFF8F4",
+        "shared": {
+          "background": "#FFF9FB",
+          "surface": "#FFFFFF",
+          "blush": "#FDECEF",
+          "roseGold": "#C9877D",
+          "headingRose": "#BD746A",
+          "deepRose": "#9F5952",
+          "text": "#333333",
+          "muted": "#6F6265",
+          "border": "#E9E9E9"
+        }
+      },
+      "guidePalette": [
+        "#5A1026",
+        "#2A0814",
+        "#C98A9C",
+        "#D6B46A",
+        "#F8E8ED",
+        "#FFF9F4",
+        "#120A0D"
+      ],
+      "status": "Existing bespoke dark rose hero; guide palette is not implemented as reusable category tokens."
+    },
+    {
+      "category": "Nursing Life",
+      "url": "/nursing-life/",
+      "implemented": {
+        "tokens": [
+          "#4A204C",
+          "#9F648E",
+          "#DCA8BC",
+          "#E9DDF2",
+          "#D8B977",
+          "#FFF8F2",
+          "#180D1A"
+        ],
+        "additionalBackgrounds": [
+          "#F4EDF8",
+          "#FBF5FF",
+          "#EADFF3"
+        ]
+      },
+      "status": "Dedicated plum, mauve, rose quartz and lavender palette. Unchanged; homepage uses only a small mauve icon accent."
+    },
+    {
+      "category": "Deals & Discounts",
+      "url": "/category/deals-discounts/",
+      "implemented": {
+        "background": "#FFF9FB",
+        "surface": "#FFFFFF",
+        "blush": "#FDECEF",
+        "roseGold": "#C9877D",
+        "headingRose": "#BD746A",
+        "deepRose": "#9F5952",
+        "text": "#333333",
+        "muted": "#6F6265",
+        "border": "#E9E9E9"
+      },
+      "guidePalette": [
+        "#6B2145",
+        "#B34B73",
+        "#DD8FAA",
+        "#D7B365",
+        "#F9DAD0",
+        "#FFF8F1",
+        "#1A0A12"
+      ],
+      "status": "Main category uses shared rose colors. Berry guide palette is not wired as a dedicated category theme. Amazon subpage has its own dark wine palette."
+    },
+    {
+      "category": "Travel Savings",
+      "url": "/resources/",
+      "implemented": [
+        "#111A34",
+        "#1C315B",
+        "#D8B76C",
+        "#D8A6B5",
+        "#E8D8C4",
+        "#FFF9F1",
+        "#080D1C"
+      ],
+      "status": "Dedicated navy/sapphire palette implemented."
+    },
+    {
+      "category": "Resources",
+      "url": "/#featured-resources",
+      "implemented": "Homepage reading-list anchor; no independent Resources page or category color tokens. /resources/ is the Travel Savings page.",
+      "status": "No separate existing theme to recover. No new palette assigned."
+    },
+    {
+      "category": "Shop",
+      "url": "/#shop-wealth-scrubs",
+      "collectionUrl": "/planners/",
+      "implemented": {
+        "planner": {
+          "background": "#FFF9FB",
+          "surface": "#FFFFFF",
+          "blush": "#FDECEF",
+          "roseGold": "#C9877D",
+          "headingRose": "#BD746A",
+          "deepRose": "#9F5952",
+          "text": "#333333",
+          "muted": "#6F6265",
+          "border": "#E9E9E9"
+        },
+        "verifiedRootTokens": {
+          "--ink": "#333333",
+          "--muted": "#6f6265",
+          "--paper": "#fff9fb",
+          "--soft": "#fdecef",
+          "--surface": "#ffffff",
+          "--sage": "#f9e4e8",
+          "--sage-dark": "#f3d8de",
+          "--coral": "#e4aaa0",
+          "--gold": "#c9877d",
+          "--rose-light": "#bd746a",
+          "--link-pink": "#a75f58",
+          "--deep-rose": "#9f5952",
+          "--line": "#e9e9e9",
+          "--white": "#fff"
+        }
+      },
+      "guidePalette": [
+        "#0D0D0F",
+        "#4C1025",
+        "#C98A84",
+        "#D9B66D",
+        "#EED0D7",
+        "#FFF9F3"
+      ],
+      "status": "The /planners/ route exists publicly but is not part of current main source. It is served separately; its local worker source is not modified or added to this review.",
+      "verifiedPublicStylesheet": "/planners/assets/css/site.css?v=20260906-home-final"
+    }
+  ],
+  "technicalIssues": [
+    "Full production build passes on review branch, including image optimization. Older local checkout still has unrelated uncommitted deleted assets; none were imported.",
+    "Resources is still a homepage reading-list anchor, not a standalone category.",
+    "Several CATEGORY_COLOR_SYSTEM.md palettes are design specifications, not fully implemented category tokens. No category redesign performed.",
+    "No newsletter service or suitable verified planner-cover asset was found; social links and typographic planner promotion retained.",
+    "Review branch preserves current main analytics/privacy handling, structured data improvements and affiliate retirements. Older local analytics/Skimlinks blocks were not copied over newer main.",
+    "Local static preview has no /planners/ file because the live route is served separately. The homepage keeps the existing /planners/ URL; its live response was verified separately."
+  ]
+}

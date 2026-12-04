@@ -1,0 +1,82 @@
+/* Approved site-wide regular text. Typography only; colors and structure stay in their existing stylesheets. */
+body, body.ws-home { font-family: var(--font-readable); font-size: 1.125rem; font-weight: 400; line-height: 1.75; }
+body :is(p, li, a, button, input, textarea, select, option, label, small, span, strong, b, summary, dt, dd, td, th, figcaption, time):not(:is(
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    .brand,
+    .header-search,
+    .nav-toggle__icon,
+    .ws-arrow,
+    .home-shop-preview strong,
+    .money-action-hero h1 span,
+    .nursing-quick-index a,
+    .brand-copy span,
+    .home-brand-lockup h1,
+    .home-brand-lockup__steth,
+    .home-section-title h2,
+    .home-script-note,
+    .home-community__script,
+    .home-community__note,
+    .footer-script,
+    .home-luxe-hero__note,
+    .home-hero-signature,
+    h1 *,
+    h2 *,
+    h3 *,
+    h4 *,
+    h5 *,
+    h6 *,
+    .brand *,
+    .header-search *,
+    .nav-toggle__icon *,
+    .ws-arrow *,
+    .home-shop-preview strong *,
+    .money-action-hero h1 span *,
+    .nursing-quick-index a *,
+    .brand-copy span *,
+    .home-brand-lockup h1 *,
+    .home-brand-lockup__steth *,
+    .home-section-title h2 *,
+    .home-script-note *,
+    .home-community__script *,
+    .home-community__note *,
+    .footer-script *,
+    .home-luxe-hero__note *,
+    .home-hero-signature *
+  )) {
+  font-family: var(--font-readable) !important;
+  font-weight: 400 !important;
+  font-synthesis: none;
+  font-size: max(1rem, 1em) !important;
+}
+/* Readable long-form copy, lists, product copy, and supporting paragraphs. */
+body p:not(.footer-script), body li, body dd, body dt, body label, body input, body textarea, body select {
+  font-size: 1.125rem;
+  line-height: 1.75;
+}
+/* Menus and compact utility areas retain their placement at a readable size. */
+body .site-nav a, body .nav-toggle, body .header-cta,
+body .footer-grid a, body .site-footer__affiliate, body .copyright,
+body .ws-label, body .eyebrow, body .ws-categories a,
+body .ws-button, body .ws-newsletter a, body .ws-newsletter p,
+body .amazon-eyebrow, body .amazon-breadcrumb {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+body .prose p, body .prose li, body .content p, body .content li,
+body .planner-system p, body .planner-system li,
+body.ws-home .ws-hero p, body.ws-home .ws-collection p,
+body.ws-home .ws-trending a {
+  font-size: 1.125rem;
+  line-height: 1.75;
+}
+
+/* Allow larger text to wrap within the existing desktop header. */
+@media (min-width: 941px) {
+  body:not(.ws-home) .header-menu { flex-shrink: 1; min-width: 0; }
+  body:not(.ws-home) .site-nav { min-width: 0; flex-wrap: wrap; justify-content: flex-end; row-gap: 0; }
+}

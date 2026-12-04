@@ -1,0 +1,71 @@
+{
+  "summary": [
+    "Enlarged homepage branding with a subtle rose-gold border treatment.",
+    "Added black-to-charcoal hero gradient, restrained ambient rose glow, inset hairline and metallic buttons.",
+    "Refined six category links with larger icons, Handlee labels and subtle existing category accents.",
+    "Changed Trending Now to light blush with black text, metallic dividers and 01-03 numbering.",
+    "Added planner-section detailing and a compact social strip with recognizable inline SVG icons.",
+    "Preserved original shared footer markup and styling."
+  ],
+  "reviewBranch": "codex/homepage-luxury-refinements",
+  "baseCommit": "218e66c2c4059a8fb776bd3f4578bbbaf4dc777a",
+  "sourceFiles": [
+    "src/pages/home.html",
+    "src/assets/css/home-reader.css",
+    "src/assets/css/typography.css",
+    "src/assets/css/site.css",
+    "src/_includes/layouts/base.njk"
+  ],
+  "scopeNotes": [
+    "Current main contains newer analytics/privacy handling, article tools, structured-data improvements, and affiliate retirements. These are retained; older local equivalents were not substituted.",
+    "Approved Handlee typography is carried into this branch because it was still uncommitted in the older local checkout. The only shared site.css edit is the regular-text font variable.",
+    "Homepage-only refinements do not alter individual category page colors.",
+    "The footer in current main already omits the retired Amazon Associate sentence. That existing disclosure is preserved byte-for-byte.",
+    "The /planners/ public route is served separately; no planner page source is added or changed."
+  ],
+  "validation": {
+    "productionBuild": "PASS: metadata synchronization followed by Eleventy, 49 files, 130 optimized images. No image-transform bypass.",
+    "responsiveWidths": [
+      1440,
+      1280,
+      1024,
+      820,
+      390,
+      320
+    ],
+    "responsiveResults": "browser-checks.json",
+    "staticChecks": "All local homepage links and anchors resolve. /planners/ separately fetched successfully. All script blocks and footer markup match current main.",
+    "pageHeight": "At every tested width the result is no longer than the approved compact homepage baseline.",
+    "typography": "Handlee 400 and Cormorant Garamond headings retained; decorative scripts unchanged.",
+    "gitDiffCheck": "PASS"
+  },
+  "screenshots": [
+    "home-1440.png",
+    "home-820.png",
+    "home-390.png"
+  ],
+  "categoryPaletteAudit": "category-color-audit.json",
+  "deploymentSafety": {
+    "worker": "wealth-and-scrubs",
+    "productionBranch": "main",
+    "productionCommand": "npx wrangler deploy",
+    "otherBranchesCommand": "npx wrangler versions upload",
+    "reviewBranchExcludedFromBuilds": true,
+    "nonProductionBranchExcludes": [
+      "main",
+      "codex/homepage-luxury-refinements"
+    ],
+    "productionTriggerUnchanged": true,
+    "pagesProjects": 0,
+    "githubActionsWorkflowFiles": 0,
+    "noDeployCommandExecuted": true,
+    "note": "Added only this review branch to the non-production trigger exclusion list and read the settings back before pushing. No production settings changed.",
+    "branchPreviewEnvironmentsEnabled": false
+  },
+  "remainingIssues": [
+    "No functional newsletter integration; no email form added.",
+    "No verified planner cover assets in current main; planner section remains typography-based.",
+    "Resources has no independent page/palette: it remains the reading-list homepage anchor. Several documented category palettes remain specifications rather than fully implemented theme tokens.",
+    "Older local checkout contains unrelated uncommitted missing-image deletions. Review branch is based on current main, which contains those assets and builds successfully."
+  ]
+}
