@@ -1,0 +1,8 @@
+Production pipeline: metadata synchronization followed by Eleventy. No image-transform bypass.
+[11ty/eleventy-img] 132 images optimized (132 cached)
+[11ty] Benchmark   1885ms  37%    56× (Configuration) "affiliate-linkify" Transform
+[11ty] Copied 62 Wrote 50 files in 5.08 seconds (101.6ms each, v3.1.6)
+
+Static validation: PASS. Two products per placement, exact Amazon URLs and prices, correct aspect ratios, 44px+ buttons, original footer and script blocks unchanged.
+Publication controls: PASS. See configuration-checks.json.
+Responsive verification: PASS, 15 page/viewport combinations. See browser-checks.json.

@@ -99,6 +99,14 @@ eyebrow: "Nursing Life"
     </div>
   </section>
 
+  {% if plannerProducts.nursingLife.length %}
+  {% from "partials/planner-products.njk" import productList with context %}
+  <section class="planner-promotion" aria-labelledby="nursing-planner-heading">
+    <div class="planner-collection__heading"><div><p class="planner-collection__label">Original Wealth &amp; Scrubs products</p><h2 id="nursing-planner-heading">Plan your month in and out of scrubs.</h2></div><a class="planner-collection__all" href="/planners/">Explore the planners</a></div>
+    {{ productList(plannerProducts.nursingLife, "nursingLife") }}
+  </section>
+  {% endif %}
+
   <section class="nursing-resource-layout" aria-labelledby="nursing-resources-heading">
     <article id="discounts-perks">
       <p class="nursing-label">Discounts &amp; Perks</p>

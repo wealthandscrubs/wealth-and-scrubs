@@ -1,0 +1,30 @@
+[
+  {
+    "role": "RN",
+    "suppliedUrl": "https://link.amazon/B01Ly42tZ",
+    "resolvedProductUrl": "https://www.amazon.com/dp/B0HT8LFSMF",
+    "status": 200,
+    "title": "RN Life Monthly Planner — December 2026: Rest & Reflect | Shift Tracker, Pay & Mileage Log, Meal Prep, Self-Care, Mood, Sleep & Period Tracker for RN’s",
+    "expectedPrice": "$12.99",
+    "priceOccurrences": [
+      "$12.99"
+    ],
+    "date": "2026-12-04",
+    "note": "HEAD returned 404; full GET followed redirects and returned the matching product listing. Exact supplied short link is preserved in the catalog.",
+    "paperbackConfirmed": true
+  },
+  {
+    "role": "LPN",
+    "suppliedUrl": "https://link.amazon/B0hGmtCx1",
+    "resolvedProductUrl": "https://www.amazon.com/dp/B0HT86RYR7",
+    "status": 200,
+    "title": "LPN Life Monthly Planner — December 2026: Rest & Reflect | Shift Tracker, Pay & Mileage Log, Meal Prep, Self-Care, Mood, Sleep & Period Tracker for LPNs",
+    "expectedPrice": "$12.99",
+    "priceOccurrences": [
+      "$12.99"
+    ],
+    "date": "2026-12-04",
+    "note": "HEAD returned 404; full GET followed redirects and returned the matching product listing. Exact supplied short link is preserved in the catalog.",
+    "paperbackConfirmed": true
+  }
+]

@@ -1,0 +1,15 @@
+{% macro productList(products, placement) %}
+<div class="planner-products planner-products--{{ placement }}" data-no-affiliate-links>
+  {% for product in products %}
+  <article class="planner-product" data-planner-product="{{ product.id }}">
+    <img class="planner-product__cover" src="{{ product.cover.src }}" srcset="{{ product.cover.srcset }}" sizes="{% if placement == 'shop' %}(max-width: 700px) 120px, 200px{% elif placement == 'nursingLife' %}(max-width: 700px) 96px, 110px{% else %}(max-width: 700px) 112px, 150px{% endif %}" width="{{ product.cover.width }}" height="{{ product.cover.height }}" alt="{{ product.cover.alt }}" loading="lazy" decoding="async" eleventy:ignore>
+    <div class="planner-product__details">
+      <h3>{{ product.name }}</h3>
+      <p class="planner-product__meta"><span class="planner-product__format">{{ product.format }}</span><span class="planner-product__price">{{ product.displayPrice }}</span></p>
+      <a class="planner-product__button" href="{{ product.amazonUrl }}" target="_blank" rel="sponsored noopener" aria-label="Shop {{ product.name }} on Amazon">Shop on Amazon</a>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+<p class="planner-products__disclosure" data-no-affiliate-links>{{ plannerCatalog.disclosure }}</p>
+{% endmacro %}

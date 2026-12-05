@@ -1,0 +1,10 @@
+{
+  "pass": true,
+  "checks": [
+    "Published RN and LPN render on all three placements with $12.99 prices.",
+    "Visibility control removes a product from every placement.",
+    "Unpublished products do not render.",
+    "One price edit updates all placements.",
+    "Per-placement controls select the intended pages."
+  ]
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "role": "RN",
+    "source_archive": "Wealth_and_Scrubs_December_2026_Christmas_KDP_Upload.zip",
+    "archive_entry": "RN/December_2026_RN_KDP_Premium_Color_Cover.pdf",
+    "sha256": "a00e3fe6cface9469b8d4726f86ad8e1c5d3bd4d306495f65a15ed9d2a0b5ae1",
+    "media_box_points": [
+      0.0,
+      0.0,
+      1248.083,
+      810.0
+    ],
+    "trim_inches": [
+      8.5,
+      11
+    ],
+    "bleed_inches": 0.125,
+    "front_crop_points": [
+      627.0830000000001,
+      9,
+      1239.083,
+      801
+    ],
+    "exports": [
+      {
+        "path": "src/assets/uploads/planners/december-2026-rn-front-612.webp",
+        "width": 612,
+        "height": 792,
+        "bytes": 28714,
+        "sha256": "e4e80b39e2d8d5d546819f78ac20a9b7587e5a3116c6a80805426543d344fbeb"
+      },
+      {
+        "path": "src/assets/uploads/planners/december-2026-rn-front-1224.webp",
+        "width": 1224,
+        "height": 1584,
+        "bytes": 63758,
+        "sha256": "2268ed42180a46c0a03682fb958769a6e2c4a732cd5e20531212f2edf6971964"
+      }
+    ],
+    "original_files_modified": false,
+    "source_location": "Nursing Planner/output/pdf/december-2026/Wealth_and_Scrubs_December_2026_Christmas_KDP_Upload.zip",
+    "archive_sha256": "e1ab4ee243e71bb85f7317e25e2cf4a125c519d256eaaf90985e042cce1b46cc",
+    "unpacked_final_copy_present": false,
+    "original_files_verified_unchanged": true
+  },
+  {
+    "role": "LPN",
+    "source_archive": "Wealth_and_Scrubs_December_2026_Christmas_KDP_Upload.zip",
+    "archive_entry": "LPN/December_2026_LPN_KDP_Premium_Color_Cover.pdf",
+    "sha256": "083022ae0174f95413ec5603a0c8bc2bc9ac8db38e86b50f96ee6ab151b2b7c5",
+    "media_box_points": [
+      0.0,
+      0.0,
+      1248.083,
+      810.0
+    ],
+    "trim_inches": [
+      8.5,
+      11
+    ],
+    "bleed_inches": 0.125,
+    "front_crop_points": [
+      627.0830000000001,
+      9,
+      1239.083,
+      801
+    ],
+    "exports": [
+      {
+        "path": "src/assets/uploads/planners/december-2026-lpn-front-612.webp",
+        "width": 612,
+        "height": 792,
+        "bytes": 28506,
+        "sha256": "9a9b9590080e840788a5f3cc2de94a62efd5775137c64cb73a58dd7e7e142a70"
+      },
+      {
+        "path": "src/assets/uploads/planners/december-2026-lpn-front-1224.webp",
+        "width": 1224,
+        "height": 1584,
+        "bytes": 64010,
+        "sha256": "1fec82fcfef3d7c353ae67cc001e68e5dfb1dfe805fb6cfe743c85d680c995f5"
+      }
+    ],
+    "original_files_modified": false,
+    "source_location": "Nursing Planner/output/pdf/december-2026/Wealth_and_Scrubs_December_2026_Christmas_KDP_Upload.zip",
+    "archive_sha256": "e1ab4ee243e71bb85f7317e25e2cf4a125c519d256eaaf90985e042cce1b46cc",
+    "unpacked_final_copy_present": true,
+    "original_files_verified_unchanged": true
+  }
+]
