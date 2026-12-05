@@ -47,7 +47,7 @@
     {% if slug == "home" %}<link rel="stylesheet" href="/assets/css/home-reader.css?v=20261204-luxury">{% endif %}
     <link rel="stylesheet" href="/assets/css/typography.css?v=20261204">
     {% if slug == "home" or slug == "planners" or slug == "nursing-life" %}<link rel="stylesheet" href="/assets/css/planner-products.css?v=20261204">{% endif %}
-    <link rel="alternate" type="application/atom+xml" title="{{ site.name }}" href="/feed.xml">
+    {% if slug == "planners" %}<style>{% include "partials/planner-header.css" %}</style>{% endif %}<link rel="alternate" type="application/atom+xml" title="{{ site.name }}" href="/feed.xml">
     <meta property="og:site_name" content="{{ site.name }}">
     <meta property="og:title" content="{% if seoTitle %}{{ seoTitle }}{% elif title and title != site.name %}{{ title }} | {{ site.name }}{% elif category %}{{ category.name }} | {{ site.name }}{% else %}{{ site.name }}{% endif %}">
     <meta property="og:description" content="{{ description or category.description or excerpt or site.description }}">
@@ -108,7 +108,7 @@
       }
     </script>
   </head>
-  <body{% if slug == "home" %} class="ws-home"{% endif %}>
+  <body{% if slug == "home" %} class="ws-home"{% elif slug == "planners" %} class="ws-planners"{% endif %}>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
       <div class="header-inner">

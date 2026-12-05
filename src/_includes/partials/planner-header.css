@@ -1,0 +1,52 @@
+/* Planner-only presentation of the shared base.njk header. Match the approved
+   homepage header in home-reader.css without changing that page or its assets. */
+.ws-planners .site-header {
+  --ws-black: #090809;
+  --ws-rose-gold: #c9877d;
+  --ws-silver: #e9e9e9;
+  --ws-display: 'Cormorant Garamond', Georgia, serif;
+  --ws-body: var(--font-readable);
+  min-height: 0;
+  background: var(--ws-black);
+  border-bottom: 1px solid var(--ws-rose-gold);
+  border-image: linear-gradient(90deg, #80544c, #f2d2c8, #b77c70, #f2d2c8, #80544c) 1;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+.ws-planners .header-inner { width: min(1200px, calc(100% - 48px)); min-height: 78px; gap: 20px; align-items: center; }
+.ws-planners .brand { width: auto; max-width: none; flex: 0 1 auto; gap: 12px; align-self: center; margin: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+.ws-planners .brand::before, .ws-planners .brand::after { content: none; }
+.ws-planners .brand-mark { display: block; width: 46px; height: 46px; flex-basis: 46px; border: 1px solid #e3b8ad; box-shadow: 0 0 0 3px rgb(201 135 125 / 10%); }
+.ws-planners .brand-copy { width: auto; overflow: visible; text-align: left; }
+.ws-planners .brand-copy span { margin-top: 0; line-height: 1; color: #fff; background: none; -webkit-text-fill-color: currentColor; font-family: var(--ws-display); font-size: 31px; font-weight: 600; white-space: nowrap; }
+.ws-planners .brand small { margin-top: 5px; color: var(--ws-silver); font: 10px/1.4 var(--ws-body); letter-spacing: .08em; }
+.ws-planners .header-menu { flex-shrink: 0; gap: 12px; }
+.ws-planners .nav-toggle { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-width: 82px; min-height: 44px; padding: 8px 12px; border: 1px solid var(--ws-rose-gold); border-radius: 0; background: transparent; color: #fff; font: 14px var(--ws-body); }
+.ws-planners .nav-toggle__icon, .ws-planners .nav-toggle__icon::before, .ws-planners .nav-toggle__icon::after { background: #fff; }
+.ws-planners .site-nav { position: absolute; top: calc(100% + 1px); right: 0; display: none; width: min(340px, calc(100vw - 32px)); padding: 16px 20px; border: 1px solid var(--ws-rose-gold); border-radius: 0; background: var(--ws-black); box-shadow: none; }
+.ws-planners .site-nav.is-open { display: grid; gap: 0; grid-template-columns: 1fr; }
+.ws-planners .site-nav a { min-height: 44px; padding: 12px 0; font: 14px/1.4 var(--ws-body); letter-spacing: 0; text-transform: none; color: #fff; white-space: nowrap; }
+.ws-planners .site-nav a::after { content: none; }
+.ws-planners .site-nav a:hover { color: var(--ws-rose-gold); }
+.ws-planners .header-search { display: inline-flex; color: #fff; border-color: var(--ws-rose-gold); width: 44px; height: 44px; border-radius: 0; }
+.ws-planners .header-cta { display: inline-flex; background: transparent; color: #fff; box-shadow: none; border: 1px solid var(--ws-rose-gold); border-radius: 0; font: 12px var(--ws-body); text-transform: none; letter-spacing: 0; }
+.ws-planners .site-header a:focus-visible, .ws-planners .site-header button:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+@media (max-width: 700px) {
+  .ws-planners .header-inner { width: calc(100% - 32px); min-height: 72px; gap: 12px; }
+  .ws-planners .brand { flex-basis: auto; }
+  .ws-planners .brand-copy span { font-size: 26px; }
+  .ws-planners .brand small { font-size: 8px; letter-spacing: 0; }
+  .ws-planners .header-search, .ws-planners .header-cta { display: none; }
+}
+@media (max-width: 359px) {
+  .ws-planners .brand-mark { width: 36px; height: 36px; flex-basis: 36px; }
+  .ws-planners .brand { gap: 7px; }
+  .ws-planners .brand-copy span { font-size: 22px; }
+  .ws-planners .nav-toggle { min-width: 68px; padding-inline: 8px; }
+  /* Retain space for the complete logo at the narrowest supported widths. */
+  .ws-planners .header-inner { padding-inline: 0; }
+}
+@media (max-width: 389px) {
+  /* Remove inherited double gutters before they squeeze the logo into Menu. */
+  .ws-planners .header-inner { width: calc(100% - 24px); padding-inline: 0; }
+}
