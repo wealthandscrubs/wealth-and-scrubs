@@ -1,0 +1,104 @@
+✓ Lockfile passes supply-chain policies (verified 5d ago)
+Lockfile is up to date, resolution step is skipped
+Already up to date
+
+   ╭──────────────────────────────────────────────────────────────────────╮
+   │                                                                      │
+   │                 Update available! 11.25.0 → 12.26.0.                 │
+   │                 Changelog: https://pnpm.io/v/12.26.0                 │
+   │   To update, run: curl -fsSL https://get.pnpm.io/install.sh | sh -   │
+   │                                                                      │
+   ╰──────────────────────────────────────────────────────────────────────╯
+
+
+Done in 1.7s using pnpm v11.25.0
+$ node scripts/sync-content-metadata.mjs && eleventy
+Synchronized 69 affiliate links and 29 posts.
+[11ty] Writing ./_site/feed.xml from ./src/feed.njk
+[11ty] Writing ./_site/sitemap.xml from ./src/sitemap.njk
+[11ty/eleventy-img] Processing ./src/assets/uploads/wealth-and-scrubs-icon-192.png (transform)
+[11ty/eleventy-img] Processing ./src/assets/uploads/b2d40108-74e8-45d2-af71-2655141db1c9.png (transform)
+[11ty/eleventy-img] Processing ./src/assets/uploads/night-shift-nurse-editorial.webp (transform)
+[11ty/eleventy-img] Processing ./src/assets/uploads/aa2a2700-f3bb-436e-8b22-a31db2e1537c.png (transform)
+[11ty/eleventy-img] Processing ./src/assets/uploads/travel-savings-hero.png (transform)
+[11ty/eleventy-img] Processing ./src/assets/uploads/wealth-scrubs-crown-stethoscope-hero.png (transform)
+[11ty/eleventy-img] Processing ./src/assets/uploads/nursing-life-category-hero.png (transform)
+[11ty/eleventy-img] Processing ./src/assets/uploads/a90f6868-c2b2-45d7-b9db-349c3a57b48c.png (transform)
+[11ty/eleventy-img] Processing ./src/assets/uploads/chatgpt-image-jun-2-2026-07_46_31-pm.png (transform)
+[11ty/eleventy-img] Processing ./src/assets/uploads/chatgpt-image-jun-2-2026-07_38_25-pm.png (transform)
+[11ty/eleventy-img] Processing ./src/assets/uploads/chatgpt-image-jun-3-2026-05_42_22-pm.png (transform)
+[11ty/eleventy-img] Processing ./src/assets/uploads/d5ee55d8-6775-4eb6-90c0-076135375138.png (transform)
+[11ty/eleventy-img] Processing ./src/assets/uploads/4296ec89-9279-47d9-9dad-08b48218088d.png (transform)
+[11ty/eleventy-img] Processing ./src/assets/uploads/d41b454e-d6a2-4094-b96f-07c4f453c0f2.png (transform)
+[11ty] Writing ./_site/blog/index.html from ./src/blog.njk
+[11ty] Writing ./_site/category/deals-discounts/index.html from ./src/categories.njk
+[11ty] Writing ./_site/planners/index.html from ./src/pages/planners.njk
+[11ty] Writing ./_site/about/index.html from ./src/pages/about.html (njk)
+[11ty] Writing ./_site/affiliate-disclosure/index.html from ./src/pages/affiliate-disclosure.html (njk)
+[11ty] Writing ./_site/contact/index.html from ./src/pages/contact.html (njk)
+[11ty] Writing ./_site/disclaimer/index.html from ./src/pages/disclaimer.html (njk)
+[11ty] Writing ./_site/money-side-hustles/index.html from ./src/pages/money-side-hustles.html (njk)
+[11ty] Writing ./_site/privacy-policy/index.html from ./src/pages/privacy-policy.html (njk)
+[11ty] Writing ./_site/resources/index.html from ./src/pages/resources.html (njk)
+[11ty] Writing ./_site/terms-and-conditions/index.html from ./src/pages/terms-and-conditions.html (njk)
+[11ty] Writing ./_site/2026/06/02/15-side-hustles-nurses-can-start-this-weekend/index.html from ./src/posts/2026-06-02-15-side-hustles-nurses-can-start-this-weekend.html (njk)
+[11ty] Writing ./_site/2026/06/02/best-cashback-apps-for-nurses-in-2026/index.html from ./src/posts/2026-06-02-best-cashback-apps-for-nurses-in-2026.html (njk)
+[11ty] Writing ./_site/2026/06/09/travel-savings-for-nurses/index.html from ./src/posts/2026-06-09-travel-savings-for-nurses.html (njk)
+[11ty] Writing ./_site/2026/06/10/ways-nurses-can-get-free-hotel-perks/index.html from ./src/posts/2026-06-10-ways-nurses-can-get-free-hotel-perks.html (njk)
+[11ty] Writing ./_site/2026/06/23/affordable-nurse-must-haves/index.html from ./src/posts/2026-06-23-affordable-nurse-must-haves.html (njk)
+[11ty] Writing ./_site/2026/06/23/budget-friendly-home-refresh-ideas/index.html from ./src/posts/2026-06-23-budget-friendly-home-refresh-ideas.html (njk)
+[11ty] Writing ./_site/2026/06/23/decluttering-tips-for-busy-nurses/index.html from ./src/posts/2026-06-23-decluttering-tips-for-busy-nurses.html (njk)
+[11ty] Writing ./_site/2026/06/23/easy-grab-and-go-snacks-for-night-shift-nurses/index.html from ./src/posts/2026-06-23-easy-grab-and-go-snacks-for-night-shift-nurses.html (njk)
+[11ty] Writing ./_site/2026/06/23/everyday-essentials-that-save-time/index.html from ./src/posts/2026-06-23-everyday-essentials-that-save-time.html (njk)
+[11ty] Writing ./_site/2026/06/23/healthy-lunch-ideas-for-12-hour-shifts/index.html from ./src/posts/2026-06-23-healthy-lunch-ideas-for-12-hour-shifts.html (njk)
+[11ty] Writing ./_site/2026/06/23/how-nurses-can-prevent-burnout/index.html from ./src/posts/2026-06-23-how-nurses-can-prevent-burnout.html (njk)
+[11ty] Writing ./_site/2026/06/23/mental-health-for-nurses/index.html from ./src/posts/2026-06-23-mental-health-for-nurses.html (njk)
+[11ty] Writing ./_site/2026/06/23/relaxation-tips-for-busy-nurses/index.html from ./src/posts/2026-06-23-relaxation-tips-for-busy-nurses.html (njk)
+[11ty] Writing ./_site/2026/06/23/self-care-ideas-after-a-12-hour-shift/index.html from ./src/posts/2026-06-23-self-care-ideas-after-a-12-hour-shift.html (njk)
+[11ty] Writing ./_site/2026/06/23/small-space-organization-ideas/index.html from ./src/posts/2026-06-23-small-space-organization-ideas.html (njk)
+[11ty] Writing ./_site/2026/06/23/stress-management-for-nurses/index.html from ./src/posts/2026-06-23-stress-management-for-nurses.html (njk)
+[11ty/eleventy-img] Processing ./src/assets/uploads/4d839bf9-a8ac-466d-9a49-d0d2dbd5d031.png (transform)
+[11ty] Writing ./_site/index.html from ./src/pages/home.html (njk)
+[11ty] Writing ./_site/nursing-life/index.html from ./src/pages/nursing-life.html (njk)
+[11ty/eleventy-img] Processing ./src/assets/uploads/7df260bc-4ff5-47b9-a603-206587363632.png (transform)
+[11ty] Writing ./_site/lifestyle-self-care/index.html from ./src/pages/lifestyle-self-care.html (njk)
+[11ty/eleventy-img] Processing ./src/assets/uploads/ca460598-0ef6-46c5-a2d1-9f6ce6087157.png (transform)
+[11ty] Writing ./_site/2026/06/02/how-nurses-can-start-investing-with-just-50/index.html from ./src/posts/2026-06-02-how-nurses-can-start-investing-with-just-50.html (njk)
+[11ty/eleventy-img] Processing ./src/assets/uploads/f304f2cc-3402-4d0d-8766-bc16d31c6254.png (transform)
+[11ty] Writing ./_site/2026/06/02/nursediscounts/index.html from ./src/posts/2026-06-02-nursediscounts.html (njk)
+[11ty/eleventy-img] Processing ./src/assets/uploads/2cbbbfef-c9ff-482b-b52e-2b8b8675260e.png (transform)
+[11ty] Writing ./_site/2026/06/03/5-budget-friendly-meal-prep-ideas-for-nurses/index.html from ./src/posts/2026-06-03-5-budget-friendly-meal-prep-ideas-for-nurses.html (njk)
+[11ty/eleventy-img] Processing ./src/assets/uploads/136748bd-97e7-43ff-aa82-73223433c57b.png (transform)
+[11ty] Writing ./_site/2026/06/07/10-money-saving-apps/index.html from ./src/posts/2026-06-07-10-money-saving-apps.html (njk)
+[11ty/eleventy-img] Processing ./src/assets/uploads/night-shift-nurse-editorial.webp (transform)
+[11ty] Writing ./_site/2026/06/08/best-survey-apps-that-actually-pay-real-money/index.html from ./src/posts/2026-06-08-best-survey-apps-that-actually-pay-real-money.html (njk)
+[11ty/eleventy-img] Processing ./src/assets/uploads/night-shift-bag.webp (transform)
+[11ty] Writing ./_site/2026/06/09/10-home-organization-tips/index.html from ./src/posts/2026-06-09-10-home-organization-tips.html (njk)
+[11ty/eleventy-img] Processing ./src/assets/uploads/night-shift-sleep.webp (transform)
+[11ty] Writing ./_site/2026/06/09/10-self-care-tips-every-busy-nurse-needs/index.html from ./src/posts/2026-06-09-10-self-care-tips-every-busy-nurse-needs.html (njk)
+[11ty/eleventy-img] Processing ./src/assets/uploads/night-shift-meal.webp (transform)
+[11ty] Writing ./_site/2026/06/09/7-meal-prep-tips/index.html from ./src/posts/2026-06-09-7-meal-prep-tips.html (njk)
+[11ty/eleventy-img] Processing ./src/assets/uploads/night-shift-reset.webp (transform)
+[11ty] Writing ./_site/2026/06/10/10-free-membership-trials-every-nurse-should-claim/index.html from ./src/posts/2026-06-10-10-free-membership-trials-every-nurse-should-claim.html (njk)
+[11ty/eleventy-img] Processing ./src/assets/uploads/wealth-and-scrubs-icon-192.png (transform)
+[11ty] Writing ./_site/2026/06/10/10-places-nurses-can-earn-free-ce-credits-online/index.html from ./src/posts/2026-06-10-10-places-nurses-can-earn-free-ce-credits-online.html (njk)
+[11ty/eleventy-img] Processing ./src/assets/uploads/wealth-scrubs-crown-stethoscope-hero.png (transform)
+[11ty] Writing ./_site/2026/06/10/9-freebies-nurses-can-get-and-how-to-find-them/index.html from ./src/posts/2026-06-10-9-freebies-nurses-can-get-and-how-to-find-them.html (njk)
+[11ty] Writing ./_site/2026/06/17/ways-to-save-money-on-groceries/index.html from ./src/posts/2026-06-17-ways-to-save-money-on-groceries.html (njk)
+[11ty] Writing ./_site/2026/06/23/staying-healthy-on-night-shift/index.html from ./src/posts/2026-06-23-staying-healthy-on-night-shift.html (njk)
+[11ty] Writing ./_site/category/money-side-hustles/index.html from ./src/categories.njk
+[11ty/eleventy-img] Processing ./src/assets/uploads/b2d40108-74e8-45d2-af71-2655141db1c9.png (transform)
+[11ty/eleventy-img] Processing ./src/assets/uploads/night-shift-nurse-editorial.webp (transform)
+[11ty/eleventy-img] Processing ./src/assets/uploads/aa2a2700-f3bb-436e-8b22-a31db2e1537c.png (transform)
+[11ty/eleventy-img] Processing ./src/assets/uploads/travel-savings-hero.png (transform)
+[11ty] Writing ./_site/category/nursing-life/index.html from ./src/categories.njk
+[11ty/eleventy-img] Processing ./src/assets/uploads/wealth-and-scrubs-icon-192.png (transform)
+[11ty/eleventy-img] Processing ./src/assets/uploads/aa2a2700-f3bb-436e-8b22-a31db2e1537c.png (transform)
+[11ty/eleventy-img] Processing ./src/assets/uploads/travel-savings-hero.png (transform)
+[11ty/eleventy-img] Processing ./src/assets/uploads/wealth-scrubs-crown-stethoscope-hero.png (transform)
+[11ty] Writing ./_site/category/travel-savings/index.html from ./src/categories.njk
+[11ty] Writing ./_site/category/lifestyle-self-care/index.html from ./src/categories.njk
+[11ty] Writing ./_site/category/home-organization/index.html from ./src/categories.njk
+[11ty/eleventy-img] 132 images optimized (132 cached)
+[11ty] Benchmark    860ms  25%    56× (Configuration) "affiliate-linkify" Transform
+[11ty] Copied 62 Wrote 50 files in 3.41 seconds (68.2ms each, v3.1.6)

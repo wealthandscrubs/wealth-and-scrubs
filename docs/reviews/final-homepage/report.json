@@ -1,0 +1,47 @@
+{
+  "status": "Deployment stopped before merge or publication: production Cloudflare authentication unavailable.",
+  "branch": "codex/homepage-luxury-refinements",
+  "fetchedRemoteMain": "218e66c2c4059a8fb776bd3f4578bbbaf4dc777a",
+  "productionCommit": "Unable to confirm deployed commit without production account access; fetched main is recorded separately.",
+  "changes": [
+    "Removed homepage category directory only.",
+    "Start Exploring now points to Trending Now (#featured-resources)."
+  ],
+  "preserved": [
+    "All navigation categories and URLs",
+    "Approved hero, colors, typography, Trending Now, social section and original footer",
+    "Centralized catalog, RN/LPN at $12.99, real KDP covers, exact Amazon URLs, disclosures; CNA hidden",
+    "All script blocks and original footer markup byte-identical to fetched main",
+    "No unrelated source changes in final adjustment"
+  ],
+  "checks": {
+    "productionBuild": "Passed: metadata sync plus Eleventy; 50 files, 132 optimized images. Generated content-plan.md restored to prevent unrelated changes.",
+    "responsive": "15 page/width combinations; 1440,1024,820,390,320px; home, planners, Nursing Life. No overflow, JS errors or failed local assets. Third-party tracking requests blocked during local browser QA.",
+    "internalLinks": "107 local links and fragments resolve across three pages.",
+    "amazonRedirects": {
+      "RN": "HTTP200; supplied shortlink resolves to B0HT8LFSMF with wealthandscru-20 tag. Amazon challenge prevents fresh verification of the RN listing title and price from both shortlink and canonical listing. Prior review evidence is preserved in docs/reviews/december-planners/amazon-link-checks.json; displayed $12.99 is owner-supplied.",
+      "LPN": "HTTP200; supplied shortlink resolves to B0HT86RYR7 with wealthandscru-20 tag; December2026 LPN title and $12.99 verified."
+    },
+    "sourceIntegrity": "Only src/pages/home.html modified in final adjustment; unchanged navigation, original footer and all tracking scripts verified against origin/main."
+  },
+  "deploymentBlocker": {
+    "availableCredential": "Environment token identifies a different account from the production account used for these Workers. No remote mutations attempted.",
+    "savedProductionLogin": "Expired; Wrangler whoami without environment token failed to refresh and reported Not logged in.",
+    "impact": "Current production commit and Worker versions cannot be verified. Main not merged or pushed; neither Worker deployed.",
+    "requiredAction": "Restore authenticated access to the production Cloudflare account with deployment access to wealth-and-scrubs and wealth-and-scrubs-planners, then recheck live versions/routes, record rollback state, and coordinate deployments before main publication."
+  },
+  "lastKnownVersionsNotCurrentVerified": {
+    "wealth-and-scrubs": "3ae42ff3-710a-4cea-b260-3acca83e30be",
+    "wealth-and-scrubs-planners": "9691a2fb-0e6c-4299-8557-bbdb3e8acfd4"
+  },
+  "liveReadOnlyCheck": {
+    "https://wealthandscrubs.com/": "HTTP200; previous homepage, no new December product catalog.",
+    "https://wealthandscrubs.com/planners/": "HTTP200; previous planner page, no new December product catalog."
+  },
+  "generalAffiliateInventoryStarted": false,
+  "screenshots": [
+    "home-1440.png",
+    "home-820.png",
+    "home-390.png"
+  ]
+}
