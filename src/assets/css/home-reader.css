@@ -210,3 +210,57 @@ body.ws-home .ws-rank { color: #9f5952; font-variant-numeric: tabular-nums; font
 }
 
 body.ws-home .ws-collection .ws-label { font-size: 1rem !important; letter-spacing: .08em; }
+
+/* Rose Diamond Noir: color-only homepage refinement.
+   Previous palette: output/playwright/rose-diamond-noir/previous-home-reader.css; also retained in Git.
+   Deliberately excludes the original luxury footer. */
+.ws-home .home-content {
+  background: linear-gradient(120deg, #c68fa5, #f2c9da 48%, #c68fa5);
+  color: #171619;
+}
+.ws-home .site-header, .ws-home .site-nav { background: #171619; }
+.ws-home .site-header, .ws-home .ws-hero {
+  border-image: linear-gradient(90deg, #b57888, #f2c9da, #c5c2c9, #d7a093, #b57888) 1;
+}
+.ws-home .brand-mark { border-color: #d7a093; box-shadow: 0 0 0 3px rgb(198 143 165 / 10%); }
+.ws-home .brand small { color: #c5c2c9; }
+.ws-home .nav-toggle, .ws-home .site-nav, .ws-home .header-search, .ws-home .header-cta { border-color: #d7a093; }
+.ws-home .site-nav a:hover { color: #f2c9da; }
+.ws-home .ws-hero {
+  background: radial-gradient(ellipse at 74% 12%, rgb(198 143 165 / 25%), transparent 54%), linear-gradient(115deg, #171619, #343137 55%, #171619);
+  color: #f2c9da;
+}
+.ws-home .ws-hero::before { border-color: rgb(197 194 201 / 24%); }
+.ws-home .ws-hero h1 { color: #f7f4f8; }
+.ws-home .ws-hero h1 em { color: #f2c9da; }
+.ws-home .ws-hero p { color: #c5c2c9; }
+.ws-home .ws-hero .ws-button, .ws-home .ws-collection .ws-button {
+  background: linear-gradient(115deg, #c68fa5, #f2c9da 45%, #d7a093 70%, #c68fa5);
+  color: #171619; border-color: #d7a093;
+}
+.ws-home .ws-hero .ws-button:hover, .ws-home .ws-collection .ws-button:hover {
+  background: linear-gradient(115deg, #f2c9da, #f6dce7 45%, #e5b9ac 70%, #f2c9da);
+  color: #171619; box-shadow: inset 0 1px 0 rgb(255 255 255 / 70%), 0 4px 16px rgb(198 143 165 / 18%);
+}
+.ws-home .ws-trending { background: linear-gradient(115deg, #343137, #171619); color: #f7f4f8; }
+.ws-home .ws-trending h2, .ws-home .ws-trending a { color: #f7f4f8; }
+.ws-home .ws-trending .ws-label, body.ws-home .ws-rank, .ws-home .ws-trending a > span:last-child { color: #f2c9da; }
+.ws-home .ws-trending li { border-color: #c68fa5; border-image: linear-gradient(90deg, #c68fa5, #c5c2c9, #d7a093) 1; }
+.ws-home .ws-collection { border-bottom-color: #79767d; }
+.ws-home .ws-collection .ws-label { color: #343137; }
+.ws-home .ws-collection .ws-label::before { background: linear-gradient(90deg, #79767d, #f2c9da); }
+.ws-home .ws-newsletter { background: #343137; border-color: #d7a093; }
+.ws-home .ws-newsletter h2, .ws-home .ws-newsletter a { color: #f2c9da; }
+.ws-home .ws-newsletter p { color: #c5c2c9; }
+.ws-home .ws-newsletter a:hover { color: #f7f4f8; }
+
+/* Existing production planner listings: homepage colors only. */
+.ws-home .ws-collection h2, .ws-home .planner-product h3 { color: #171619; }
+.ws-home .planner-product p, .ws-home .planner-product__format,
+.ws-home .planner-products__disclosure, .ws-home .planner-collection__all { color: #343137; }
+.ws-home .planner-product, .ws-home .planner-product__cover { border-color: #79767d; }
+.ws-home .planner-product__button {
+  background: linear-gradient(115deg, #c68fa5, #f2c9da 45%, #d7a093 70%, #c68fa5);
+  color: #171619; border-color: #d7a093;
+}
+.ws-home .planner-product__button:hover { background: #f2c9da; color: #171619; }
