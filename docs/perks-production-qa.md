@@ -1,0 +1,13 @@
+# Perks of the Profession — production release QA
+
+Approved Phase 5 release prepared December 11, 2026 from origin/main 6b43ca125b9954a9af4f71e53ed8aa4007cde450 in an isolated worktree. Only the article, professionalPerks data, card partial and article CSS/JS are changed. Shared header/footer, typography, homepage source, affiliate inventory and deployment configuration are unchanged.
+
+The approved 30-program directory and original canonical/SEO metadata are retained. Explicit Verizon nursing tracking remains https://www.kqzyfj.com/click-101798953-17279742 with a visible disclosure. Added the production transform's existing data-no-affiliate-links attribute to prevent unrelated automatic affiliate insertions. The card reads its approved tracking URL directly from page data so the shared production configuration needs no modification.
+
+Full Eleventy builds passed for baseline and release. Generated differences outside the directory are the new article title/excerpt in existing listings/feed and sitemap timestamps. Direct comparison with the live site confirmed shared CSS, homepage palette and typography bytes match origin/main. HTML differences were Cloudflare's injected analytics beacon, rather than newer source changes. The /planners/ path has its own Worker and is outside this deployment.
+
+Local browser checks passed at 320, 390, 768 and 1440px: no horizontal overflow, equal card row heights, aligned offer buttons, sticky header anchor clearance, all nine category counts, brand/category/offer searches, clear filters, empty state, all native keyboard expanders, mobile menu, four related internal resource routes, canonical, SEO title, and all 30 exact CTA destinations. No browser JavaScript errors. Screenshots and validation evidence are saved in the original checkout's output/perks-phase5/ directory.
+
+External checks: ASICS loads in Chromium with HTTP 200. adidas and Dell return security-denial HTTP 403 pages to Chromium, rather than 404s. lululemon encounters a Chromium HTTP/2 protocol error. All four official program pages and their professional-program terms remain readable via web research on December 11. Thus these are access limitations, not established broken destinations; individual redemption cannot be guaranteed. Other program terms retain their December 6 verification dates; no program expansion or new general referral promotions occurred.
+
+The pre-release main Worker version was 471cee1f-a12d-4182-8a7b-e99a3281c149 (100% deployment on December 6). Recheck current deployment immediately before release. Existing dirty worktrees are preserved. Do not deploy the original dirty checkout.
