@@ -1,0 +1,9 @@
+<div class="meal-product" data-product-id="{{ product.id }}" data-asin="{{ product.asin }}">
+  <p class="meal-product-label">{{ product.problem }}</p>
+  <h3>{{ product.name }}</h3>
+  <p>{{ product.reason }}</p>
+  <p class="meal-product-limit"><strong>Before choosing:</strong> {{ product.limit }}</p>
+  {% if product.approval == "approved" and product.affiliateUrl %}
+  <a class="meal-product-link" href="{{ product.affiliateUrl | escape }}" rel="sponsored nofollow noopener" target="_blank" aria-label="View {{ product.shortName }} on Amazon (affiliate link)">View product on Amazon <span aria-hidden="true">↗</span></a>
+  {% endif %}
+</div>
