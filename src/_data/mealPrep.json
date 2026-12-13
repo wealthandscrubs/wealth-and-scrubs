@@ -1,0 +1,132 @@
+{
+  "products": {
+    "containers": {
+      "id": "brilliance",
+      "asin": "B079M8FPTW",
+      "name": "Rubbermaid Brilliance · 3.2-cup five-pack",
+      "shortName": "Rubbermaid containers",
+      "problem": "When your containers do not stack or seal well",
+      "reason": "Matching plastic containers make it easier to portion several meals and organize the refrigerator. This set has latching lids and microwave vents.",
+      "limit": "Check capacity against your usual portion and follow the heating instructions. Keep a working set you already own.",
+      "reviewUrl": "https://www.amazon.com/dp/B079M8FPTW",
+      "approval": "approved",
+      "affiliateUrl": "https://link.amazon/B0aKZxMgI",
+      "registryName": "Rubbermaid Brilliance 3.2-Cup Containers 5-Pack",
+      "verification": {
+        "verifiedOn": "2026-12-13",
+        "productMatch": true,
+        "observedTag": "wealthandscru-20",
+        "observedAmazonPath": "/clp/B079M8FPTW",
+        "method": "Browser navigation from original owner-supplied short link; product title/selected variant and URL attribution inspected",
+        "commissionTransactionTested": false
+      }
+    },
+    "sauces": {
+      "id": "oxo-condiments",
+      "asin": "B0FNFQHRNS",
+      "name": "OXO Prep & Go · three 2-ounce condiment keepers",
+      "shortName": "OXO condiment keepers",
+      "problem": "When sauce turns everything soggy",
+      "reason": "Separate dressing or sauce until your break. These small twist-lid pots suit a meal that needs a finishing touch, rather than extra assembly.",
+      "limit": "Two ounces is a small serving. Close lids carefully; a small container from your cupboard may be enough.",
+      "reviewUrl": "https://www.amazon.com/dp/B0FNFQHRNS",
+      "approval": "approved",
+      "affiliateUrl": "https://link.amazon/B0cxs3STq",
+      "registryName": "OXO Prep & Go Condiment Keepers 2-Ounce 3-Pack",
+      "verification": {
+        "verifiedOn": "2026-12-13",
+        "productMatch": true,
+        "observedTag": "wealthandscru-20",
+        "observedAmazonPath": "/dp/B0FNFQHRNS",
+        "method": "Browser navigation from original owner-supplied short link; product title/selected variant and URL attribution inspected",
+        "commissionTransactionTested": false
+      }
+    },
+    "bag": {
+      "id": "lifewit-bag",
+      "asin": "B0B56CHMSC",
+      "name": "Lifewit insulated lunch bag · 9L",
+      "shortName": "Lifewit lunch bag",
+      "problem": "When lunch gets squeezed into your work tote",
+      "reason": "A separate insulated bag with a wide opening can make upright packing and cleanup simpler. Measure your filled containers before choosing this size.",
+      "limit": "Leave room for cold sources. Insulation alone does not keep perishables safe throughout a long shift.",
+      "reviewUrl": "https://www.amazon.com/dp/B0B56CHMSC",
+      "approval": "approved",
+      "affiliateUrl": "https://link.amazon/B01EJnna5",
+      "registryName": "Lifewit Insulated Lunch Bag 9L",
+      "verification": {
+        "verifiedOn": "2026-12-13",
+        "productMatch": true,
+        "observedTag": "wealthandscru-20",
+        "observedAmazonPath": "/dp/B0B56CHMSC",
+        "method": "Browser navigation from original owner-supplied short link; product title/selected variant and URL attribution inspected",
+        "commissionTransactionTested": false
+      }
+    },
+    "ice": {
+      "id": "cool-coolers",
+      "asin": "B07LC4VGKR",
+      "name": "Fit & Fresh Cool Coolers · four slim ice packs",
+      "shortName": "Fit & Fresh cold packs",
+      "problem": "When bulky cold packs leave no room for food",
+      "reason": "Slim reusable packs give you flexibility to position cold sources around food. Freeze them ahead of departure rather than relying on insulation alone.",
+      "limit": "Cold retention varies with conditions. Use enough cold sources and refrigerate food on arrival whenever possible.",
+      "reviewUrl": "https://www.amazon.com/dp/B07LC4VGKR",
+      "approval": "approved",
+      "affiliateUrl": "https://link.amazon/B00QHEpig",
+      "registryName": "Fit & Fresh Cool Coolers Slim Ice Packs 4-Pack",
+      "verification": {
+        "verifiedOn": "2026-12-13",
+        "productMatch": true,
+        "observedTag": "wealthandscru-20",
+        "observedAmazonPath": "/dp/B07LC4VGKR",
+        "method": "Browser navigation from original owner-supplied short link; product title/selected variant and URL attribution inspected",
+        "commissionTransactionTested": false
+      }
+    },
+    "warmer": {
+      "id": "luncheaze-core",
+      "asin": "B0DR3JPGPT",
+      "name": "LunchEAZE Core Gen 2 · cordless electric lunch warmer",
+      "shortName": "LunchEAZE Core",
+      "problem": "When microwave access is unreliable",
+      "reason": "This rechargeable model has a removable four-cup container and scheduled heating. It may suit a workplace that permits personal food-heating appliances.",
+      "limit": "It does not refrigerate food. Plan cold storage before heating, charge it in advance, follow the manual, and check leftovers reach 165°F with a food thermometer. A timer cannot predict a delayed break.",
+      "reviewUrl": "https://www.amazon.com/dp/B0DR3JPGPT",
+      "approval": "approved",
+      "affiliateUrl": "https://link.amazon/B079vXOoX",
+      "manufacturerSource": "https://www.luncheaze.com/wp-content/uploads/2026/01/LunchEAZE-Core-Gen-2-Getting-Started-Guide.pdf",
+      "registryName": "LunchEAZE Core Gen 2 Cordless Lunch Warmer 4-Cup",
+      "verification": {
+        "verifiedOn": "2026-12-13",
+        "productMatch": true,
+        "observedTag": "wealthandscru-20",
+        "observedAmazonPath": "/dp/B0DR3JPGPT",
+        "method": "Browser navigation from original owner-supplied short link; product title/selected variant and URL attribution inspected",
+        "commissionTransactionTested": false
+      }
+    },
+    "thermos": {
+      "id": "zojirushi-jar",
+      "asin": "B003DZ0HAC",
+      "name": "Zojirushi insulated food jar · 17 ounces",
+      "shortName": "Zojirushi food jar",
+      "problem": "When you want a hot meal without plugging in",
+      "reason": "The SW-EAE50 stainless steel vacuum food jar offers a compact way to carry soup or another spoonable meal. Its wide opening helps with filling and cleaning.",
+      "limit": "It holds heat; it does not reheat food. Preheat as directed, fill with piping-hot food, and keep closed. Do not assume a safe temperature for an entire shift.",
+      "reviewUrl": "https://www.amazon.com/dp/B003DZ0HAC",
+      "approval": "approved",
+      "affiliateUrl": "https://link.amazon/B0aZYLYfO",
+      "manufacturerSource": "https://store.zojirushi.com/products/sweae50",
+      "registryName": "Zojirushi SW-EAE50 Insulated Food Jar 17-Ounce",
+      "verification": {
+        "verifiedOn": "2026-12-13",
+        "productMatch": true,
+        "observedTag": "wealthandscru-20",
+        "observedAmazonPath": "/dp/B003DZ0HAC",
+        "method": "Browser navigation from original owner-supplied short link; product title/selected variant and URL attribution inspected",
+        "commissionTransactionTested": false
+      }
+    }
+  }
+}
