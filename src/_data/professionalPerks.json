@@ -1,0 +1,581 @@
+{
+  "categories": [
+    {
+      "name": "Scrubs & Footwear",
+      "path": "m8 3-6 4 3 5 3-2v11h8V10l3 2 3-5-6-4c0 5-8 5-8 0Z"
+    },
+    {
+      "name": "Technology & Electronics",
+      "path": "M4 4h16v12H4zM2 20h20l-2-4H4l-2 4Z"
+    },
+    {
+      "name": "Phone & Internet",
+      "path": "M8 2h8v20H8zM10 18h4M10 5h4"
+    },
+    {
+      "name": "Travel & Hotels",
+      "path": "m2 10 8 2 2 10 3-8 7-12-12 7-8 1ZM10 12l6-6"
+    },
+    {
+      "name": "Beauty & Wellness",
+      "path": "m12 3 2 6 7 3-7 2-2 7-3-7-6-2 6-3 3-6Z"
+    },
+    {
+      "name": "Fitness & Recreation",
+      "path": "M2 9v6m4-9v12m12-12v12m4-9v6M6 12h12"
+    },
+    {
+      "name": "Food & Dining",
+      "path": "M5 3v6c0 3 4 3 4 0V3M7 12v9M16 3v18m0-18c5 4 5 8 0 8"
+    },
+    {
+      "name": "Shopping & Lifestyle",
+      "path": "M4 7h16v15H4zM8 7V5a4 4 0 0 1 8 0v2"
+    },
+    {
+      "name": "Financial & Professional Services",
+      "path": "M3 5h18v16H3zM7 2v6m10-6v6M7 12h10M7 16h6"
+    },
+    {
+      "name": "Education & Certifications",
+      "icon": "▤"
+    },
+    {
+      "name": "Home & Lifestyle",
+      "icon": "⌂"
+    },
+    {
+      "name": "Memberships & Services",
+      "icon": "◇"
+    }
+  ],
+  "offers": [
+    {
+      "brand": "adidas",
+      "category": "Scrubs & Footwear",
+      "offer": "30% professional discount",
+      "summary": "For eligible nurses and other verified professional groups.",
+      "eligibility": "RN, LPN and nurse practitioners are named by the brand. The brand does not list every credential separately; confirm your role during verification. Student status alone does not establish nurse eligibility.",
+      "verification": "ID.me verification and an adidas account for online shopping.",
+      "restrictions": "Many popular styles, collaborations, gift cards, final sale and Confirmed App purchases are excluded. Online use limited to twice monthly; in-store and outlet use once monthly.",
+      "source": "https://www.adidas.com/us/discount-programs",
+      "sources": [
+        "https://www.adidas.com/us/discount-programs"
+      ],
+      "scope": "Healthcare & community",
+      "description": "For eligible nurses and other verified professional groups.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Crocs",
+      "category": "Scrubs & Footwear",
+      "offer": "15% off select styles",
+      "summary": "Healthcare-worker savings on eligible footwear.",
+      "eligibility": "Healthcare workers, including verified nurses. The brand does not list every credential separately; confirm your role during verification. Student status alone does not establish nurse eligibility.",
+      "verification": "Verify with ID.me and enter the issued code in your cart.",
+      "restrictions": "Selected collaborations, licenses and new releases are excluded. Single-use code; cannot combine with other offers or apply to earlier purchases.",
+      "source": "https://www.crocs.com/healthcare.html",
+      "sources": [
+        "https://www.crocs.com/healthcare.html",
+        "https://shop.id.me/stores/3434-crocs"
+      ],
+      "scope": "Healthcare & community",
+      "description": "Healthcare-worker savings on eligible footwear.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Nike",
+      "category": "Scrubs & Footwear",
+      "offer": "10% off eligible purchases",
+      "summary": "For eligible U.S. medical professionals with a Nike account.",
+      "eligibility": "The brand lists nurses within its medical program. The program does not publish a complete RN/LPN/LVN/CNA/NP list. Check the available statuses on its verification form; do not assume CNA or student eligibility.",
+      "verification": "SheerID verification; a current medical license may be requested. Sign in as a Nike Member.",
+      "restrictions": "Online and Nike App only. Codes are single-use, expire after two weeks and can be requested once every seven days. Product exclusions apply.",
+      "source": "https://www.nike.com/help/a/first-responder-discount",
+      "sources": [
+        "https://www.nike.com/promo-code",
+        "https://www.nike.com/help/a/first-responder-discount/free-shipping",
+        "https://offers.sheerid.com/nike/medical/"
+      ],
+      "scope": "Healthcare & community",
+      "description": "For eligible U.S. medical professionals with a Nike account.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Skechers",
+      "category": "Scrubs & Footwear",
+      "offer": "Verified community savings",
+      "summary": "For nurses and other eligible ID.me community members.",
+      "eligibility": "RN, LPN and advanced nurse practitioners are explicitly listed. The brand does not list every credential separately; confirm your role during verification. Student status alone does not establish nurse eligibility.",
+      "verification": "Verify with ID.me to receive a purchase code.",
+      "restrictions": "U.S. online purchases only, including Puerto Rico. Selected accessories, gift cards, test styles, tax and shipping excluded. May combine with most promotions, but not other stackable offers. Amount is shown through verification.",
+      "source": "https://www.skechers.com/community-discounts/",
+      "sources": [
+        "https://www.skechers.com/community-discounts/"
+      ],
+      "scope": "Healthcare & community",
+      "description": "For nurses and other eligible ID.me community members.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "ASICS",
+      "category": "Scrubs & Footwear",
+      "offer": "Medical professional pricing",
+      "summary": "Eligible medical professionals can access program discounts.",
+      "eligibility": "Medical professionals are an eligible group. The program does not publish a complete RN/LPN/LVN/CNA/NP list. Check the available statuses on its verification form; do not assume CNA or student eligibility.",
+      "verification": "SheerID verification and active OneASICS membership; U.S. or Puerto Rico residency and marketing consent required.",
+      "restrictions": "Discount depends on verified group and eligible products; not a blanket percentage. Follow account and purchase limits in program terms.",
+      "source": "https://www.asics.com/us/en-us/customer-service/discount-programs/",
+      "sources": [
+        "https://www.asics.com/us/en-us/customer-service/discount-programs/"
+      ],
+      "scope": "Healthcare & community",
+      "description": "Eligible medical professionals can access program discounts.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "FIGS",
+      "category": "Scrubs & Footwear",
+      "offer": "15% student discount",
+      "summary": "For eligible nursing students through the student program.",
+      "eligibility": "Eligible U.S. students; RN, LPN, LVN, CNA or NP status alone does not qualify.",
+      "verification": "Verify student enrollment with ID.me at website checkout.",
+      "restrictions": "Cannot stack with other codes or sitewide promotions. Embroidery, gift cards and other listed items excluded. Student verification may be unavailable during sitewide sales.",
+      "source": "https://www.wearfigs.com/en-US/pages/student-program",
+      "sources": [
+        "https://www.wearfigs.com/en-US/pages/student-program",
+        "https://help.wearfigs.com/en-US/how-do-i-get-verified-with-id-me-8652017",
+        "https://help.wearfigs.com/en-US/articles/discounts-faq-448996"
+      ],
+      "scope": "Student program",
+      "description": "For eligible nursing students through the student program.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Uniform Advantage",
+      "category": "Scrubs & Footwear",
+      "offer": "15% student discount",
+      "summary": "For nursing students at eligible U.S. institutions.",
+      "eligibility": "Eligible U.S. students; professional credentials alone are not sufficient.",
+      "verification": "Verify student status with ID.me at checkout.",
+      "restrictions": "Cannot combine with other promotional codes, sitewide promotions or gift card purchases. This is a student offer, not an employed-nurse discount.",
+      "source": "https://www.uniformadvantage.com/faqs.html",
+      "sources": [
+        "https://www.uniformadvantage.com/faqs.html"
+      ],
+      "scope": "Student program",
+      "description": "For nursing students at eligible U.S. institutions.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Samsung",
+      "category": "Technology & Electronics",
+      "offer": "Up to 30% program savings",
+      "summary": "Nurses and eligible healthcare employees can unlock special pricing.",
+      "eligibility": "Nurses and healthcare employees are named by the brand; credential-specific scope is not enumerated. The brand does not list every credential separately; confirm your role during verification. Student status alone does not establish nurse eligibility.",
+      "verification": "Create a Samsung account and verify healthcare status with ID.me.",
+      "restrictions": "Savings vary by product. Generally limited to two items per category per 12 months; accessory exceptions apply. Compare public and program prices.",
+      "source": "https://www.samsung.com/us/shop/offer-program/healthcare-workers/",
+      "sources": [
+        "https://www.samsung.com/us/shop/offer-program/healthcare-workers/"
+      ],
+      "scope": "Healthcare & community",
+      "description": "Nurses and eligible healthcare employees can unlock special pricing.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Lenovo",
+      "category": "Technology & Electronics",
+      "offer": "Extra 5% healthcare savings",
+      "summary": "For verified nurses and other medical professionals.",
+      "eligibility": "Nurses, doctors and other medical professionals are listed. The brand does not list every credential separately; confirm your role during verification. Student status alone does not establish nurse eligibility.",
+      "verification": "Use ID.me verification in the online cart.",
+      "restrictions": "Select new and discounted products are excluded. Confirm the eligible items and final discount in your cart.",
+      "source": "https://www.lenovo.com/us/en/discount-programs/",
+      "sources": [
+        "https://www.lenovo.com/us/en/discount-programs/"
+      ],
+      "scope": "Healthcare & community",
+      "description": "For verified nurses and other medical professionals.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Dell",
+      "category": "Technology & Electronics",
+      "offer": "Up to 10% extra savings",
+      "summary": "For U.S. nurses and other eligible medical workers.",
+      "eligibility": "Registered nurses and other qualifying nursing professionals are listed. The program does not publish a complete RN/LPN/LVN/CNA/NP list. Check the available statuses on its verification form; do not assume CNA or student eligibility.",
+      "verification": "Dell account, Dell Rewards enrollment and SheerID medical verification.",
+      "restrictions": "Dell.com only. Maximum two eligible products per transaction and two transactions per year. No stacking with other Dell coupons; selected PCs, electronics and clearance offers excluded.",
+      "source": "https://www.dell.com/en-us/shop/member/lp/heroes",
+      "sources": [
+        "https://www.dell.com/en-us/shop/member/lp/heroes"
+      ],
+      "scope": "Healthcare & community",
+      "description": "For U.S. nurses and other eligible medical workers.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Ring",
+      "category": "Technology & Electronics",
+      "offer": "20% Give-Back discount",
+      "summary": "For eligible U.S. medical workers on selected security products.",
+      "eligibility": "Medical workers are eligible; RN/LPN/LVN/CNA/NP scope depends on the available VerifyPass statuses. Student status has a separate route.",
+      "verification": "VerifyPass identity and professional status verification.",
+      "restrictions": "U.S. only; one code per customer. Excludes bundles/offers and subscriptions. Not available during sales events or with other discounts. Tax and shipping remain payable.",
+      "source": "https://verifypass.com/offers/website/shop.ring.com",
+      "sources": [
+        "https://ring.com/support/articles/l94iz/using-ring-discounts",
+        "https://verifypass.com/offers/website/shop.ring.com"
+      ],
+      "scope": "Healthcare & community",
+      "description": "For eligible U.S. medical workers on selected security products.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Verizon",
+      "category": "Phone & Internet",
+      "offer": "Savings on qualifying mobile plans",
+      "summary": "For actively employed RN, LPN, LVN and NP account holders.",
+      "eligibility": "RN, LPN, LVN and NP, plus eligible respiratory therapists. Current employment and valid NPI required by the support FAQ. CNA, students and retired nurses are not eligible under those terms.",
+      "verification": "ID.me medical-provider verification; applicant must be the account owner or manager.",
+      "restrictions": "Savings depend on plan and line count; other professional discounts cannot be combined. Support FAQ calls for annual revalidation, while the marketing page describes periodic checks: follow the notice on your account.",
+      "source": "https://www.verizon.com/support/nurses-discount-faqs/",
+      "sources": [
+        "https://www.verizon.com/support/nurses-discount-faqs/",
+        "https://www.verizon.com/featured/nurses"
+      ],
+      "scope": "Nurses & respiratory therapists",
+      "description": "For actively employed RN, LPN, LVN and NP account holders.",
+      "verified": "2026-12-06",
+      "status": "verified",
+      "affiliate": "Verizon Nurse Discount",
+      "affiliateUrl": "https://www.kqzyfj.com/click-101798953-17279742"
+    },
+    {
+      "brand": "Verizon Fios",
+      "category": "Phone & Internet",
+      "offer": "Monthly nurse internet savings",
+      "summary": "A separate home-internet program for eligible nurses.",
+      "eligibility": "Active RN, LPN, LVN and NP with required NPI; eligible respiratory therapists also qualify. CNA, unlicensed students and retired nurses are not included.",
+      "verification": "Verify through ID.me; licensing and current-employment evidence may be requested.",
+      "restrictions": "Available only at eligible Fios addresses and on qualifying plans. Savings vary by speed. Cannot combine with Verizon Connections or another Those Who Serve discount. Revalidation may be requested annually.",
+      "source": "https://www.verizon.com/support/residential/account/manage-service/fios-nurses-discount-faqs/",
+      "sources": [
+        "https://www.verizon.com/support/residential/account/manage-service/fios-nurses-discount-faqs/"
+      ],
+      "scope": "Nurses & respiratory therapists",
+      "description": "A separate home-internet program for eligible nurses.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "AT&T FirstNet",
+      "category": "Phone & Internet",
+      "offer": "Priority network access",
+      "summary": "A professional connectivity benefit for eligible healthcare roles.",
+      "eligibility": "State-licensed nurses and certified nursing assistants are listed, covering qualifying RN/LPN/LVN/NP and CNA roles. Nursing student eligibility is not established.",
+      "verification": "FirstNet checks professional eligibility during enrollment; use its healthcare eligibility form.",
+      "restrictions": "A paid service, not a guaranteed percentage discount. Compatible device and eligible plan required; confirm current charges and terms. The previous AT&T nurse discount URL now redirects here.",
+      "source": "https://www.firstnet.com/industry-solutions/healthcare",
+      "sources": [
+        "https://www.firstnet.com/industry-solutions/healthcare"
+      ],
+      "scope": "Professional service benefit",
+      "description": "A professional connectivity benefit for eligible healthcare roles.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Expedia",
+      "category": "Travel & Hotels",
+      "offer": "10% off select hotels",
+      "summary": "For verified nurses booking through the ID.me offer.",
+      "eligibility": "Verified nurse community members. The brand does not list every credential separately; confirm your role during verification. Student status alone does not establish nurse eligibility.",
+      "verification": "Verify nurse status with ID.me and follow the selected nurse offer to book.",
+      "restrictions": "Must click through ID.me and book a standalone prepaid hotel stay. Packages excluded; maximum $40 savings. Check property exclusions and cancellation terms.",
+      "source": "https://shop.id.me/stores/172-expedia",
+      "sources": [
+        "https://shop.id.me/stores/172-expedia"
+      ],
+      "scope": "Nurse community offer",
+      "description": "For verified nurses booking through the ID.me offer.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Hotels.com",
+      "category": "Travel & Hotels",
+      "offer": "10% nurse hotel discount",
+      "summary": "For verified nurses booking through the ID.me offer.",
+      "eligibility": "Verified nurse community members. The brand does not list every credential separately; confirm your role during verification. Student status alone does not establish nurse eligibility.",
+      "verification": "Verify nurse status with ID.me and follow the selected nurse offer to book.",
+      "restrictions": "Complete booking through the ID.me offer when redeeming the code. Maximum $40 savings. Property exclusions and cancellation terms apply.",
+      "source": "https://shop.id.me/stores/240-hotels-com",
+      "sources": [
+        "https://shop.id.me/stores/240-hotels-com"
+      ],
+      "scope": "Nurse community offer",
+      "description": "For verified nurses booking through the ID.me offer.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Caesars Rewards",
+      "category": "Travel & Hotels",
+      "offer": "Up to 15% off eligible stays",
+      "summary": "For verified nurses booking through the ID.me offer.",
+      "eligibility": "Verified nurse community members. The brand does not list every credential separately; confirm your role during verification. Student status alone does not establish nurse eligibility.",
+      "verification": "Verify nurse status with ID.me and follow the selected nurse offer to book.",
+      "restrictions": "Blackout dates may apply. Excludes loyalty-member offers and packages with inclusions such as show tickets or resort credits. Not all properties, dates or rates qualify.",
+      "source": "https://shop.id.me/stores/3110-caesars-rewards",
+      "sources": [
+        "https://shop.id.me/stores/3110-caesars-rewards"
+      ],
+      "scope": "Nurse community offer",
+      "description": "For verified nurses booking through the ID.me offer.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Great Wolf Lodge",
+      "category": "Travel & Hotels",
+      "offer": "Up to 40% off eligible stays",
+      "summary": "For verified nurses booking through the ID.me offer.",
+      "eligibility": "Verified nurse community members. The brand does not list every credential separately; confirm your role during verification. Student status alone does not establish nurse eligibility.",
+      "verification": "Verify nurse status with ID.me and follow the selected nurse offer to book.",
+      "restrictions": "Valid only on dates and 2026 rates shown in the offer. Blackout dates and minimum stays may apply; cannot combine offers. Niagara, ON and Mashantucket, CT excluded from this ID.me offer.",
+      "source": "https://shop.id.me/stores/8599-great-wolf-lodge",
+      "sources": [
+        "https://shop.id.me/stores/8599-great-wolf-lodge",
+        "https://www.greatwolf.com/deals/heroes"
+      ],
+      "scope": "Nurse community offer",
+      "description": "For verified nurses booking through the ID.me offer.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Tarte",
+      "category": "Beauty & Wellness",
+      "offer": "40% off eligible items",
+      "summary": "For eligible medical professionals through SheerID.",
+      "eligibility": "Medical professionals qualify; nursing credentials must match a status accepted on the verification form. The program does not publish a complete RN/LPN/LVN/CNA/NP list. Check the available statuses on its verification form; do not assume CNA or student eligibility.",
+      "verification": "Verify professional status through SheerID from the special-offers page.",
+      "restrictions": "Applies to eligible in-stock items up to $500. No stacking with other offers or retroactive application. Country and product exclusions apply.",
+      "source": "https://tartecosmetics.com/pages/offers",
+      "sources": [
+        "https://tartecosmetics.com/pages/offers",
+        "https://tartecosmetics.com/pages/promotional-disclaimers"
+      ],
+      "scope": "Healthcare & community",
+      "description": "For eligible medical professionals through SheerID.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Colorescience",
+      "category": "Beauty & Wellness",
+      "offer": "15% frontline-worker discount",
+      "summary": "For U.S. nurses, medical staff and other eligible groups.",
+      "eligibility": "Nurses, medical professionals, hospital employees and students are listed. The brand does not list every credential separately; confirm your role during verification. Student status alone does not establish nurse eligibility.",
+      "verification": "Verify with ID.me on the program page or at checkout.",
+      "restrictions": "Eligible U.S. groups only. Confirm product and promotion restrictions and final price before completing the order.",
+      "source": "https://www.colorescience.com/pages/frontline-worker-program",
+      "sources": [
+        "https://www.colorescience.com/pages/frontline-worker-program"
+      ],
+      "scope": "Healthcare & community",
+      "description": "For U.S. nurses, medical staff and other eligible groups.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Drunk Elephant",
+      "category": "Beauty & Wellness",
+      "offer": "15% medical-professional discount",
+      "summary": "For U.S. medical professionals accepted by SheerID.",
+      "eligibility": "Medical-professional eligibility is confirmed through the brand-specific form. The program does not publish a complete RN/LPN/LVN/CNA/NP list. Check the available statuses on its verification form; do not assume CNA or student eligibility.",
+      "verification": "Use the authorized SheerID offer and provide current-status documents if requested.",
+      "restrictions": "U.S. offer. Read the issued code for product exclusions, expiry and combination rules before purchasing; these are not fully exposed on the public offer page.",
+      "source": "https://shop.sheerid.com/offers/medical-professionals-get-15-off/",
+      "sources": [
+        "https://shop.sheerid.com/offers/medical-professionals-get-15-off/",
+        "https://www.drunkelephant.com/faqs.html"
+      ],
+      "scope": "Healthcare & community",
+      "description": "For U.S. medical professionals accepted by SheerID.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "lululemon",
+      "category": "Fitness & Recreation",
+      "offer": "15% off personal purchases",
+      "summary": "Nurses qualify through the first-responder program.",
+      "eligibility": "Nurses and doctors are included. The program does not publish a complete RN/LPN/LVN/CNA/NP list. Check the available statuses on its verification form; do not assume CNA or student eligibility.",
+      "verification": "Verify with SheerID; use the same lululemon account to shop.",
+      "restrictions": "For personal use only, not gifts or resale. Excludes gift cards, Like New and combination with other promotions. Online or in-store after verification; reverify after four years.",
+      "source": "https://shop.lululemon.com/story/first-responders-faq",
+      "sources": [
+        "https://shop.lululemon.com/story/first-responders-faq"
+      ],
+      "scope": "Healthcare & community",
+      "description": "Nurses qualify through the first-responder program.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Under Armour",
+      "category": "Fitness & Recreation",
+      "offer": "20% healthcare-worker savings",
+      "summary": "For active nurses and other eligible healthcare workers.",
+      "eligibility": "Active nurses and doctors are named. The brand does not list every credential separately; confirm your role during verification. Student status alone does not establish nurse eligibility.",
+      "verification": "Verify with ID.me at checkout under the military/first-responder option.",
+      "restrictions": "20% on the U.S. website, app and Brand House; Factory House discount is 10%. Cannot combine with promo codes, sitewide offers or gift card purchases.",
+      "source": "https://www.underarmour.com/en-us/t/troop-id-instructions.html",
+      "sources": [
+        "https://www.underarmour.com/en-us/t/troop-id-instructions.html"
+      ],
+      "scope": "Healthcare & community",
+      "description": "For active nurses and other eligible healthcare workers.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Peloton",
+      "category": "Fitness & Recreation",
+      "offer": "Healthcare App & equipment pricing",
+      "summary": "For licensed nurses and eligible healthcare-facility employees.",
+      "eligibility": "Currently licensed U.S. nurses and employees of hospitals or healthcare facilities qualify. RN/LPN/LVN/NP may verify their current license; CNA eligibility depends on qualifying employment.",
+      "verification": "Verify status through ID.me; renew eligible status annually.",
+      "restrictions": "Discount varies by product/package. App membership discounts do not apply to All-Access Membership. Equipment needs a separate All-Access subscription; no combining sitewide offers.",
+      "source": "https://www.onepeloton.com/offers/specialpricing/healthcareworkers",
+      "sources": [
+        "https://www.onepeloton.com/offers/specialpricing/healthcareworkers",
+        "https://www.onepeloton.com/offers/specialpricing"
+      ],
+      "scope": "Healthcare & community",
+      "description": "For licensed nurses and eligible healthcare-facility employees.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "HelloFresh",
+      "category": "Food & Dining",
+      "offer": "55% off first box; 15% ongoing",
+      "summary": "A verified nurse subscription offer for eligible customers.",
+      "eligibility": "Verified nurses, medical providers and hospital employees. The brand does not list every credential separately; confirm your role during verification. Student status alone does not establish nurse eligibility.",
+      "verification": "Verify with ID.me and select the nurse offer before choosing a subscription.",
+      "restrictions": "Auto-renewing paid subscription. Ongoing discount limited to 51 boxes/weeks as specified by provider. Shipping applies after first box; tax, premiums, add-ons and upgrades excluded. New/former-customer and plan-size rules apply; no stacking.",
+      "source": "https://shop.id.me/stores/13476-hellofresh",
+      "sources": [
+        "https://shop.id.me/stores/13476-hellofresh"
+      ],
+      "scope": "Nurse community offer",
+      "description": "A verified nurse subscription offer for eligible customers.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Factor",
+      "category": "Food & Dining",
+      "offer": "55% off first box; 15% ongoing",
+      "summary": "A verified nurse subscription offer for eligible customers.",
+      "eligibility": "Verified nurses, medical providers and hospital employees. The brand does not list every credential separately; confirm your role during verification. Student status alone does not establish nurse eligibility.",
+      "verification": "Verify with ID.me and select the nurse offer before choosing a subscription.",
+      "restrictions": "Auto-renewing paid subscription. Ongoing discount limited to 51 boxes/weeks as specified by provider. Shipping applies after first box; tax, premiums, add-ons and upgrades excluded. New/former-customer and plan-size rules apply; no stacking.",
+      "source": "https://shop.id.me/stores/13474-factor-meals",
+      "sources": [
+        "https://shop.id.me/stores/13474-factor-meals"
+      ],
+      "scope": "Nurse community offer",
+      "description": "A verified nurse subscription offer for eligible customers.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Carhartt",
+      "category": "Shopping & Lifestyle",
+      "offer": "15% nurse discount",
+      "summary": "For verified nurses shopping through the professional program.",
+      "eligibility": "Verified nurses and other listed professional communities. The brand does not list every credential separately; confirm your role during verification. Student status alone does not establish nurse eligibility.",
+      "verification": "Verify with ID.me through the nurse offer.",
+      "restrictions": "Restrictions can vary by product and promotion; review the issued discount and checkout total. No general sale is presented here as a nurse offer.",
+      "source": "https://shop.id.me/stores/10023-carhartt",
+      "sources": [
+        "https://shop.id.me/stores/10023-carhartt",
+        "https://www.carhartt.com/discount-program"
+      ],
+      "scope": "Nurse community offer",
+      "description": "For verified nurses shopping through the professional program.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "YETI",
+      "category": "Shopping & Lifestyle",
+      "offer": "Verified savings on eligible gear",
+      "summary": "Nurses can unlock ID.me pricing on qualifying products.",
+      "eligibility": "The official page offers separate nurse and medical verification routes. The brand does not list every credential separately; confirm your role during verification. Student status alone does not establish nurse eligibility.",
+      "verification": "Verify with ID.me on every visit to show eligible prices.",
+      "restrictions": "Savings depend on the eligible product and verified account; no universal percentage is promised. Check product exclusions and final pricing.",
+      "source": "https://www.yeti.com/id-me-deals",
+      "sources": [
+        "https://www.yeti.com/id-me-deals"
+      ],
+      "scope": "Healthcare & community",
+      "description": "Nurses can unlock ID.me pricing on qualifying products.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Stanley 1913",
+      "category": "Shopping & Lifestyle",
+      "offer": "ID.me community savings",
+      "summary": "Nurses and hospital employees can access special pricing.",
+      "eligibility": "Nurses, medical providers and hospital employees are explicitly included. The brand does not list every credential separately; confirm your role during verification. Student status alone does not establish nurse eligibility.",
+      "verification": "Verify with ID.me; a one-use code applies at checkout. Verify again for future orders.",
+      "restrictions": "Customized, sale and clearance items, shipping and tax excluded. Cannot combine with other offers; select products are ineligible. Rate is confirmed after verification.",
+      "source": "https://www.stanley1913.com/pages/idme",
+      "sources": [
+        "https://www.stanley1913.com/pages/idme"
+      ],
+      "scope": "Healthcare & community",
+      "description": "Nurses and hospital employees can access special pricing.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "brand": "Incredible Health",
+      "category": "Financial & Professional Services",
+      "offer": "25% off partner nursing CE",
+      "summary": "A nurse-focused continuing-education partner benefit.",
+      "eligibility": "U.S. nurses; the provider names RN, LVN and NP and offers LPN courses. CNA/student renewal credit is not established.",
+      "verification": "Create a free Incredible Health account and follow its CE-partner checkout; no ID.me or SheerID requirement is stated.",
+      "restrictions": "CE is not permanently free. A 7-day trial precedes paid access through Nursing CE Central. Confirm billing, cancellation terms and your board’s course acceptance before enrolling. Not BLS/ACLS certification.",
+      "source": "https://www.incrediblehealth.com/ceu/",
+      "sources": [
+        "https://www.incrediblehealth.com/ceu/",
+        "https://www.incrediblehealth.com/blog/announcing-free-nursing-ceus/"
+      ],
+      "scope": "Nursing professional benefit",
+      "description": "A nurse-focused continuing-education partner benefit.",
+      "verified": "2026-12-06",
+      "status": "verified"
+    }
+  ],
+  "lastReviewed": "2026-12-06",
+  "verificationNote": "Public program terms checked; personal eligibility and prices must be confirmed with each provider."
+}
